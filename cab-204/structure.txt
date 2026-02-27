@@ -1,0 +1,7 @@
+User Input
+   ↓
+Language Detection Model (ML)
+   ↓
+Translation Engine (API)
+   ↓
+GUI Output

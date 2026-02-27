@@ -1,0 +1,3001 @@
+text,language
+Hello how are you,english
+WHAT IS YOUR NAME,english
+I am learning machine learning,english
+THIS IS MY COLLEGE PROJECT,english
+Please help me with this task,english
+Today weather is very nice ,english
+I am going to the market,english
+SHE IS READING A BOOK ,english
+HE PLAYS CRICKET EVERY DAY ,english
+We are preparing for exams ,english
+This application detects languages,english
+I like programming very much,english
+Artificial intelligence is interesting,english
+Data science is my favorite subject ,english
+I WILL SUBMIT MY ASSIGNMENT TODAY,english
+Good morning have a nice day,english
+I am hungry let's eat,english
+MY LAPTOP IS NOT WORKING,english
+CAN YOU TRANSLATE THIS SENTENCE,english
+I NEED INTERNET CONNECTION,english
+मुझे पानी चाहिए,hindi
+आप कैसे हैं ,hindi
+मेरा नाम राहुल है ,hindi
+मैं कॉलेज जा रहा हूँ ,hindi
+आज मौसम बहुत अच्छा है,hindi
+कृपया मेरी मदद करें,hindi
+यह मेरा प्रोजेक्ट है,hindi
+मैं मशीन लर्निंग सीख रहा हूँ,hindi
+मुझे चाय पसंद है,hindi
+हम परीक्षा की तैयारी कर रहे हैं,hindi
+वह किताब पढ़ रही है,hindi
+मुझे हिंदी बोलना आता है ,hindi
+कृपया दरवाजा बंद करें ,hindi
+मैं आज व्यस्त हूँ,hindi
+क्या आप अंग्रेजी समझते हैं ,hindi
+यह बहुत महत्वपूर्ण है ,hindi
+मुझे यह ऐप पसंद है ,hindi
+कंप्यूटर बहुत उपयोगी है ,hindi
+मैं घर जा रहा हूँ ,hindi
+हम दोस्त हैं ,hindi
+ਸਤ ਸ੍ਰੀ ਅਕਾਲ ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ,punjabi
+ਮੇਰਾ ਨਾਮ ਅਮਨ ਹੈ ,punjabi
+ਮੈਨੂੰ ਪਾਣੀ ਚਾਹੀਦਾ ਹੈ ,punjabi
+ਮੈਂ ਕਾਲਜ ਜਾ ਰਿਹਾ ਹਾਂ,punjabi
+ਅੱਜ ਮੌਸਮ ਬਹੁਤ ਵਧੀਆ ਹੈ ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਮੇਰੀ ਮਦਦ ਕਰੋ ,punjabi
+ਇਹ ਮੇਰਾ ਪ੍ਰੋਜੈਕਟ ਹੈ,punjabi
+ਮੈਂ ਮਸ਼ੀਨ ਲਰਨਿੰਗ ਸਿੱਖ ਰਿਹਾ ਹਾਂ ,punjabi
+ਮੈਨੂੰ ਚਾਹ ਪਸੰਦ ਹੈ ,punjabi
+ਅਸੀਂ ਇਮਤਿਹਾਨ ਦੀ ਤਿਆਰੀ ਕਰ ਰਹੇ ਹਾਂ ,punjabi
+ਉਹ ਕਿਤਾਬ ਪੜ੍ਹ ਰਹੀ ਹੈ ,punjabi
+ਮੈਨੂੰ ਪੰਜਾਬੀ ਬੋਲਣੀ ਆਉਂਦੀ ਹੈ ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਦਰਵਾਜਾ ਬੰਦ ਕਰੋ,punjabi
+ਮੈਂ ਅੱਜ ਵਿਅਸਤ ਹਾਂ ,punjabi
+ਕੀ ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਸਮਝਦੇ ਹੋ,punjabi
+ਇਹ ਬਹੁਤ ਮਹੱਤਵਪੂਰਨ ਹੈ,punjabi
+ਮੈਨੂੰ ਇਹ ਐਪ ਪਸੰਦ ਹੈ ,punjabi
+ਕੰਪਿਊਟਰ ਬਹੁਤ ਲਾਭਦਾਇਕ ਹੈ,punjabi
+ਮੈਂ ਘਰ ਜਾ ਰਿਹਾ ਹਾਂ,punjabi
+ਅਸੀਂ ਦੋਸਤ ਹਾਂ,punjabi
+HELLO HOW ARE YOU ,english
+What is your name,english
+I AM LEARNING MACHINE LEARNING,english
+This is my college project ,english
+PLEASE HELP ME WITH THIS TASK ,english
+Today weather is very nice,english
+I am going to the market,english
+She is reading a book ,english
+He plays cricket every day ,english
+We are preparing for exams,english
+THIS APPLICATION DETECTS LANGUAGES ,english
+I like programming very much,english
+ARTIFICIAL INTELLIGENCE IS INTERESTING,english
+Data science is my favorite subject ,english
+I will submit my assignment today,english
+Good morning have a nice day ,english
+I am hungry let's eat ,english
+My laptop is not working ,english
+Can you translate this sentence ,english
+I NEED INTERNET CONNECTION ,english
+मुझे पानी चाहिए,hindi
+आप कैसे हैं ,hindi
+मेरा नाम राहुल है ,hindi
+मैं कॉलेज जा रहा हूँ ,hindi
+आज मौसम बहुत अच्छा है,hindi
+कृपया मेरी मदद करें ,hindi
+यह मेरा प्रोजेक्ट है,hindi
+मैं मशीन लर्निंग सीख रहा हूँ,hindi
+मुझे चाय पसंद है ,hindi
+हम परीक्षा की तैयारी कर रहे हैं ,hindi
+वह किताब पढ़ रही है ,hindi
+मुझे हिंदी बोलना आता है,hindi
+कृपया दरवाजा बंद करें ,hindi
+मैं आज व्यस्त हूँ,hindi
+क्या आप अंग्रेजी समझते हैं ,hindi
+यह बहुत महत्वपूर्ण है,hindi
+मुझे यह ऐप पसंद है ,hindi
+कंप्यूटर बहुत उपयोगी है,hindi
+मैं घर जा रहा हूँ,hindi
+हम दोस्त हैं ,hindi
+ਸਤ ਸ੍ਰੀ ਅਕਾਲ ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ ,punjabi
+ਮੇਰਾ ਨਾਮ ਅਮਨ ਹੈ ,punjabi
+ਮੈਨੂੰ ਪਾਣੀ ਚਾਹੀਦਾ ਹੈ ,punjabi
+ਮੈਂ ਕਾਲਜ ਜਾ ਰਿਹਾ ਹਾਂ ,punjabi
+ਅੱਜ ਮੌਸਮ ਬਹੁਤ ਵਧੀਆ ਹੈ ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਮੇਰੀ ਮਦਦ ਕਰੋ,punjabi
+ਇਹ ਮੇਰਾ ਪ੍ਰੋਜੈਕਟ ਹੈ,punjabi
+ਮੈਂ ਮਸ਼ੀਨ ਲਰਨਿੰਗ ਸਿੱਖ ਰਿਹਾ ਹਾਂ ,punjabi
+ਮੈਨੂੰ ਚਾਹ ਪਸੰਦ ਹੈ ,punjabi
+ਅਸੀਂ ਇਮਤਿਹਾਨ ਦੀ ਤਿਆਰੀ ਕਰ ਰਹੇ ਹਾਂ ,punjabi
+ਉਹ ਕਿਤਾਬ ਪੜ੍ਹ ਰਹੀ ਹੈ ,punjabi
+ਮੈਨੂੰ ਪੰਜਾਬੀ ਬੋਲਣੀ ਆਉਂਦੀ ਹੈ ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਦਰਵਾਜਾ ਬੰਦ ਕਰੋ ,punjabi
+ਮੈਂ ਅੱਜ ਵਿਅਸਤ ਹਾਂ ,punjabi
+ਕੀ ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਸਮਝਦੇ ਹੋ ,punjabi
+ਇਹ ਬਹੁਤ ਮਹੱਤਵਪੂਰਨ ਹੈ,punjabi
+ਮੈਨੂੰ ਇਹ ਐਪ ਪਸੰਦ ਹੈ ,punjabi
+ਕੰਪਿਊਟਰ ਬਹੁਤ ਲਾਭਦਾਇਕ ਹੈ,punjabi
+ਮੈਂ ਘਰ ਜਾ ਰਿਹਾ ਹਾਂ,punjabi
+ਅਸੀਂ ਦੋਸਤ ਹਾਂ ,punjabi
+Hello how are you ,english
+WHAT IS YOUR NAME ,english
+I AM LEARNING MACHINE LEARNING ,english
+THIS IS MY COLLEGE PROJECT,english
+Please help me with this task ,english
+TODAY WEATHER IS VERY NICE,english
+I am going to the market ,english
+She is reading a book,english
+He plays cricket every day ,english
+We are preparing for exams ,english
+This application detects languages ,english
+I LIKE PROGRAMMING VERY MUCH,english
+Artificial intelligence is interesting,english
+Data science is my favorite subject ,english
+I will submit my assignment today,english
+Good morning have a nice day ,english
+I am hungry let's eat ,english
+My laptop is not working,english
+CAN YOU TRANSLATE THIS SENTENCE,english
+I need internet connection ,english
+मुझे पानी चाहिए,hindi
+आप कैसे हैं,hindi
+मेरा नाम राहुल है ,hindi
+मैं कॉलेज जा रहा हूँ,hindi
+आज मौसम बहुत अच्छा है,hindi
+कृपया मेरी मदद करें ,hindi
+यह मेरा प्रोजेक्ट है,hindi
+मैं मशीन लर्निंग सीख रहा हूँ ,hindi
+मुझे चाय पसंद है ,hindi
+हम परीक्षा की तैयारी कर रहे हैं,hindi
+वह किताब पढ़ रही है,hindi
+मुझे हिंदी बोलना आता है ,hindi
+कृपया दरवाजा बंद करें ,hindi
+मैं आज व्यस्त हूँ ,hindi
+क्या आप अंग्रेजी समझते हैं,hindi
+यह बहुत महत्वपूर्ण है ,hindi
+मुझे यह ऐप पसंद है ,hindi
+कंप्यूटर बहुत उपयोगी है ,hindi
+मैं घर जा रहा हूँ ,hindi
+हम दोस्त हैं ,hindi
+ਸਤ ਸ੍ਰੀ ਅਕਾਲ ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ ,punjabi
+ਮੇਰਾ ਨਾਮ ਅਮਨ ਹੈ ,punjabi
+ਮੈਨੂੰ ਪਾਣੀ ਚਾਹੀਦਾ ਹੈ ,punjabi
+ਮੈਂ ਕਾਲਜ ਜਾ ਰਿਹਾ ਹਾਂ ,punjabi
+ਅੱਜ ਮੌਸਮ ਬਹੁਤ ਵਧੀਆ ਹੈ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਮੇਰੀ ਮਦਦ ਕਰੋ ,punjabi
+ਇਹ ਮੇਰਾ ਪ੍ਰੋਜੈਕਟ ਹੈ ,punjabi
+ਮੈਂ ਮਸ਼ੀਨ ਲਰਨਿੰਗ ਸਿੱਖ ਰਿਹਾ ਹਾਂ,punjabi
+ਮੈਨੂੰ ਚਾਹ ਪਸੰਦ ਹੈ ,punjabi
+ਅਸੀਂ ਇਮਤਿਹਾਨ ਦੀ ਤਿਆਰੀ ਕਰ ਰਹੇ ਹਾਂ ,punjabi
+ਉਹ ਕਿਤਾਬ ਪੜ੍ਹ ਰਹੀ ਹੈ,punjabi
+ਮੈਨੂੰ ਪੰਜਾਬੀ ਬੋਲਣੀ ਆਉਂਦੀ ਹੈ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਦਰਵਾਜਾ ਬੰਦ ਕਰੋ,punjabi
+ਮੈਂ ਅੱਜ ਵਿਅਸਤ ਹਾਂ ,punjabi
+ਕੀ ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਸਮਝਦੇ ਹੋ ,punjabi
+ਇਹ ਬਹੁਤ ਮਹੱਤਵਪੂਰਨ ਹੈ,punjabi
+ਮੈਨੂੰ ਇਹ ਐਪ ਪਸੰਦ ਹੈ,punjabi
+ਕੰਪਿਊਟਰ ਬਹੁਤ ਲਾਭਦਾਇਕ ਹੈ,punjabi
+ਮੈਂ ਘਰ ਜਾ ਰਿਹਾ ਹਾਂ ,punjabi
+ਅਸੀਂ ਦੋਸਤ ਹਾਂ ,punjabi
+Hello how are you,english
+What is your name,english
+I am learning machine learning ,english
+This is my college project,english
+Please help me with this task ,english
+TODAY WEATHER IS VERY NICE,english
+I am going to the market,english
+She is reading a book ,english
+HE PLAYS CRICKET EVERY DAY ,english
+We are preparing for exams ,english
+THIS APPLICATION DETECTS LANGUAGES,english
+I LIKE PROGRAMMING VERY MUCH,english
+Artificial intelligence is interesting ,english
+Data science is my favorite subject ,english
+I WILL SUBMIT MY ASSIGNMENT TODAY ,english
+Good morning have a nice day ,english
+I am hungry let's eat,english
+MY LAPTOP IS NOT WORKING,english
+CAN YOU TRANSLATE THIS SENTENCE ,english
+I need internet connection,english
+मुझे पानी चाहिए ,hindi
+आप कैसे हैं,hindi
+मेरा नाम राहुल है ,hindi
+मैं कॉलेज जा रहा हूँ,hindi
+आज मौसम बहुत अच्छा है,hindi
+कृपया मेरी मदद करें ,hindi
+यह मेरा प्रोजेक्ट है ,hindi
+मैं मशीन लर्निंग सीख रहा हूँ,hindi
+मुझे चाय पसंद है,hindi
+हम परीक्षा की तैयारी कर रहे हैं,hindi
+वह किताब पढ़ रही है ,hindi
+मुझे हिंदी बोलना आता है,hindi
+कृपया दरवाजा बंद करें ,hindi
+मैं आज व्यस्त हूँ ,hindi
+क्या आप अंग्रेजी समझते हैं ,hindi
+यह बहुत महत्वपूर्ण है,hindi
+मुझे यह ऐप पसंद है ,hindi
+कंप्यूटर बहुत उपयोगी है,hindi
+मैं घर जा रहा हूँ ,hindi
+हम दोस्त हैं ,hindi
+ਸਤ ਸ੍ਰੀ ਅਕਾਲ ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ,punjabi
+ਮੇਰਾ ਨਾਮ ਅਮਨ ਹੈ ,punjabi
+ਮੈਨੂੰ ਪਾਣੀ ਚਾਹੀਦਾ ਹੈ ,punjabi
+ਮੈਂ ਕਾਲਜ ਜਾ ਰਿਹਾ ਹਾਂ ,punjabi
+ਅੱਜ ਮੌਸਮ ਬਹੁਤ ਵਧੀਆ ਹੈ ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਮੇਰੀ ਮਦਦ ਕਰੋ ,punjabi
+ਇਹ ਮੇਰਾ ਪ੍ਰੋਜੈਕਟ ਹੈ ,punjabi
+ਮੈਂ ਮਸ਼ੀਨ ਲਰਨਿੰਗ ਸਿੱਖ ਰਿਹਾ ਹਾਂ ,punjabi
+ਮੈਨੂੰ ਚਾਹ ਪਸੰਦ ਹੈ ,punjabi
+ਅਸੀਂ ਇਮਤਿਹਾਨ ਦੀ ਤਿਆਰੀ ਕਰ ਰਹੇ ਹਾਂ,punjabi
+ਉਹ ਕਿਤਾਬ ਪੜ੍ਹ ਰਹੀ ਹੈ,punjabi
+ਮੈਨੂੰ ਪੰਜਾਬੀ ਬੋਲਣੀ ਆਉਂਦੀ ਹੈ ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਦਰਵਾਜਾ ਬੰਦ ਕਰੋ,punjabi
+ਮੈਂ ਅੱਜ ਵਿਅਸਤ ਹਾਂ,punjabi
+ਕੀ ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਸਮਝਦੇ ਹੋ,punjabi
+ਇਹ ਬਹੁਤ ਮਹੱਤਵਪੂਰਨ ਹੈ ,punjabi
+ਮੈਨੂੰ ਇਹ ਐਪ ਪਸੰਦ ਹੈ,punjabi
+ਕੰਪਿਊਟਰ ਬਹੁਤ ਲਾਭਦਾਇਕ ਹੈ,punjabi
+ਮੈਂ ਘਰ ਜਾ ਰਿਹਾ ਹਾਂ,punjabi
+ਅਸੀਂ ਦੋਸਤ ਹਾਂ ,punjabi
+Hello how are you ,english
+What is your name,english
+I am learning machine learning,english
+This is my college project ,english
+PLEASE HELP ME WITH THIS TASK,english
+Today weather is very nice ,english
+I am going to the market ,english
+She is reading a book ,english
+HE PLAYS CRICKET EVERY DAY,english
+WE ARE PREPARING FOR EXAMS,english
+This application detects languages ,english
+I like programming very much,english
+ARTIFICIAL INTELLIGENCE IS INTERESTING ,english
+Data science is my favorite subject ,english
+I will submit my assignment today ,english
+GOOD MORNING HAVE A NICE DAY ,english
+I am hungry let's eat ,english
+My laptop is not working,english
+Can you translate this sentence ,english
+I NEED INTERNET CONNECTION,english
+मुझे पानी चाहिए ,hindi
+आप कैसे हैं,hindi
+मेरा नाम राहुल है ,hindi
+मैं कॉलेज जा रहा हूँ,hindi
+आज मौसम बहुत अच्छा है,hindi
+कृपया मेरी मदद करें ,hindi
+यह मेरा प्रोजेक्ट है ,hindi
+मैं मशीन लर्निंग सीख रहा हूँ ,hindi
+मुझे चाय पसंद है ,hindi
+हम परीक्षा की तैयारी कर रहे हैं,hindi
+वह किताब पढ़ रही है,hindi
+मुझे हिंदी बोलना आता है ,hindi
+कृपया दरवाजा बंद करें,hindi
+मैं आज व्यस्त हूँ ,hindi
+क्या आप अंग्रेजी समझते हैं ,hindi
+यह बहुत महत्वपूर्ण है,hindi
+मुझे यह ऐप पसंद है,hindi
+कंप्यूटर बहुत उपयोगी है,hindi
+मैं घर जा रहा हूँ,hindi
+हम दोस्त हैं,hindi
+ਸਤ ਸ੍ਰੀ ਅਕਾਲ ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ ,punjabi
+ਮੇਰਾ ਨਾਮ ਅਮਨ ਹੈ,punjabi
+ਮੈਨੂੰ ਪਾਣੀ ਚਾਹੀਦਾ ਹੈ ,punjabi
+ਮੈਂ ਕਾਲਜ ਜਾ ਰਿਹਾ ਹਾਂ,punjabi
+ਅੱਜ ਮੌਸਮ ਬਹੁਤ ਵਧੀਆ ਹੈ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਮੇਰੀ ਮਦਦ ਕਰੋ,punjabi
+ਇਹ ਮੇਰਾ ਪ੍ਰੋਜੈਕਟ ਹੈ ,punjabi
+ਮੈਂ ਮਸ਼ੀਨ ਲਰਨਿੰਗ ਸਿੱਖ ਰਿਹਾ ਹਾਂ,punjabi
+ਮੈਨੂੰ ਚਾਹ ਪਸੰਦ ਹੈ,punjabi
+ਅਸੀਂ ਇਮਤਿਹਾਨ ਦੀ ਤਿਆਰੀ ਕਰ ਰਹੇ ਹਾਂ,punjabi
+ਉਹ ਕਿਤਾਬ ਪੜ੍ਹ ਰਹੀ ਹੈ,punjabi
+ਮੈਨੂੰ ਪੰਜਾਬੀ ਬੋਲਣੀ ਆਉਂਦੀ ਹੈ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਦਰਵਾਜਾ ਬੰਦ ਕਰੋ ,punjabi
+ਮੈਂ ਅੱਜ ਵਿਅਸਤ ਹਾਂ,punjabi
+ਕੀ ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਸਮਝਦੇ ਹੋ,punjabi
+ਇਹ ਬਹੁਤ ਮਹੱਤਵਪੂਰਨ ਹੈ ,punjabi
+ਮੈਨੂੰ ਇਹ ਐਪ ਪਸੰਦ ਹੈ,punjabi
+ਕੰਪਿਊਟਰ ਬਹੁਤ ਲਾਭਦਾਇਕ ਹੈ ,punjabi
+ਮੈਂ ਘਰ ਜਾ ਰਿਹਾ ਹਾਂ,punjabi
+ਅਸੀਂ ਦੋਸਤ ਹਾਂ,punjabi
+HELLO HOW ARE YOU ,english
+What is your name,english
+I am learning machine learning ,english
+This is my college project ,english
+Please help me with this task ,english
+Today weather is very nice,english
+I am going to the market ,english
+She is reading a book,english
+He plays cricket every day ,english
+We are preparing for exams,english
+This application detects languages,english
+I LIKE PROGRAMMING VERY MUCH,english
+Artificial intelligence is interesting,english
+Data science is my favorite subject,english
+I WILL SUBMIT MY ASSIGNMENT TODAY ,english
+GOOD MORNING HAVE A NICE DAY ,english
+I am hungry let's eat,english
+My laptop is not working ,english
+Can you translate this sentence ,english
+I need internet connection ,english
+मुझे पानी चाहिए,hindi
+आप कैसे हैं ,hindi
+मेरा नाम राहुल है,hindi
+मैं कॉलेज जा रहा हूँ ,hindi
+आज मौसम बहुत अच्छा है ,hindi
+कृपया मेरी मदद करें,hindi
+यह मेरा प्रोजेक्ट है ,hindi
+मैं मशीन लर्निंग सीख रहा हूँ,hindi
+मुझे चाय पसंद है ,hindi
+हम परीक्षा की तैयारी कर रहे हैं,hindi
+वह किताब पढ़ रही है ,hindi
+मुझे हिंदी बोलना आता है ,hindi
+कृपया दरवाजा बंद करें ,hindi
+मैं आज व्यस्त हूँ ,hindi
+क्या आप अंग्रेजी समझते हैं,hindi
+यह बहुत महत्वपूर्ण है ,hindi
+मुझे यह ऐप पसंद है,hindi
+कंप्यूटर बहुत उपयोगी है,hindi
+मैं घर जा रहा हूँ,hindi
+हम दोस्त हैं,hindi
+ਸਤ ਸ੍ਰੀ ਅਕਾਲ ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ ,punjabi
+ਮੇਰਾ ਨਾਮ ਅਮਨ ਹੈ ,punjabi
+ਮੈਨੂੰ ਪਾਣੀ ਚਾਹੀਦਾ ਹੈ ,punjabi
+ਮੈਂ ਕਾਲਜ ਜਾ ਰਿਹਾ ਹਾਂ ,punjabi
+ਅੱਜ ਮੌਸਮ ਬਹੁਤ ਵਧੀਆ ਹੈ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਮੇਰੀ ਮਦਦ ਕਰੋ ,punjabi
+ਇਹ ਮੇਰਾ ਪ੍ਰੋਜੈਕਟ ਹੈ ,punjabi
+ਮੈਂ ਮਸ਼ੀਨ ਲਰਨਿੰਗ ਸਿੱਖ ਰਿਹਾ ਹਾਂ,punjabi
+ਮੈਨੂੰ ਚਾਹ ਪਸੰਦ ਹੈ,punjabi
+ਅਸੀਂ ਇਮਤਿਹਾਨ ਦੀ ਤਿਆਰੀ ਕਰ ਰਹੇ ਹਾਂ,punjabi
+ਉਹ ਕਿਤਾਬ ਪੜ੍ਹ ਰਹੀ ਹੈ ,punjabi
+ਮੈਨੂੰ ਪੰਜਾਬੀ ਬੋਲਣੀ ਆਉਂਦੀ ਹੈ ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਦਰਵਾਜਾ ਬੰਦ ਕਰੋ,punjabi
+ਮੈਂ ਅੱਜ ਵਿਅਸਤ ਹਾਂ,punjabi
+ਕੀ ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਸਮਝਦੇ ਹੋ ,punjabi
+ਇਹ ਬਹੁਤ ਮਹੱਤਵਪੂਰਨ ਹੈ ,punjabi
+ਮੈਨੂੰ ਇਹ ਐਪ ਪਸੰਦ ਹੈ,punjabi
+ਕੰਪਿਊਟਰ ਬਹੁਤ ਲਾਭਦਾਇਕ ਹੈ ,punjabi
+ਮੈਂ ਘਰ ਜਾ ਰਿਹਾ ਹਾਂ ,punjabi
+ਅਸੀਂ ਦੋਸਤ ਹਾਂ ,punjabi
+Hello how are you,english
+WHAT IS YOUR NAME,english
+I am learning machine learning ,english
+This is my college project,english
+PLEASE HELP ME WITH THIS TASK,english
+Today weather is very nice ,english
+I am going to the market,english
+She is reading a book ,english
+HE PLAYS CRICKET EVERY DAY,english
+We are preparing for exams,english
+This application detects languages ,english
+I like programming very much ,english
+Artificial intelligence is interesting ,english
+DATA SCIENCE IS MY FAVORITE SUBJECT,english
+I WILL SUBMIT MY ASSIGNMENT TODAY ,english
+Good morning have a nice day,english
+I am hungry let's eat,english
+My laptop is not working,english
+Can you translate this sentence ,english
+I NEED INTERNET CONNECTION,english
+मुझे पानी चाहिए,hindi
+आप कैसे हैं ,hindi
+मेरा नाम राहुल है ,hindi
+मैं कॉलेज जा रहा हूँ,hindi
+आज मौसम बहुत अच्छा है,hindi
+कृपया मेरी मदद करें ,hindi
+यह मेरा प्रोजेक्ट है ,hindi
+मैं मशीन लर्निंग सीख रहा हूँ ,hindi
+मुझे चाय पसंद है,hindi
+हम परीक्षा की तैयारी कर रहे हैं,hindi
+वह किताब पढ़ रही है ,hindi
+मुझे हिंदी बोलना आता है,hindi
+कृपया दरवाजा बंद करें,hindi
+मैं आज व्यस्त हूँ,hindi
+क्या आप अंग्रेजी समझते हैं,hindi
+यह बहुत महत्वपूर्ण है,hindi
+मुझे यह ऐप पसंद है,hindi
+कंप्यूटर बहुत उपयोगी है ,hindi
+मैं घर जा रहा हूँ ,hindi
+हम दोस्त हैं ,hindi
+ਸਤ ਸ੍ਰੀ ਅਕਾਲ ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ ,punjabi
+ਮੇਰਾ ਨਾਮ ਅਮਨ ਹੈ ,punjabi
+ਮੈਨੂੰ ਪਾਣੀ ਚਾਹੀਦਾ ਹੈ ,punjabi
+ਮੈਂ ਕਾਲਜ ਜਾ ਰਿਹਾ ਹਾਂ ,punjabi
+ਅੱਜ ਮੌਸਮ ਬਹੁਤ ਵਧੀਆ ਹੈ ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਮੇਰੀ ਮਦਦ ਕਰੋ ,punjabi
+ਇਹ ਮੇਰਾ ਪ੍ਰੋਜੈਕਟ ਹੈ ,punjabi
+ਮੈਂ ਮਸ਼ੀਨ ਲਰਨਿੰਗ ਸਿੱਖ ਰਿਹਾ ਹਾਂ,punjabi
+ਮੈਨੂੰ ਚਾਹ ਪਸੰਦ ਹੈ,punjabi
+ਅਸੀਂ ਇਮਤਿਹਾਨ ਦੀ ਤਿਆਰੀ ਕਰ ਰਹੇ ਹਾਂ ,punjabi
+ਉਹ ਕਿਤਾਬ ਪੜ੍ਹ ਰਹੀ ਹੈ ,punjabi
+ਮੈਨੂੰ ਪੰਜਾਬੀ ਬੋਲਣੀ ਆਉਂਦੀ ਹੈ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਦਰਵਾਜਾ ਬੰਦ ਕਰੋ,punjabi
+ਮੈਂ ਅੱਜ ਵਿਅਸਤ ਹਾਂ ,punjabi
+ਕੀ ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਸਮਝਦੇ ਹੋ,punjabi
+ਇਹ ਬਹੁਤ ਮਹੱਤਵਪੂਰਨ ਹੈ ,punjabi
+ਮੈਨੂੰ ਇਹ ਐਪ ਪਸੰਦ ਹੈ,punjabi
+ਕੰਪਿਊਟਰ ਬਹੁਤ ਲਾਭਦਾਇਕ ਹੈ,punjabi
+ਮੈਂ ਘਰ ਜਾ ਰਿਹਾ ਹਾਂ ,punjabi
+ਅਸੀਂ ਦੋਸਤ ਹਾਂ ,punjabi
+Hello how are you,english
+What is your name ,english
+I am learning machine learning,english
+This is my college project ,english
+Please help me with this task,english
+Today weather is very nice ,english
+I am going to the market ,english
+SHE IS READING A BOOK,english
+HE PLAYS CRICKET EVERY DAY ,english
+We are preparing for exams ,english
+This application detects languages ,english
+I like programming very much ,english
+ARTIFICIAL INTELLIGENCE IS INTERESTING ,english
+Data science is my favorite subject,english
+I will submit my assignment today,english
+Good morning have a nice day ,english
+I am hungry let's eat,english
+MY LAPTOP IS NOT WORKING,english
+Can you translate this sentence,english
+I need internet connection,english
+मुझे पानी चाहिए,hindi
+आप कैसे हैं,hindi
+मेरा नाम राहुल है,hindi
+मैं कॉलेज जा रहा हूँ ,hindi
+आज मौसम बहुत अच्छा है,hindi
+कृपया मेरी मदद करें ,hindi
+यह मेरा प्रोजेक्ट है ,hindi
+मैं मशीन लर्निंग सीख रहा हूँ ,hindi
+मुझे चाय पसंद है ,hindi
+हम परीक्षा की तैयारी कर रहे हैं,hindi
+वह किताब पढ़ रही है,hindi
+मुझे हिंदी बोलना आता है ,hindi
+कृपया दरवाजा बंद करें ,hindi
+मैं आज व्यस्त हूँ ,hindi
+क्या आप अंग्रेजी समझते हैं ,hindi
+यह बहुत महत्वपूर्ण है ,hindi
+मुझे यह ऐप पसंद है,hindi
+कंप्यूटर बहुत उपयोगी है,hindi
+मैं घर जा रहा हूँ ,hindi
+हम दोस्त हैं ,hindi
+ਸਤ ਸ੍ਰੀ ਅਕਾਲ ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ ,punjabi
+ਮੇਰਾ ਨਾਮ ਅਮਨ ਹੈ,punjabi
+ਮੈਨੂੰ ਪਾਣੀ ਚਾਹੀਦਾ ਹੈ,punjabi
+ਮੈਂ ਕਾਲਜ ਜਾ ਰਿਹਾ ਹਾਂ,punjabi
+ਅੱਜ ਮੌਸਮ ਬਹੁਤ ਵਧੀਆ ਹੈ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਮੇਰੀ ਮਦਦ ਕਰੋ ,punjabi
+ਇਹ ਮੇਰਾ ਪ੍ਰੋਜੈਕਟ ਹੈ,punjabi
+ਮੈਂ ਮਸ਼ੀਨ ਲਰਨਿੰਗ ਸਿੱਖ ਰਿਹਾ ਹਾਂ,punjabi
+ਮੈਨੂੰ ਚਾਹ ਪਸੰਦ ਹੈ ,punjabi
+ਅਸੀਂ ਇਮਤਿਹਾਨ ਦੀ ਤਿਆਰੀ ਕਰ ਰਹੇ ਹਾਂ ,punjabi
+ਉਹ ਕਿਤਾਬ ਪੜ੍ਹ ਰਹੀ ਹੈ ,punjabi
+ਮੈਨੂੰ ਪੰਜਾਬੀ ਬੋਲਣੀ ਆਉਂਦੀ ਹੈ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਦਰਵਾਜਾ ਬੰਦ ਕਰੋ,punjabi
+ਮੈਂ ਅੱਜ ਵਿਅਸਤ ਹਾਂ ,punjabi
+ਕੀ ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਸਮਝਦੇ ਹੋ ,punjabi
+ਇਹ ਬਹੁਤ ਮਹੱਤਵਪੂਰਨ ਹੈ,punjabi
+ਮੈਨੂੰ ਇਹ ਐਪ ਪਸੰਦ ਹੈ,punjabi
+ਕੰਪਿਊਟਰ ਬਹੁਤ ਲਾਭਦਾਇਕ ਹੈ ,punjabi
+ਮੈਂ ਘਰ ਜਾ ਰਿਹਾ ਹਾਂ,punjabi
+ਅਸੀਂ ਦੋਸਤ ਹਾਂ ,punjabi
+Hello how are you ,english
+What is your name ,english
+I am learning machine learning,english
+THIS IS MY COLLEGE PROJECT,english
+Please help me with this task,english
+Today weather is very nice,english
+I AM GOING TO THE MARKET,english
+She is reading a book,english
+He plays cricket every day ,english
+WE ARE PREPARING FOR EXAMS,english
+This application detects languages ,english
+I LIKE PROGRAMMING VERY MUCH,english
+ARTIFICIAL INTELLIGENCE IS INTERESTING ,english
+Data science is my favorite subject ,english
+I WILL SUBMIT MY ASSIGNMENT TODAY,english
+Good morning have a nice day ,english
+I am hungry let's eat ,english
+My laptop is not working,english
+CAN YOU TRANSLATE THIS SENTENCE,english
+I need internet connection,english
+मुझे पानी चाहिए,hindi
+आप कैसे हैं ,hindi
+मेरा नाम राहुल है,hindi
+मैं कॉलेज जा रहा हूँ ,hindi
+आज मौसम बहुत अच्छा है ,hindi
+कृपया मेरी मदद करें,hindi
+यह मेरा प्रोजेक्ट है ,hindi
+मैं मशीन लर्निंग सीख रहा हूँ ,hindi
+मुझे चाय पसंद है,hindi
+हम परीक्षा की तैयारी कर रहे हैं,hindi
+वह किताब पढ़ रही है,hindi
+मुझे हिंदी बोलना आता है ,hindi
+कृपया दरवाजा बंद करें ,hindi
+मैं आज व्यस्त हूँ,hindi
+क्या आप अंग्रेजी समझते हैं,hindi
+यह बहुत महत्वपूर्ण है ,hindi
+मुझे यह ऐप पसंद है ,hindi
+कंप्यूटर बहुत उपयोगी है ,hindi
+मैं घर जा रहा हूँ ,hindi
+हम दोस्त हैं,hindi
+ਸਤ ਸ੍ਰੀ ਅਕਾਲ ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ,punjabi
+ਮੇਰਾ ਨਾਮ ਅਮਨ ਹੈ ,punjabi
+ਮੈਨੂੰ ਪਾਣੀ ਚਾਹੀਦਾ ਹੈ ,punjabi
+ਮੈਂ ਕਾਲਜ ਜਾ ਰਿਹਾ ਹਾਂ,punjabi
+ਅੱਜ ਮੌਸਮ ਬਹੁਤ ਵਧੀਆ ਹੈ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਮੇਰੀ ਮਦਦ ਕਰੋ,punjabi
+ਇਹ ਮੇਰਾ ਪ੍ਰੋਜੈਕਟ ਹੈ,punjabi
+ਮੈਂ ਮਸ਼ੀਨ ਲਰਨਿੰਗ ਸਿੱਖ ਰਿਹਾ ਹਾਂ ,punjabi
+ਮੈਨੂੰ ਚਾਹ ਪਸੰਦ ਹੈ ,punjabi
+ਅਸੀਂ ਇਮਤਿਹਾਨ ਦੀ ਤਿਆਰੀ ਕਰ ਰਹੇ ਹਾਂ ,punjabi
+ਉਹ ਕਿਤਾਬ ਪੜ੍ਹ ਰਹੀ ਹੈ ,punjabi
+ਮੈਨੂੰ ਪੰਜਾਬੀ ਬੋਲਣੀ ਆਉਂਦੀ ਹੈ ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਦਰਵਾਜਾ ਬੰਦ ਕਰੋ,punjabi
+ਮੈਂ ਅੱਜ ਵਿਅਸਤ ਹਾਂ,punjabi
+ਕੀ ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਸਮਝਦੇ ਹੋ,punjabi
+ਇਹ ਬਹੁਤ ਮਹੱਤਵਪੂਰਨ ਹੈ,punjabi
+ਮੈਨੂੰ ਇਹ ਐਪ ਪਸੰਦ ਹੈ ,punjabi
+ਕੰਪਿਊਟਰ ਬਹੁਤ ਲਾਭਦਾਇਕ ਹੈ,punjabi
+ਮੈਂ ਘਰ ਜਾ ਰਿਹਾ ਹਾਂ,punjabi
+ਅਸੀਂ ਦੋਸਤ ਹਾਂ ,punjabi
+Hello how are you ,english
+What is your name ,english
+I AM LEARNING MACHINE LEARNING,english
+This is my college project,english
+Please help me with this task ,english
+TODAY WEATHER IS VERY NICE,english
+I am going to the market,english
+SHE IS READING A BOOK,english
+He plays cricket every day,english
+We are preparing for exams,english
+THIS APPLICATION DETECTS LANGUAGES ,english
+I LIKE PROGRAMMING VERY MUCH,english
+Artificial intelligence is interesting,english
+DATA SCIENCE IS MY FAVORITE SUBJECT ,english
+I will submit my assignment today,english
+Good morning have a nice day,english
+I AM HUNGRY LET'S EAT ,english
+My laptop is not working ,english
+CAN YOU TRANSLATE THIS SENTENCE,english
+I need internet connection,english
+मुझे पानी चाहिए,hindi
+आप कैसे हैं,hindi
+मेरा नाम राहुल है,hindi
+मैं कॉलेज जा रहा हूँ,hindi
+आज मौसम बहुत अच्छा है,hindi
+कृपया मेरी मदद करें ,hindi
+यह मेरा प्रोजेक्ट है,hindi
+मैं मशीन लर्निंग सीख रहा हूँ ,hindi
+मुझे चाय पसंद है,hindi
+हम परीक्षा की तैयारी कर रहे हैं,hindi
+वह किताब पढ़ रही है ,hindi
+मुझे हिंदी बोलना आता है,hindi
+कृपया दरवाजा बंद करें ,hindi
+मैं आज व्यस्त हूँ,hindi
+क्या आप अंग्रेजी समझते हैं,hindi
+यह बहुत महत्वपूर्ण है ,hindi
+मुझे यह ऐप पसंद है ,hindi
+कंप्यूटर बहुत उपयोगी है ,hindi
+मैं घर जा रहा हूँ,hindi
+हम दोस्त हैं,hindi
+ਸਤ ਸ੍ਰੀ ਅਕਾਲ ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ ,punjabi
+ਮੇਰਾ ਨਾਮ ਅਮਨ ਹੈ,punjabi
+ਮੈਨੂੰ ਪਾਣੀ ਚਾਹੀਦਾ ਹੈ ,punjabi
+ਮੈਂ ਕਾਲਜ ਜਾ ਰਿਹਾ ਹਾਂ,punjabi
+ਅੱਜ ਮੌਸਮ ਬਹੁਤ ਵਧੀਆ ਹੈ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਮੇਰੀ ਮਦਦ ਕਰੋ ,punjabi
+ਇਹ ਮੇਰਾ ਪ੍ਰੋਜੈਕਟ ਹੈ,punjabi
+ਮੈਂ ਮਸ਼ੀਨ ਲਰਨਿੰਗ ਸਿੱਖ ਰਿਹਾ ਹਾਂ ,punjabi
+ਮੈਨੂੰ ਚਾਹ ਪਸੰਦ ਹੈ,punjabi
+ਅਸੀਂ ਇਮਤਿਹਾਨ ਦੀ ਤਿਆਰੀ ਕਰ ਰਹੇ ਹਾਂ ,punjabi
+ਉਹ ਕਿਤਾਬ ਪੜ੍ਹ ਰਹੀ ਹੈ ,punjabi
+ਮੈਨੂੰ ਪੰਜਾਬੀ ਬੋਲਣੀ ਆਉਂਦੀ ਹੈ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਦਰਵਾਜਾ ਬੰਦ ਕਰੋ ,punjabi
+ਮੈਂ ਅੱਜ ਵਿਅਸਤ ਹਾਂ,punjabi
+ਕੀ ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਸਮਝਦੇ ਹੋ,punjabi
+ਇਹ ਬਹੁਤ ਮਹੱਤਵਪੂਰਨ ਹੈ ,punjabi
+ਮੈਨੂੰ ਇਹ ਐਪ ਪਸੰਦ ਹੈ ,punjabi
+ਕੰਪਿਊਟਰ ਬਹੁਤ ਲਾਭਦਾਇਕ ਹੈ ,punjabi
+ਮੈਂ ਘਰ ਜਾ ਰਿਹਾ ਹਾਂ,punjabi
+ਅਸੀਂ ਦੋਸਤ ਹਾਂ,punjabi
+HELLO HOW ARE YOU ,english
+WHAT IS YOUR NAME,english
+I am learning machine learning,english
+This is my college project,english
+Please help me with this task,english
+Today weather is very nice,english
+I AM GOING TO THE MARKET ,english
+She is reading a book,english
+He plays cricket every day,english
+WE ARE PREPARING FOR EXAMS ,english
+This application detects languages,english
+I like programming very much,english
+Artificial intelligence is interesting,english
+Data science is my favorite subject,english
+I will submit my assignment today ,english
+Good morning have a nice day ,english
+I AM HUNGRY LET'S EAT,english
+My laptop is not working ,english
+Can you translate this sentence ,english
+I NEED INTERNET CONNECTION ,english
+मुझे पानी चाहिए,hindi
+आप कैसे हैं,hindi
+मेरा नाम राहुल है ,hindi
+मैं कॉलेज जा रहा हूँ ,hindi
+आज मौसम बहुत अच्छा है,hindi
+कृपया मेरी मदद करें ,hindi
+यह मेरा प्रोजेक्ट है,hindi
+मैं मशीन लर्निंग सीख रहा हूँ,hindi
+मुझे चाय पसंद है,hindi
+हम परीक्षा की तैयारी कर रहे हैं ,hindi
+वह किताब पढ़ रही है ,hindi
+मुझे हिंदी बोलना आता है ,hindi
+कृपया दरवाजा बंद करें ,hindi
+मैं आज व्यस्त हूँ,hindi
+क्या आप अंग्रेजी समझते हैं,hindi
+यह बहुत महत्वपूर्ण है,hindi
+मुझे यह ऐप पसंद है ,hindi
+कंप्यूटर बहुत उपयोगी है,hindi
+मैं घर जा रहा हूँ ,hindi
+हम दोस्त हैं,hindi
+ਸਤ ਸ੍ਰੀ ਅਕਾਲ ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ,punjabi
+ਮੇਰਾ ਨਾਮ ਅਮਨ ਹੈ ,punjabi
+ਮੈਨੂੰ ਪਾਣੀ ਚਾਹੀਦਾ ਹੈ,punjabi
+ਮੈਂ ਕਾਲਜ ਜਾ ਰਿਹਾ ਹਾਂ,punjabi
+ਅੱਜ ਮੌਸਮ ਬਹੁਤ ਵਧੀਆ ਹੈ ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਮੇਰੀ ਮਦਦ ਕਰੋ ,punjabi
+ਇਹ ਮੇਰਾ ਪ੍ਰੋਜੈਕਟ ਹੈ ,punjabi
+ਮੈਂ ਮਸ਼ੀਨ ਲਰਨਿੰਗ ਸਿੱਖ ਰਿਹਾ ਹਾਂ,punjabi
+ਮੈਨੂੰ ਚਾਹ ਪਸੰਦ ਹੈ,punjabi
+ਅਸੀਂ ਇਮਤਿਹਾਨ ਦੀ ਤਿਆਰੀ ਕਰ ਰਹੇ ਹਾਂ,punjabi
+ਉਹ ਕਿਤਾਬ ਪੜ੍ਹ ਰਹੀ ਹੈ ,punjabi
+ਮੈਨੂੰ ਪੰਜਾਬੀ ਬੋਲਣੀ ਆਉਂਦੀ ਹੈ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਦਰਵਾਜਾ ਬੰਦ ਕਰੋ ,punjabi
+ਮੈਂ ਅੱਜ ਵਿਅਸਤ ਹਾਂ,punjabi
+ਕੀ ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਸਮਝਦੇ ਹੋ,punjabi
+ਇਹ ਬਹੁਤ ਮਹੱਤਵਪੂਰਨ ਹੈ,punjabi
+ਮੈਨੂੰ ਇਹ ਐਪ ਪਸੰਦ ਹੈ ,punjabi
+ਕੰਪਿਊਟਰ ਬਹੁਤ ਲਾਭਦਾਇਕ ਹੈ,punjabi
+ਮੈਂ ਘਰ ਜਾ ਰਿਹਾ ਹਾਂ,punjabi
+ਅਸੀਂ ਦੋਸਤ ਹਾਂ,punjabi
+Hello how are you,english
+WHAT IS YOUR NAME ,english
+I am learning machine learning,english
+This is my college project,english
+Please help me with this task,english
+Today weather is very nice,english
+I am going to the market,english
+She is reading a book,english
+He plays cricket every day ,english
+We are preparing for exams ,english
+THIS APPLICATION DETECTS LANGUAGES ,english
+I like programming very much ,english
+Artificial intelligence is interesting,english
+DATA SCIENCE IS MY FAVORITE SUBJECT ,english
+I will submit my assignment today ,english
+Good morning have a nice day,english
+I am hungry let's eat ,english
+My laptop is not working ,english
+Can you translate this sentence ,english
+I NEED INTERNET CONNECTION ,english
+मुझे पानी चाहिए ,hindi
+आप कैसे हैं ,hindi
+मेरा नाम राहुल है ,hindi
+मैं कॉलेज जा रहा हूँ,hindi
+आज मौसम बहुत अच्छा है,hindi
+कृपया मेरी मदद करें ,hindi
+यह मेरा प्रोजेक्ट है ,hindi
+मैं मशीन लर्निंग सीख रहा हूँ ,hindi
+मुझे चाय पसंद है,hindi
+हम परीक्षा की तैयारी कर रहे हैं,hindi
+वह किताब पढ़ रही है ,hindi
+मुझे हिंदी बोलना आता है ,hindi
+कृपया दरवाजा बंद करें ,hindi
+मैं आज व्यस्त हूँ ,hindi
+क्या आप अंग्रेजी समझते हैं ,hindi
+यह बहुत महत्वपूर्ण है ,hindi
+मुझे यह ऐप पसंद है,hindi
+कंप्यूटर बहुत उपयोगी है ,hindi
+मैं घर जा रहा हूँ,hindi
+हम दोस्त हैं,hindi
+ਸਤ ਸ੍ਰੀ ਅਕਾਲ ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ,punjabi
+ਮੇਰਾ ਨਾਮ ਅਮਨ ਹੈ,punjabi
+ਮੈਨੂੰ ਪਾਣੀ ਚਾਹੀਦਾ ਹੈ,punjabi
+ਮੈਂ ਕਾਲਜ ਜਾ ਰਿਹਾ ਹਾਂ,punjabi
+ਅੱਜ ਮੌਸਮ ਬਹੁਤ ਵਧੀਆ ਹੈ ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਮੇਰੀ ਮਦਦ ਕਰੋ,punjabi
+ਇਹ ਮੇਰਾ ਪ੍ਰੋਜੈਕਟ ਹੈ ,punjabi
+ਮੈਂ ਮਸ਼ੀਨ ਲਰਨਿੰਗ ਸਿੱਖ ਰਿਹਾ ਹਾਂ,punjabi
+ਮੈਨੂੰ ਚਾਹ ਪਸੰਦ ਹੈ ,punjabi
+ਅਸੀਂ ਇਮਤਿਹਾਨ ਦੀ ਤਿਆਰੀ ਕਰ ਰਹੇ ਹਾਂ ,punjabi
+ਉਹ ਕਿਤਾਬ ਪੜ੍ਹ ਰਹੀ ਹੈ ,punjabi
+ਮੈਨੂੰ ਪੰਜਾਬੀ ਬੋਲਣੀ ਆਉਂਦੀ ਹੈ ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਦਰਵਾਜਾ ਬੰਦ ਕਰੋ ,punjabi
+ਮੈਂ ਅੱਜ ਵਿਅਸਤ ਹਾਂ,punjabi
+ਕੀ ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਸਮਝਦੇ ਹੋ ,punjabi
+ਇਹ ਬਹੁਤ ਮਹੱਤਵਪੂਰਨ ਹੈ ,punjabi
+ਮੈਨੂੰ ਇਹ ਐਪ ਪਸੰਦ ਹੈ ,punjabi
+ਕੰਪਿਊਟਰ ਬਹੁਤ ਲਾਭਦਾਇਕ ਹੈ,punjabi
+ਮੈਂ ਘਰ ਜਾ ਰਿਹਾ ਹਾਂ,punjabi
+ਅਸੀਂ ਦੋਸਤ ਹਾਂ,punjabi
+Hello how are you,english
+What is your name ,english
+I am learning machine learning,english
+THIS IS MY COLLEGE PROJECT,english
+Please help me with this task,english
+Today weather is very nice,english
+I am going to the market ,english
+SHE IS READING A BOOK ,english
+He plays cricket every day ,english
+WE ARE PREPARING FOR EXAMS,english
+This application detects languages ,english
+I like programming very much,english
+Artificial intelligence is interesting,english
+DATA SCIENCE IS MY FAVORITE SUBJECT ,english
+I WILL SUBMIT MY ASSIGNMENT TODAY ,english
+Good morning have a nice day,english
+I am hungry let's eat,english
+My laptop is not working,english
+CAN YOU TRANSLATE THIS SENTENCE,english
+I need internet connection,english
+मुझे पानी चाहिए,hindi
+आप कैसे हैं,hindi
+मेरा नाम राहुल है,hindi
+मैं कॉलेज जा रहा हूँ,hindi
+आज मौसम बहुत अच्छा है ,hindi
+कृपया मेरी मदद करें,hindi
+यह मेरा प्रोजेक्ट है,hindi
+मैं मशीन लर्निंग सीख रहा हूँ ,hindi
+मुझे चाय पसंद है,hindi
+हम परीक्षा की तैयारी कर रहे हैं,hindi
+वह किताब पढ़ रही है,hindi
+मुझे हिंदी बोलना आता है,hindi
+कृपया दरवाजा बंद करें,hindi
+मैं आज व्यस्त हूँ ,hindi
+क्या आप अंग्रेजी समझते हैं,hindi
+यह बहुत महत्वपूर्ण है,hindi
+मुझे यह ऐप पसंद है ,hindi
+कंप्यूटर बहुत उपयोगी है,hindi
+मैं घर जा रहा हूँ,hindi
+हम दोस्त हैं,hindi
+ਸਤ ਸ੍ਰੀ ਅਕਾਲ ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ ,punjabi
+ਮੇਰਾ ਨਾਮ ਅਮਨ ਹੈ ,punjabi
+ਮੈਨੂੰ ਪਾਣੀ ਚਾਹੀਦਾ ਹੈ ,punjabi
+ਮੈਂ ਕਾਲਜ ਜਾ ਰਿਹਾ ਹਾਂ,punjabi
+ਅੱਜ ਮੌਸਮ ਬਹੁਤ ਵਧੀਆ ਹੈ ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਮੇਰੀ ਮਦਦ ਕਰੋ,punjabi
+ਇਹ ਮੇਰਾ ਪ੍ਰੋਜੈਕਟ ਹੈ,punjabi
+ਮੈਂ ਮਸ਼ੀਨ ਲਰਨਿੰਗ ਸਿੱਖ ਰਿਹਾ ਹਾਂ ,punjabi
+ਮੈਨੂੰ ਚਾਹ ਪਸੰਦ ਹੈ ,punjabi
+ਅਸੀਂ ਇਮਤਿਹਾਨ ਦੀ ਤਿਆਰੀ ਕਰ ਰਹੇ ਹਾਂ,punjabi
+ਉਹ ਕਿਤਾਬ ਪੜ੍ਹ ਰਹੀ ਹੈ ,punjabi
+ਮੈਨੂੰ ਪੰਜਾਬੀ ਬੋਲਣੀ ਆਉਂਦੀ ਹੈ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਦਰਵਾਜਾ ਬੰਦ ਕਰੋ,punjabi
+ਮੈਂ ਅੱਜ ਵਿਅਸਤ ਹਾਂ,punjabi
+ਕੀ ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਸਮਝਦੇ ਹੋ ,punjabi
+ਇਹ ਬਹੁਤ ਮਹੱਤਵਪੂਰਨ ਹੈ ,punjabi
+ਮੈਨੂੰ ਇਹ ਐਪ ਪਸੰਦ ਹੈ ,punjabi
+ਕੰਪਿਊਟਰ ਬਹੁਤ ਲਾਭਦਾਇਕ ਹੈ,punjabi
+ਮੈਂ ਘਰ ਜਾ ਰਿਹਾ ਹਾਂ,punjabi
+ਅਸੀਂ ਦੋਸਤ ਹਾਂ ,punjabi
+Hello how are you ,english
+WHAT IS YOUR NAME,english
+I AM LEARNING MACHINE LEARNING ,english
+This is my college project ,english
+PLEASE HELP ME WITH THIS TASK ,english
+TODAY WEATHER IS VERY NICE,english
+I AM GOING TO THE MARKET ,english
+She is reading a book,english
+He plays cricket every day,english
+We are preparing for exams,english
+This application detects languages,english
+I LIKE PROGRAMMING VERY MUCH,english
+Artificial intelligence is interesting ,english
+Data science is my favorite subject,english
+I will submit my assignment today,english
+GOOD MORNING HAVE A NICE DAY ,english
+I am hungry let's eat,english
+My laptop is not working,english
+CAN YOU TRANSLATE THIS SENTENCE,english
+I need internet connection,english
+मुझे पानी चाहिए,hindi
+आप कैसे हैं,hindi
+मेरा नाम राहुल है ,hindi
+मैं कॉलेज जा रहा हूँ,hindi
+आज मौसम बहुत अच्छा है ,hindi
+कृपया मेरी मदद करें,hindi
+यह मेरा प्रोजेक्ट है,hindi
+मैं मशीन लर्निंग सीख रहा हूँ,hindi
+मुझे चाय पसंद है ,hindi
+हम परीक्षा की तैयारी कर रहे हैं,hindi
+वह किताब पढ़ रही है ,hindi
+मुझे हिंदी बोलना आता है,hindi
+कृपया दरवाजा बंद करें,hindi
+मैं आज व्यस्त हूँ ,hindi
+क्या आप अंग्रेजी समझते हैं ,hindi
+यह बहुत महत्वपूर्ण है ,hindi
+मुझे यह ऐप पसंद है ,hindi
+कंप्यूटर बहुत उपयोगी है,hindi
+मैं घर जा रहा हूँ,hindi
+हम दोस्त हैं,hindi
+ਸਤ ਸ੍ਰੀ ਅਕਾਲ ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ ,punjabi
+ਮੇਰਾ ਨਾਮ ਅਮਨ ਹੈ,punjabi
+ਮੈਨੂੰ ਪਾਣੀ ਚਾਹੀਦਾ ਹੈ ,punjabi
+ਮੈਂ ਕਾਲਜ ਜਾ ਰਿਹਾ ਹਾਂ ,punjabi
+ਅੱਜ ਮੌਸਮ ਬਹੁਤ ਵਧੀਆ ਹੈ ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਮੇਰੀ ਮਦਦ ਕਰੋ,punjabi
+ਇਹ ਮੇਰਾ ਪ੍ਰੋਜੈਕਟ ਹੈ ,punjabi
+ਮੈਂ ਮਸ਼ੀਨ ਲਰਨਿੰਗ ਸਿੱਖ ਰਿਹਾ ਹਾਂ ,punjabi
+ਮੈਨੂੰ ਚਾਹ ਪਸੰਦ ਹੈ ,punjabi
+ਅਸੀਂ ਇਮਤਿਹਾਨ ਦੀ ਤਿਆਰੀ ਕਰ ਰਹੇ ਹਾਂ ,punjabi
+ਉਹ ਕਿਤਾਬ ਪੜ੍ਹ ਰਹੀ ਹੈ ,punjabi
+ਮੈਨੂੰ ਪੰਜਾਬੀ ਬੋਲਣੀ ਆਉਂਦੀ ਹੈ ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਦਰਵਾਜਾ ਬੰਦ ਕਰੋ ,punjabi
+ਮੈਂ ਅੱਜ ਵਿਅਸਤ ਹਾਂ ,punjabi
+ਕੀ ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਸਮਝਦੇ ਹੋ,punjabi
+ਇਹ ਬਹੁਤ ਮਹੱਤਵਪੂਰਨ ਹੈ,punjabi
+ਮੈਨੂੰ ਇਹ ਐਪ ਪਸੰਦ ਹੈ,punjabi
+ਕੰਪਿਊਟਰ ਬਹੁਤ ਲਾਭਦਾਇਕ ਹੈ ,punjabi
+ਮੈਂ ਘਰ ਜਾ ਰਿਹਾ ਹਾਂ,punjabi
+ਅਸੀਂ ਦੋਸਤ ਹਾਂ,punjabi
+HELLO HOW ARE YOU,english
+WHAT IS YOUR NAME ,english
+I AM LEARNING MACHINE LEARNING ,english
+This is my college project ,english
+PLEASE HELP ME WITH THIS TASK,english
+Today weather is very nice,english
+I AM GOING TO THE MARKET,english
+She is reading a book ,english
+He plays cricket every day ,english
+We are preparing for exams ,english
+This application detects languages,english
+I like programming very much ,english
+Artificial intelligence is interesting,english
+Data science is my favorite subject,english
+I will submit my assignment today,english
+GOOD MORNING HAVE A NICE DAY ,english
+I am hungry let's eat,english
+My laptop is not working,english
+CAN YOU TRANSLATE THIS SENTENCE ,english
+I need internet connection,english
+मुझे पानी चाहिए ,hindi
+आप कैसे हैं,hindi
+मेरा नाम राहुल है ,hindi
+मैं कॉलेज जा रहा हूँ ,hindi
+आज मौसम बहुत अच्छा है,hindi
+कृपया मेरी मदद करें,hindi
+यह मेरा प्रोजेक्ट है,hindi
+मैं मशीन लर्निंग सीख रहा हूँ,hindi
+मुझे चाय पसंद है,hindi
+हम परीक्षा की तैयारी कर रहे हैं,hindi
+वह किताब पढ़ रही है ,hindi
+मुझे हिंदी बोलना आता है,hindi
+कृपया दरवाजा बंद करें ,hindi
+मैं आज व्यस्त हूँ ,hindi
+क्या आप अंग्रेजी समझते हैं ,hindi
+यह बहुत महत्वपूर्ण है,hindi
+मुझे यह ऐप पसंद है ,hindi
+कंप्यूटर बहुत उपयोगी है,hindi
+मैं घर जा रहा हूँ,hindi
+हम दोस्त हैं ,hindi
+ਸਤ ਸ੍ਰੀ ਅਕਾਲ ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ ,punjabi
+ਮੇਰਾ ਨਾਮ ਅਮਨ ਹੈ,punjabi
+ਮੈਨੂੰ ਪਾਣੀ ਚਾਹੀਦਾ ਹੈ ,punjabi
+ਮੈਂ ਕਾਲਜ ਜਾ ਰਿਹਾ ਹਾਂ,punjabi
+ਅੱਜ ਮੌਸਮ ਬਹੁਤ ਵਧੀਆ ਹੈ ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਮੇਰੀ ਮਦਦ ਕਰੋ ,punjabi
+ਇਹ ਮੇਰਾ ਪ੍ਰੋਜੈਕਟ ਹੈ ,punjabi
+ਮੈਂ ਮਸ਼ੀਨ ਲਰਨਿੰਗ ਸਿੱਖ ਰਿਹਾ ਹਾਂ,punjabi
+ਮੈਨੂੰ ਚਾਹ ਪਸੰਦ ਹੈ ,punjabi
+ਅਸੀਂ ਇਮਤਿਹਾਨ ਦੀ ਤਿਆਰੀ ਕਰ ਰਹੇ ਹਾਂ,punjabi
+ਉਹ ਕਿਤਾਬ ਪੜ੍ਹ ਰਹੀ ਹੈ,punjabi
+ਮੈਨੂੰ ਪੰਜਾਬੀ ਬੋਲਣੀ ਆਉਂਦੀ ਹੈ ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਦਰਵਾਜਾ ਬੰਦ ਕਰੋ,punjabi
+ਮੈਂ ਅੱਜ ਵਿਅਸਤ ਹਾਂ ,punjabi
+ਕੀ ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਸਮਝਦੇ ਹੋ,punjabi
+ਇਹ ਬਹੁਤ ਮਹੱਤਵਪੂਰਨ ਹੈ,punjabi
+ਮੈਨੂੰ ਇਹ ਐਪ ਪਸੰਦ ਹੈ,punjabi
+ਕੰਪਿਊਟਰ ਬਹੁਤ ਲਾਭਦਾਇਕ ਹੈ ,punjabi
+ਮੈਂ ਘਰ ਜਾ ਰਿਹਾ ਹਾਂ ,punjabi
+ਅਸੀਂ ਦੋਸਤ ਹਾਂ,punjabi
+Hello how are you,english
+WHAT IS YOUR NAME,english
+I am learning machine learning,english
+This is my college project,english
+PLEASE HELP ME WITH THIS TASK,english
+Today weather is very nice,english
+I am going to the market ,english
+She is reading a book ,english
+He plays cricket every day ,english
+WE ARE PREPARING FOR EXAMS,english
+This application detects languages,english
+I like programming very much ,english
+ARTIFICIAL INTELLIGENCE IS INTERESTING ,english
+DATA SCIENCE IS MY FAVORITE SUBJECT,english
+I will submit my assignment today,english
+Good morning have a nice day ,english
+I am hungry let's eat,english
+MY LAPTOP IS NOT WORKING,english
+Can you translate this sentence ,english
+I need internet connection ,english
+मुझे पानी चाहिए ,hindi
+आप कैसे हैं,hindi
+मेरा नाम राहुल है,hindi
+मैं कॉलेज जा रहा हूँ,hindi
+आज मौसम बहुत अच्छा है,hindi
+कृपया मेरी मदद करें,hindi
+यह मेरा प्रोजेक्ट है ,hindi
+मैं मशीन लर्निंग सीख रहा हूँ,hindi
+मुझे चाय पसंद है ,hindi
+हम परीक्षा की तैयारी कर रहे हैं,hindi
+वह किताब पढ़ रही है ,hindi
+मुझे हिंदी बोलना आता है,hindi
+कृपया दरवाजा बंद करें ,hindi
+मैं आज व्यस्त हूँ ,hindi
+क्या आप अंग्रेजी समझते हैं,hindi
+यह बहुत महत्वपूर्ण है ,hindi
+मुझे यह ऐप पसंद है,hindi
+कंप्यूटर बहुत उपयोगी है ,hindi
+मैं घर जा रहा हूँ,hindi
+हम दोस्त हैं,hindi
+ਸਤ ਸ੍ਰੀ ਅਕਾਲ ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ,punjabi
+ਮੇਰਾ ਨਾਮ ਅਮਨ ਹੈ,punjabi
+ਮੈਨੂੰ ਪਾਣੀ ਚਾਹੀਦਾ ਹੈ ,punjabi
+ਮੈਂ ਕਾਲਜ ਜਾ ਰਿਹਾ ਹਾਂ,punjabi
+ਅੱਜ ਮੌਸਮ ਬਹੁਤ ਵਧੀਆ ਹੈ ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਮੇਰੀ ਮਦਦ ਕਰੋ,punjabi
+ਇਹ ਮੇਰਾ ਪ੍ਰੋਜੈਕਟ ਹੈ,punjabi
+ਮੈਂ ਮਸ਼ੀਨ ਲਰਨਿੰਗ ਸਿੱਖ ਰਿਹਾ ਹਾਂ,punjabi
+ਮੈਨੂੰ ਚਾਹ ਪਸੰਦ ਹੈ,punjabi
+ਅਸੀਂ ਇਮਤਿਹਾਨ ਦੀ ਤਿਆਰੀ ਕਰ ਰਹੇ ਹਾਂ,punjabi
+ਉਹ ਕਿਤਾਬ ਪੜ੍ਹ ਰਹੀ ਹੈ,punjabi
+ਮੈਨੂੰ ਪੰਜਾਬੀ ਬੋਲਣੀ ਆਉਂਦੀ ਹੈ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਦਰਵਾਜਾ ਬੰਦ ਕਰੋ ,punjabi
+ਮੈਂ ਅੱਜ ਵਿਅਸਤ ਹਾਂ ,punjabi
+ਕੀ ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਸਮਝਦੇ ਹੋ,punjabi
+ਇਹ ਬਹੁਤ ਮਹੱਤਵਪੂਰਨ ਹੈ,punjabi
+ਮੈਨੂੰ ਇਹ ਐਪ ਪਸੰਦ ਹੈ,punjabi
+ਕੰਪਿਊਟਰ ਬਹੁਤ ਲਾਭਦਾਇਕ ਹੈ ,punjabi
+ਮੈਂ ਘਰ ਜਾ ਰਿਹਾ ਹਾਂ,punjabi
+ਅਸੀਂ ਦੋਸਤ ਹਾਂ,punjabi
+Hello how are you,english
+What is your name ,english
+I am learning machine learning,english
+This is my college project,english
+Please help me with this task,english
+Today weather is very nice,english
+I AM GOING TO THE MARKET,english
+She is reading a book ,english
+He plays cricket every day ,english
+WE ARE PREPARING FOR EXAMS ,english
+This application detects languages ,english
+I like programming very much,english
+Artificial intelligence is interesting ,english
+Data science is my favorite subject,english
+I WILL SUBMIT MY ASSIGNMENT TODAY ,english
+Good morning have a nice day ,english
+I AM HUNGRY LET'S EAT ,english
+My laptop is not working,english
+CAN YOU TRANSLATE THIS SENTENCE,english
+I need internet connection ,english
+मुझे पानी चाहिए ,hindi
+आप कैसे हैं ,hindi
+मेरा नाम राहुल है ,hindi
+मैं कॉलेज जा रहा हूँ,hindi
+आज मौसम बहुत अच्छा है,hindi
+कृपया मेरी मदद करें ,hindi
+यह मेरा प्रोजेक्ट है ,hindi
+मैं मशीन लर्निंग सीख रहा हूँ ,hindi
+मुझे चाय पसंद है,hindi
+हम परीक्षा की तैयारी कर रहे हैं,hindi
+वह किताब पढ़ रही है ,hindi
+मुझे हिंदी बोलना आता है,hindi
+कृपया दरवाजा बंद करें ,hindi
+मैं आज व्यस्त हूँ ,hindi
+क्या आप अंग्रेजी समझते हैं ,hindi
+यह बहुत महत्वपूर्ण है,hindi
+मुझे यह ऐप पसंद है ,hindi
+कंप्यूटर बहुत उपयोगी है,hindi
+मैं घर जा रहा हूँ,hindi
+हम दोस्त हैं ,hindi
+ਸਤ ਸ੍ਰੀ ਅਕਾਲ ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ ,punjabi
+ਮੇਰਾ ਨਾਮ ਅਮਨ ਹੈ ,punjabi
+ਮੈਨੂੰ ਪਾਣੀ ਚਾਹੀਦਾ ਹੈ,punjabi
+ਮੈਂ ਕਾਲਜ ਜਾ ਰਿਹਾ ਹਾਂ,punjabi
+ਅੱਜ ਮੌਸਮ ਬਹੁਤ ਵਧੀਆ ਹੈ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਮੇਰੀ ਮਦਦ ਕਰੋ,punjabi
+ਇਹ ਮੇਰਾ ਪ੍ਰੋਜੈਕਟ ਹੈ,punjabi
+ਮੈਂ ਮਸ਼ੀਨ ਲਰਨਿੰਗ ਸਿੱਖ ਰਿਹਾ ਹਾਂ ,punjabi
+ਮੈਨੂੰ ਚਾਹ ਪਸੰਦ ਹੈ ,punjabi
+ਅਸੀਂ ਇਮਤਿਹਾਨ ਦੀ ਤਿਆਰੀ ਕਰ ਰਹੇ ਹਾਂ,punjabi
+ਉਹ ਕਿਤਾਬ ਪੜ੍ਹ ਰਹੀ ਹੈ,punjabi
+ਮੈਨੂੰ ਪੰਜਾਬੀ ਬੋਲਣੀ ਆਉਂਦੀ ਹੈ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਦਰਵਾਜਾ ਬੰਦ ਕਰੋ ,punjabi
+ਮੈਂ ਅੱਜ ਵਿਅਸਤ ਹਾਂ ,punjabi
+ਕੀ ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਸਮਝਦੇ ਹੋ,punjabi
+ਇਹ ਬਹੁਤ ਮਹੱਤਵਪੂਰਨ ਹੈ ,punjabi
+ਮੈਨੂੰ ਇਹ ਐਪ ਪਸੰਦ ਹੈ,punjabi
+ਕੰਪਿਊਟਰ ਬਹੁਤ ਲਾਭਦਾਇਕ ਹੈ,punjabi
+ਮੈਂ ਘਰ ਜਾ ਰਿਹਾ ਹਾਂ,punjabi
+ਅਸੀਂ ਦੋਸਤ ਹਾਂ,punjabi
+Hello how are you,english
+What is your name ,english
+I AM LEARNING MACHINE LEARNING,english
+This is my college project,english
+Please help me with this task ,english
+Today weather is very nice ,english
+I AM GOING TO THE MARKET,english
+She is reading a book,english
+He plays cricket every day ,english
+We are preparing for exams,english
+THIS APPLICATION DETECTS LANGUAGES ,english
+I like programming very much ,english
+Artificial intelligence is interesting,english
+DATA SCIENCE IS MY FAVORITE SUBJECT ,english
+I will submit my assignment today ,english
+Good morning have a nice day,english
+I am hungry let's eat,english
+MY LAPTOP IS NOT WORKING ,english
+Can you translate this sentence ,english
+I need internet connection,english
+मुझे पानी चाहिए ,hindi
+आप कैसे हैं ,hindi
+मेरा नाम राहुल है,hindi
+मैं कॉलेज जा रहा हूँ ,hindi
+आज मौसम बहुत अच्छा है,hindi
+कृपया मेरी मदद करें,hindi
+यह मेरा प्रोजेक्ट है ,hindi
+मैं मशीन लर्निंग सीख रहा हूँ,hindi
+मुझे चाय पसंद है,hindi
+हम परीक्षा की तैयारी कर रहे हैं ,hindi
+वह किताब पढ़ रही है ,hindi
+मुझे हिंदी बोलना आता है,hindi
+कृपया दरवाजा बंद करें,hindi
+मैं आज व्यस्त हूँ,hindi
+क्या आप अंग्रेजी समझते हैं,hindi
+यह बहुत महत्वपूर्ण है,hindi
+मुझे यह ऐप पसंद है ,hindi
+कंप्यूटर बहुत उपयोगी है,hindi
+मैं घर जा रहा हूँ ,hindi
+हम दोस्त हैं ,hindi
+ਸਤ ਸ੍ਰੀ ਅਕਾਲ ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ,punjabi
+ਮੇਰਾ ਨਾਮ ਅਮਨ ਹੈ ,punjabi
+ਮੈਨੂੰ ਪਾਣੀ ਚਾਹੀਦਾ ਹੈ,punjabi
+ਮੈਂ ਕਾਲਜ ਜਾ ਰਿਹਾ ਹਾਂ,punjabi
+ਅੱਜ ਮੌਸਮ ਬਹੁਤ ਵਧੀਆ ਹੈ ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਮੇਰੀ ਮਦਦ ਕਰੋ ,punjabi
+ਇਹ ਮੇਰਾ ਪ੍ਰੋਜੈਕਟ ਹੈ ,punjabi
+ਮੈਂ ਮਸ਼ੀਨ ਲਰਨਿੰਗ ਸਿੱਖ ਰਿਹਾ ਹਾਂ ,punjabi
+ਮੈਨੂੰ ਚਾਹ ਪਸੰਦ ਹੈ ,punjabi
+ਅਸੀਂ ਇਮਤਿਹਾਨ ਦੀ ਤਿਆਰੀ ਕਰ ਰਹੇ ਹਾਂ,punjabi
+ਉਹ ਕਿਤਾਬ ਪੜ੍ਹ ਰਹੀ ਹੈ ,punjabi
+ਮੈਨੂੰ ਪੰਜਾਬੀ ਬੋਲਣੀ ਆਉਂਦੀ ਹੈ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਦਰਵਾਜਾ ਬੰਦ ਕਰੋ ,punjabi
+ਮੈਂ ਅੱਜ ਵਿਅਸਤ ਹਾਂ,punjabi
+ਕੀ ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਸਮਝਦੇ ਹੋ ,punjabi
+ਇਹ ਬਹੁਤ ਮਹੱਤਵਪੂਰਨ ਹੈ ,punjabi
+ਮੈਨੂੰ ਇਹ ਐਪ ਪਸੰਦ ਹੈ ,punjabi
+ਕੰਪਿਊਟਰ ਬਹੁਤ ਲਾਭਦਾਇਕ ਹੈ,punjabi
+ਮੈਂ ਘਰ ਜਾ ਰਿਹਾ ਹਾਂ,punjabi
+ਅਸੀਂ ਦੋਸਤ ਹਾਂ ,punjabi
+Hello how are you ,english
+What is your name ,english
+I am learning machine learning,english
+This is my college project ,english
+Please help me with this task,english
+Today weather is very nice ,english
+I am going to the market ,english
+SHE IS READING A BOOK,english
+He plays cricket every day ,english
+WE ARE PREPARING FOR EXAMS,english
+This application detects languages,english
+I like programming very much,english
+Artificial intelligence is interesting,english
+Data science is my favorite subject ,english
+I WILL SUBMIT MY ASSIGNMENT TODAY,english
+Good morning have a nice day ,english
+I am hungry let's eat,english
+My laptop is not working ,english
+Can you translate this sentence,english
+I NEED INTERNET CONNECTION ,english
+मुझे पानी चाहिए,hindi
+आप कैसे हैं,hindi
+मेरा नाम राहुल है ,hindi
+मैं कॉलेज जा रहा हूँ,hindi
+आज मौसम बहुत अच्छा है ,hindi
+कृपया मेरी मदद करें,hindi
+यह मेरा प्रोजेक्ट है,hindi
+मैं मशीन लर्निंग सीख रहा हूँ ,hindi
+मुझे चाय पसंद है ,hindi
+हम परीक्षा की तैयारी कर रहे हैं ,hindi
+वह किताब पढ़ रही है,hindi
+मुझे हिंदी बोलना आता है,hindi
+कृपया दरवाजा बंद करें ,hindi
+मैं आज व्यस्त हूँ,hindi
+क्या आप अंग्रेजी समझते हैं ,hindi
+यह बहुत महत्वपूर्ण है,hindi
+मुझे यह ऐप पसंद है,hindi
+कंप्यूटर बहुत उपयोगी है,hindi
+मैं घर जा रहा हूँ,hindi
+हम दोस्त हैं,hindi
+ਸਤ ਸ੍ਰੀ ਅਕਾਲ ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ,punjabi
+ਮੇਰਾ ਨਾਮ ਅਮਨ ਹੈ ,punjabi
+ਮੈਨੂੰ ਪਾਣੀ ਚਾਹੀਦਾ ਹੈ ,punjabi
+ਮੈਂ ਕਾਲਜ ਜਾ ਰਿਹਾ ਹਾਂ ,punjabi
+ਅੱਜ ਮੌਸਮ ਬਹੁਤ ਵਧੀਆ ਹੈ ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਮੇਰੀ ਮਦਦ ਕਰੋ ,punjabi
+ਇਹ ਮੇਰਾ ਪ੍ਰੋਜੈਕਟ ਹੈ ,punjabi
+ਮੈਂ ਮਸ਼ੀਨ ਲਰਨਿੰਗ ਸਿੱਖ ਰਿਹਾ ਹਾਂ ,punjabi
+ਮੈਨੂੰ ਚਾਹ ਪਸੰਦ ਹੈ,punjabi
+ਅਸੀਂ ਇਮਤਿਹਾਨ ਦੀ ਤਿਆਰੀ ਕਰ ਰਹੇ ਹਾਂ ,punjabi
+ਉਹ ਕਿਤਾਬ ਪੜ੍ਹ ਰਹੀ ਹੈ,punjabi
+ਮੈਨੂੰ ਪੰਜਾਬੀ ਬੋਲਣੀ ਆਉਂਦੀ ਹੈ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਦਰਵਾਜਾ ਬੰਦ ਕਰੋ,punjabi
+ਮੈਂ ਅੱਜ ਵਿਅਸਤ ਹਾਂ,punjabi
+ਕੀ ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਸਮਝਦੇ ਹੋ,punjabi
+ਇਹ ਬਹੁਤ ਮਹੱਤਵਪੂਰਨ ਹੈ ,punjabi
+ਮੈਨੂੰ ਇਹ ਐਪ ਪਸੰਦ ਹੈ,punjabi
+ਕੰਪਿਊਟਰ ਬਹੁਤ ਲਾਭਦਾਇਕ ਹੈ ,punjabi
+ਮੈਂ ਘਰ ਜਾ ਰਿਹਾ ਹਾਂ,punjabi
+ਅਸੀਂ ਦੋਸਤ ਹਾਂ,punjabi
+HELLO HOW ARE YOU ,english
+WHAT IS YOUR NAME ,english
+I am learning machine learning,english
+This is my college project ,english
+Please help me with this task,english
+TODAY WEATHER IS VERY NICE ,english
+I am going to the market ,english
+She is reading a book,english
+He plays cricket every day,english
+We are preparing for exams ,english
+This application detects languages ,english
+I like programming very much ,english
+Artificial intelligence is interesting ,english
+Data science is my favorite subject,english
+I will submit my assignment today,english
+Good morning have a nice day ,english
+I am hungry let's eat,english
+MY LAPTOP IS NOT WORKING,english
+Can you translate this sentence,english
+I need internet connection,english
+मुझे पानी चाहिए ,hindi
+आप कैसे हैं,hindi
+मेरा नाम राहुल है,hindi
+मैं कॉलेज जा रहा हूँ ,hindi
+आज मौसम बहुत अच्छा है ,hindi
+कृपया मेरी मदद करें,hindi
+यह मेरा प्रोजेक्ट है,hindi
+मैं मशीन लर्निंग सीख रहा हूँ,hindi
+मुझे चाय पसंद है ,hindi
+हम परीक्षा की तैयारी कर रहे हैं ,hindi
+वह किताब पढ़ रही है,hindi
+मुझे हिंदी बोलना आता है ,hindi
+कृपया दरवाजा बंद करें ,hindi
+मैं आज व्यस्त हूँ ,hindi
+क्या आप अंग्रेजी समझते हैं ,hindi
+यह बहुत महत्वपूर्ण है,hindi
+मुझे यह ऐप पसंद है ,hindi
+कंप्यूटर बहुत उपयोगी है,hindi
+मैं घर जा रहा हूँ,hindi
+हम दोस्त हैं,hindi
+ਸਤ ਸ੍ਰੀ ਅਕਾਲ ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ ,punjabi
+ਮੇਰਾ ਨਾਮ ਅਮਨ ਹੈ ,punjabi
+ਮੈਨੂੰ ਪਾਣੀ ਚਾਹੀਦਾ ਹੈ,punjabi
+ਮੈਂ ਕਾਲਜ ਜਾ ਰਿਹਾ ਹਾਂ ,punjabi
+ਅੱਜ ਮੌਸਮ ਬਹੁਤ ਵਧੀਆ ਹੈ ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਮੇਰੀ ਮਦਦ ਕਰੋ,punjabi
+ਇਹ ਮੇਰਾ ਪ੍ਰੋਜੈਕਟ ਹੈ,punjabi
+ਮੈਂ ਮਸ਼ੀਨ ਲਰਨਿੰਗ ਸਿੱਖ ਰਿਹਾ ਹਾਂ,punjabi
+ਮੈਨੂੰ ਚਾਹ ਪਸੰਦ ਹੈ ,punjabi
+ਅਸੀਂ ਇਮਤਿਹਾਨ ਦੀ ਤਿਆਰੀ ਕਰ ਰਹੇ ਹਾਂ ,punjabi
+ਉਹ ਕਿਤਾਬ ਪੜ੍ਹ ਰਹੀ ਹੈ ,punjabi
+ਮੈਨੂੰ ਪੰਜਾਬੀ ਬੋਲਣੀ ਆਉਂਦੀ ਹੈ ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਦਰਵਾਜਾ ਬੰਦ ਕਰੋ,punjabi
+ਮੈਂ ਅੱਜ ਵਿਅਸਤ ਹਾਂ ,punjabi
+ਕੀ ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਸਮਝਦੇ ਹੋ,punjabi
+ਇਹ ਬਹੁਤ ਮਹੱਤਵਪੂਰਨ ਹੈ,punjabi
+ਮੈਨੂੰ ਇਹ ਐਪ ਪਸੰਦ ਹੈ,punjabi
+ਕੰਪਿਊਟਰ ਬਹੁਤ ਲਾਭਦਾਇਕ ਹੈ,punjabi
+ਮੈਂ ਘਰ ਜਾ ਰਿਹਾ ਹਾਂ ,punjabi
+ਅਸੀਂ ਦੋਸਤ ਹਾਂ,punjabi
+Hello how are you ,english
+What is your name,english
+I am learning machine learning,english
+THIS IS MY COLLEGE PROJECT ,english
+Please help me with this task ,english
+Today weather is very nice,english
+I am going to the market,english
+SHE IS READING A BOOK,english
+HE PLAYS CRICKET EVERY DAY,english
+We are preparing for exams ,english
+THIS APPLICATION DETECTS LANGUAGES ,english
+I like programming very much,english
+Artificial intelligence is interesting ,english
+DATA SCIENCE IS MY FAVORITE SUBJECT ,english
+I will submit my assignment today ,english
+Good morning have a nice day ,english
+I am hungry let's eat ,english
+MY LAPTOP IS NOT WORKING,english
+CAN YOU TRANSLATE THIS SENTENCE ,english
+I NEED INTERNET CONNECTION ,english
+मुझे पानी चाहिए ,hindi
+आप कैसे हैं ,hindi
+मेरा नाम राहुल है ,hindi
+मैं कॉलेज जा रहा हूँ,hindi
+आज मौसम बहुत अच्छा है ,hindi
+कृपया मेरी मदद करें,hindi
+यह मेरा प्रोजेक्ट है,hindi
+मैं मशीन लर्निंग सीख रहा हूँ ,hindi
+मुझे चाय पसंद है ,hindi
+हम परीक्षा की तैयारी कर रहे हैं ,hindi
+वह किताब पढ़ रही है,hindi
+मुझे हिंदी बोलना आता है,hindi
+कृपया दरवाजा बंद करें ,hindi
+मैं आज व्यस्त हूँ,hindi
+क्या आप अंग्रेजी समझते हैं,hindi
+यह बहुत महत्वपूर्ण है,hindi
+मुझे यह ऐप पसंद है,hindi
+कंप्यूटर बहुत उपयोगी है,hindi
+मैं घर जा रहा हूँ ,hindi
+हम दोस्त हैं,hindi
+ਸਤ ਸ੍ਰੀ ਅਕਾਲ ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ,punjabi
+ਮੇਰਾ ਨਾਮ ਅਮਨ ਹੈ,punjabi
+ਮੈਨੂੰ ਪਾਣੀ ਚਾਹੀਦਾ ਹੈ,punjabi
+ਮੈਂ ਕਾਲਜ ਜਾ ਰਿਹਾ ਹਾਂ ,punjabi
+ਅੱਜ ਮੌਸਮ ਬਹੁਤ ਵਧੀਆ ਹੈ ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਮੇਰੀ ਮਦਦ ਕਰੋ ,punjabi
+ਇਹ ਮੇਰਾ ਪ੍ਰੋਜੈਕਟ ਹੈ,punjabi
+ਮੈਂ ਮਸ਼ੀਨ ਲਰਨਿੰਗ ਸਿੱਖ ਰਿਹਾ ਹਾਂ,punjabi
+ਮੈਨੂੰ ਚਾਹ ਪਸੰਦ ਹੈ,punjabi
+ਅਸੀਂ ਇਮਤਿਹਾਨ ਦੀ ਤਿਆਰੀ ਕਰ ਰਹੇ ਹਾਂ,punjabi
+ਉਹ ਕਿਤਾਬ ਪੜ੍ਹ ਰਹੀ ਹੈ ,punjabi
+ਮੈਨੂੰ ਪੰਜਾਬੀ ਬੋਲਣੀ ਆਉਂਦੀ ਹੈ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਦਰਵਾਜਾ ਬੰਦ ਕਰੋ,punjabi
+ਮੈਂ ਅੱਜ ਵਿਅਸਤ ਹਾਂ ,punjabi
+ਕੀ ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਸਮਝਦੇ ਹੋ ,punjabi
+ਇਹ ਬਹੁਤ ਮਹੱਤਵਪੂਰਨ ਹੈ,punjabi
+ਮੈਨੂੰ ਇਹ ਐਪ ਪਸੰਦ ਹੈ ,punjabi
+ਕੰਪਿਊਟਰ ਬਹੁਤ ਲਾਭਦਾਇਕ ਹੈ ,punjabi
+ਮੈਂ ਘਰ ਜਾ ਰਿਹਾ ਹਾਂ ,punjabi
+ਅਸੀਂ ਦੋਸਤ ਹਾਂ,punjabi
+Hello how are you,english
+What is your name ,english
+I am learning machine learning,english
+THIS IS MY COLLEGE PROJECT ,english
+PLEASE HELP ME WITH THIS TASK,english
+TODAY WEATHER IS VERY NICE,english
+I AM GOING TO THE MARKET ,english
+She is reading a book,english
+He plays cricket every day,english
+WE ARE PREPARING FOR EXAMS ,english
+This application detects languages ,english
+I like programming very much ,english
+ARTIFICIAL INTELLIGENCE IS INTERESTING,english
+DATA SCIENCE IS MY FAVORITE SUBJECT,english
+I will submit my assignment today ,english
+Good morning have a nice day ,english
+I am hungry let's eat ,english
+My laptop is not working,english
+CAN YOU TRANSLATE THIS SENTENCE,english
+I need internet connection ,english
+मुझे पानी चाहिए,hindi
+आप कैसे हैं,hindi
+मेरा नाम राहुल है,hindi
+मैं कॉलेज जा रहा हूँ ,hindi
+आज मौसम बहुत अच्छा है,hindi
+कृपया मेरी मदद करें,hindi
+यह मेरा प्रोजेक्ट है ,hindi
+मैं मशीन लर्निंग सीख रहा हूँ,hindi
+मुझे चाय पसंद है,hindi
+हम परीक्षा की तैयारी कर रहे हैं,hindi
+वह किताब पढ़ रही है ,hindi
+मुझे हिंदी बोलना आता है,hindi
+कृपया दरवाजा बंद करें,hindi
+मैं आज व्यस्त हूँ ,hindi
+क्या आप अंग्रेजी समझते हैं,hindi
+यह बहुत महत्वपूर्ण है,hindi
+मुझे यह ऐप पसंद है ,hindi
+कंप्यूटर बहुत उपयोगी है,hindi
+मैं घर जा रहा हूँ,hindi
+हम दोस्त हैं ,hindi
+ਸਤ ਸ੍ਰੀ ਅਕਾਲ ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ,punjabi
+ਮੇਰਾ ਨਾਮ ਅਮਨ ਹੈ ,punjabi
+ਮੈਨੂੰ ਪਾਣੀ ਚਾਹੀਦਾ ਹੈ ,punjabi
+ਮੈਂ ਕਾਲਜ ਜਾ ਰਿਹਾ ਹਾਂ ,punjabi
+ਅੱਜ ਮੌਸਮ ਬਹੁਤ ਵਧੀਆ ਹੈ ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਮੇਰੀ ਮਦਦ ਕਰੋ ,punjabi
+ਇਹ ਮੇਰਾ ਪ੍ਰੋਜੈਕਟ ਹੈ,punjabi
+ਮੈਂ ਮਸ਼ੀਨ ਲਰਨਿੰਗ ਸਿੱਖ ਰਿਹਾ ਹਾਂ,punjabi
+ਮੈਨੂੰ ਚਾਹ ਪਸੰਦ ਹੈ,punjabi
+ਅਸੀਂ ਇਮਤਿਹਾਨ ਦੀ ਤਿਆਰੀ ਕਰ ਰਹੇ ਹਾਂ ,punjabi
+ਉਹ ਕਿਤਾਬ ਪੜ੍ਹ ਰਹੀ ਹੈ ,punjabi
+ਮੈਨੂੰ ਪੰਜਾਬੀ ਬੋਲਣੀ ਆਉਂਦੀ ਹੈ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਦਰਵਾਜਾ ਬੰਦ ਕਰੋ,punjabi
+ਮੈਂ ਅੱਜ ਵਿਅਸਤ ਹਾਂ ,punjabi
+ਕੀ ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਸਮਝਦੇ ਹੋ,punjabi
+ਇਹ ਬਹੁਤ ਮਹੱਤਵਪੂਰਨ ਹੈ ,punjabi
+ਮੈਨੂੰ ਇਹ ਐਪ ਪਸੰਦ ਹੈ ,punjabi
+ਕੰਪਿਊਟਰ ਬਹੁਤ ਲਾਭਦਾਇਕ ਹੈ ,punjabi
+ਮੈਂ ਘਰ ਜਾ ਰਿਹਾ ਹਾਂ,punjabi
+ਅਸੀਂ ਦੋਸਤ ਹਾਂ ,punjabi
+HELLO HOW ARE YOU ,english
+What is your name ,english
+I am learning machine learning,english
+This is my college project,english
+PLEASE HELP ME WITH THIS TASK,english
+TODAY WEATHER IS VERY NICE ,english
+I am going to the market ,english
+SHE IS READING A BOOK ,english
+He plays cricket every day,english
+We are preparing for exams ,english
+THIS APPLICATION DETECTS LANGUAGES,english
+I LIKE PROGRAMMING VERY MUCH,english
+Artificial intelligence is interesting ,english
+Data science is my favorite subject ,english
+I WILL SUBMIT MY ASSIGNMENT TODAY,english
+Good morning have a nice day ,english
+I am hungry let's eat,english
+My laptop is not working,english
+Can you translate this sentence,english
+I NEED INTERNET CONNECTION,english
+मुझे पानी चाहिए,hindi
+आप कैसे हैं ,hindi
+मेरा नाम राहुल है,hindi
+मैं कॉलेज जा रहा हूँ ,hindi
+आज मौसम बहुत अच्छा है ,hindi
+कृपया मेरी मदद करें,hindi
+यह मेरा प्रोजेक्ट है ,hindi
+मैं मशीन लर्निंग सीख रहा हूँ ,hindi
+मुझे चाय पसंद है ,hindi
+हम परीक्षा की तैयारी कर रहे हैं,hindi
+वह किताब पढ़ रही है,hindi
+मुझे हिंदी बोलना आता है,hindi
+कृपया दरवाजा बंद करें,hindi
+मैं आज व्यस्त हूँ,hindi
+क्या आप अंग्रेजी समझते हैं ,hindi
+यह बहुत महत्वपूर्ण है ,hindi
+मुझे यह ऐप पसंद है ,hindi
+कंप्यूटर बहुत उपयोगी है,hindi
+मैं घर जा रहा हूँ,hindi
+हम दोस्त हैं,hindi
+ਸਤ ਸ੍ਰੀ ਅਕਾਲ ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ ,punjabi
+ਮੇਰਾ ਨਾਮ ਅਮਨ ਹੈ ,punjabi
+ਮੈਨੂੰ ਪਾਣੀ ਚਾਹੀਦਾ ਹੈ ,punjabi
+ਮੈਂ ਕਾਲਜ ਜਾ ਰਿਹਾ ਹਾਂ,punjabi
+ਅੱਜ ਮੌਸਮ ਬਹੁਤ ਵਧੀਆ ਹੈ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਮੇਰੀ ਮਦਦ ਕਰੋ ,punjabi
+ਇਹ ਮੇਰਾ ਪ੍ਰੋਜੈਕਟ ਹੈ ,punjabi
+ਮੈਂ ਮਸ਼ੀਨ ਲਰਨਿੰਗ ਸਿੱਖ ਰਿਹਾ ਹਾਂ,punjabi
+ਮੈਨੂੰ ਚਾਹ ਪਸੰਦ ਹੈ,punjabi
+ਅਸੀਂ ਇਮਤਿਹਾਨ ਦੀ ਤਿਆਰੀ ਕਰ ਰਹੇ ਹਾਂ ,punjabi
+ਉਹ ਕਿਤਾਬ ਪੜ੍ਹ ਰਹੀ ਹੈ,punjabi
+ਮੈਨੂੰ ਪੰਜਾਬੀ ਬੋਲਣੀ ਆਉਂਦੀ ਹੈ ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਦਰਵਾਜਾ ਬੰਦ ਕਰੋ ,punjabi
+ਮੈਂ ਅੱਜ ਵਿਅਸਤ ਹਾਂ,punjabi
+ਕੀ ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਸਮਝਦੇ ਹੋ ,punjabi
+ਇਹ ਬਹੁਤ ਮਹੱਤਵਪੂਰਨ ਹੈ,punjabi
+ਮੈਨੂੰ ਇਹ ਐਪ ਪਸੰਦ ਹੈ,punjabi
+ਕੰਪਿਊਟਰ ਬਹੁਤ ਲਾਭਦਾਇਕ ਹੈ ,punjabi
+ਮੈਂ ਘਰ ਜਾ ਰਿਹਾ ਹਾਂ ,punjabi
+ਅਸੀਂ ਦੋਸਤ ਹਾਂ,punjabi
+Hello how are you,english
+What is your name,english
+I AM LEARNING MACHINE LEARNING ,english
+THIS IS MY COLLEGE PROJECT,english
+Please help me with this task ,english
+Today weather is very nice,english
+I am going to the market ,english
+She is reading a book ,english
+He plays cricket every day,english
+WE ARE PREPARING FOR EXAMS ,english
+THIS APPLICATION DETECTS LANGUAGES,english
+I like programming very much,english
+ARTIFICIAL INTELLIGENCE IS INTERESTING,english
+Data science is my favorite subject,english
+I will submit my assignment today ,english
+Good morning have a nice day,english
+I AM HUNGRY LET'S EAT ,english
+My laptop is not working,english
+Can you translate this sentence ,english
+I NEED INTERNET CONNECTION,english
+मुझे पानी चाहिए ,hindi
+आप कैसे हैं,hindi
+मेरा नाम राहुल है,hindi
+मैं कॉलेज जा रहा हूँ,hindi
+आज मौसम बहुत अच्छा है,hindi
+कृपया मेरी मदद करें ,hindi
+यह मेरा प्रोजेक्ट है ,hindi
+मैं मशीन लर्निंग सीख रहा हूँ,hindi
+मुझे चाय पसंद है,hindi
+हम परीक्षा की तैयारी कर रहे हैं,hindi
+वह किताब पढ़ रही है ,hindi
+मुझे हिंदी बोलना आता है ,hindi
+कृपया दरवाजा बंद करें,hindi
+मैं आज व्यस्त हूँ ,hindi
+क्या आप अंग्रेजी समझते हैं,hindi
+यह बहुत महत्वपूर्ण है,hindi
+मुझे यह ऐप पसंद है ,hindi
+कंप्यूटर बहुत उपयोगी है,hindi
+मैं घर जा रहा हूँ ,hindi
+हम दोस्त हैं,hindi
+ਸਤ ਸ੍ਰੀ ਅਕਾਲ ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ ,punjabi
+ਮੇਰਾ ਨਾਮ ਅਮਨ ਹੈ ,punjabi
+ਮੈਨੂੰ ਪਾਣੀ ਚਾਹੀਦਾ ਹੈ ,punjabi
+ਮੈਂ ਕਾਲਜ ਜਾ ਰਿਹਾ ਹਾਂ,punjabi
+ਅੱਜ ਮੌਸਮ ਬਹੁਤ ਵਧੀਆ ਹੈ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਮੇਰੀ ਮਦਦ ਕਰੋ,punjabi
+ਇਹ ਮੇਰਾ ਪ੍ਰੋਜੈਕਟ ਹੈ,punjabi
+ਮੈਂ ਮਸ਼ੀਨ ਲਰਨਿੰਗ ਸਿੱਖ ਰਿਹਾ ਹਾਂ,punjabi
+ਮੈਨੂੰ ਚਾਹ ਪਸੰਦ ਹੈ,punjabi
+ਅਸੀਂ ਇਮਤਿਹਾਨ ਦੀ ਤਿਆਰੀ ਕਰ ਰਹੇ ਹਾਂ,punjabi
+ਉਹ ਕਿਤਾਬ ਪੜ੍ਹ ਰਹੀ ਹੈ ,punjabi
+ਮੈਨੂੰ ਪੰਜਾਬੀ ਬੋਲਣੀ ਆਉਂਦੀ ਹੈ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਦਰਵਾਜਾ ਬੰਦ ਕਰੋ,punjabi
+ਮੈਂ ਅੱਜ ਵਿਅਸਤ ਹਾਂ,punjabi
+ਕੀ ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਸਮਝਦੇ ਹੋ,punjabi
+ਇਹ ਬਹੁਤ ਮਹੱਤਵਪੂਰਨ ਹੈ,punjabi
+ਮੈਨੂੰ ਇਹ ਐਪ ਪਸੰਦ ਹੈ,punjabi
+ਕੰਪਿਊਟਰ ਬਹੁਤ ਲਾਭਦਾਇਕ ਹੈ ,punjabi
+ਮੈਂ ਘਰ ਜਾ ਰਿਹਾ ਹਾਂ,punjabi
+ਅਸੀਂ ਦੋਸਤ ਹਾਂ,punjabi
+Hello how are you,english
+What is your name,english
+I AM LEARNING MACHINE LEARNING ,english
+This is my college project,english
+PLEASE HELP ME WITH THIS TASK ,english
+Today weather is very nice ,english
+I am going to the market,english
+She is reading a book,english
+HE PLAYS CRICKET EVERY DAY,english
+WE ARE PREPARING FOR EXAMS,english
+This application detects languages,english
+I like programming very much ,english
+Artificial intelligence is interesting,english
+Data science is my favorite subject,english
+I will submit my assignment today,english
+Good morning have a nice day ,english
+I am hungry let's eat ,english
+My laptop is not working ,english
+CAN YOU TRANSLATE THIS SENTENCE,english
+I need internet connection,english
+मुझे पानी चाहिए,hindi
+आप कैसे हैं,hindi
+मेरा नाम राहुल है ,hindi
+मैं कॉलेज जा रहा हूँ,hindi
+आज मौसम बहुत अच्छा है ,hindi
+कृपया मेरी मदद करें ,hindi
+यह मेरा प्रोजेक्ट है,hindi
+मैं मशीन लर्निंग सीख रहा हूँ,hindi
+मुझे चाय पसंद है,hindi
+हम परीक्षा की तैयारी कर रहे हैं ,hindi
+वह किताब पढ़ रही है ,hindi
+मुझे हिंदी बोलना आता है,hindi
+कृपया दरवाजा बंद करें ,hindi
+मैं आज व्यस्त हूँ,hindi
+क्या आप अंग्रेजी समझते हैं,hindi
+यह बहुत महत्वपूर्ण है,hindi
+मुझे यह ऐप पसंद है,hindi
+कंप्यूटर बहुत उपयोगी है,hindi
+मैं घर जा रहा हूँ ,hindi
+हम दोस्त हैं ,hindi
+ਸਤ ਸ੍ਰੀ ਅਕਾਲ ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ,punjabi
+ਮੇਰਾ ਨਾਮ ਅਮਨ ਹੈ ,punjabi
+ਮੈਨੂੰ ਪਾਣੀ ਚਾਹੀਦਾ ਹੈ ,punjabi
+ਮੈਂ ਕਾਲਜ ਜਾ ਰਿਹਾ ਹਾਂ,punjabi
+ਅੱਜ ਮੌਸਮ ਬਹੁਤ ਵਧੀਆ ਹੈ ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਮੇਰੀ ਮਦਦ ਕਰੋ ,punjabi
+ਇਹ ਮੇਰਾ ਪ੍ਰੋਜੈਕਟ ਹੈ,punjabi
+ਮੈਂ ਮਸ਼ੀਨ ਲਰਨਿੰਗ ਸਿੱਖ ਰਿਹਾ ਹਾਂ,punjabi
+ਮੈਨੂੰ ਚਾਹ ਪਸੰਦ ਹੈ,punjabi
+ਅਸੀਂ ਇਮਤਿਹਾਨ ਦੀ ਤਿਆਰੀ ਕਰ ਰਹੇ ਹਾਂ ,punjabi
+ਉਹ ਕਿਤਾਬ ਪੜ੍ਹ ਰਹੀ ਹੈ,punjabi
+ਮੈਨੂੰ ਪੰਜਾਬੀ ਬੋਲਣੀ ਆਉਂਦੀ ਹੈ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਦਰਵਾਜਾ ਬੰਦ ਕਰੋ ,punjabi
+ਮੈਂ ਅੱਜ ਵਿਅਸਤ ਹਾਂ,punjabi
+ਕੀ ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਸਮਝਦੇ ਹੋ,punjabi
+ਇਹ ਬਹੁਤ ਮਹੱਤਵਪੂਰਨ ਹੈ,punjabi
+ਮੈਨੂੰ ਇਹ ਐਪ ਪਸੰਦ ਹੈ ,punjabi
+ਕੰਪਿਊਟਰ ਬਹੁਤ ਲਾਭਦਾਇਕ ਹੈ,punjabi
+ਮੈਂ ਘਰ ਜਾ ਰਿਹਾ ਹਾਂ,punjabi
+ਅਸੀਂ ਦੋਸਤ ਹਾਂ ,punjabi
+HELLO HOW ARE YOU,english
+What is your name ,english
+I am learning machine learning,english
+This is my college project,english
+Please help me with this task,english
+Today weather is very nice,english
+I am going to the market ,english
+She is reading a book,english
+He plays cricket every day ,english
+WE ARE PREPARING FOR EXAMS,english
+This application detects languages ,english
+I like programming very much,english
+Artificial intelligence is interesting ,english
+Data science is my favorite subject,english
+I will submit my assignment today,english
+Good morning have a nice day,english
+I am hungry let's eat ,english
+MY LAPTOP IS NOT WORKING,english
+Can you translate this sentence ,english
+I need internet connection,english
+मुझे पानी चाहिए,hindi
+आप कैसे हैं,hindi
+मेरा नाम राहुल है ,hindi
+मैं कॉलेज जा रहा हूँ ,hindi
+आज मौसम बहुत अच्छा है ,hindi
+कृपया मेरी मदद करें ,hindi
+यह मेरा प्रोजेक्ट है ,hindi
+मैं मशीन लर्निंग सीख रहा हूँ ,hindi
+मुझे चाय पसंद है,hindi
+हम परीक्षा की तैयारी कर रहे हैं,hindi
+वह किताब पढ़ रही है ,hindi
+मुझे हिंदी बोलना आता है,hindi
+कृपया दरवाजा बंद करें,hindi
+मैं आज व्यस्त हूँ ,hindi
+क्या आप अंग्रेजी समझते हैं ,hindi
+यह बहुत महत्वपूर्ण है,hindi
+मुझे यह ऐप पसंद है,hindi
+कंप्यूटर बहुत उपयोगी है,hindi
+मैं घर जा रहा हूँ ,hindi
+हम दोस्त हैं,hindi
+ਸਤ ਸ੍ਰੀ ਅਕਾਲ ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ,punjabi
+ਮੇਰਾ ਨਾਮ ਅਮਨ ਹੈ,punjabi
+ਮੈਨੂੰ ਪਾਣੀ ਚਾਹੀਦਾ ਹੈ,punjabi
+ਮੈਂ ਕਾਲਜ ਜਾ ਰਿਹਾ ਹਾਂ ,punjabi
+ਅੱਜ ਮੌਸਮ ਬਹੁਤ ਵਧੀਆ ਹੈ ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਮੇਰੀ ਮਦਦ ਕਰੋ,punjabi
+ਇਹ ਮੇਰਾ ਪ੍ਰੋਜੈਕਟ ਹੈ,punjabi
+ਮੈਂ ਮਸ਼ੀਨ ਲਰਨਿੰਗ ਸਿੱਖ ਰਿਹਾ ਹਾਂ,punjabi
+ਮੈਨੂੰ ਚਾਹ ਪਸੰਦ ਹੈ,punjabi
+ਅਸੀਂ ਇਮਤਿਹਾਨ ਦੀ ਤਿਆਰੀ ਕਰ ਰਹੇ ਹਾਂ ,punjabi
+ਉਹ ਕਿਤਾਬ ਪੜ੍ਹ ਰਹੀ ਹੈ,punjabi
+ਮੈਨੂੰ ਪੰਜਾਬੀ ਬੋਲਣੀ ਆਉਂਦੀ ਹੈ ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਦਰਵਾਜਾ ਬੰਦ ਕਰੋ,punjabi
+ਮੈਂ ਅੱਜ ਵਿਅਸਤ ਹਾਂ ,punjabi
+ਕੀ ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਸਮਝਦੇ ਹੋ,punjabi
+ਇਹ ਬਹੁਤ ਮਹੱਤਵਪੂਰਨ ਹੈ ,punjabi
+ਮੈਨੂੰ ਇਹ ਐਪ ਪਸੰਦ ਹੈ,punjabi
+ਕੰਪਿਊਟਰ ਬਹੁਤ ਲਾਭਦਾਇਕ ਹੈ,punjabi
+ਮੈਂ ਘਰ ਜਾ ਰਿਹਾ ਹਾਂ,punjabi
+ਅਸੀਂ ਦੋਸਤ ਹਾਂ,punjabi
+HELLO HOW ARE YOU,english
+WHAT IS YOUR NAME,english
+I am learning machine learning,english
+This is my college project,english
+Please help me with this task ,english
+Today weather is very nice,english
+I AM GOING TO THE MARKET ,english
+She is reading a book,english
+He plays cricket every day,english
+We are preparing for exams,english
+THIS APPLICATION DETECTS LANGUAGES,english
+I like programming very much ,english
+Artificial intelligence is interesting,english
+Data science is my favorite subject,english
+I will submit my assignment today,english
+Good morning have a nice day ,english
+I am hungry let's eat ,english
+My laptop is not working,english
+Can you translate this sentence ,english
+I need internet connection,english
+मुझे पानी चाहिए ,hindi
+आप कैसे हैं,hindi
+मेरा नाम राहुल है ,hindi
+मैं कॉलेज जा रहा हूँ,hindi
+आज मौसम बहुत अच्छा है,hindi
+कृपया मेरी मदद करें,hindi
+यह मेरा प्रोजेक्ट है,hindi
+मैं मशीन लर्निंग सीख रहा हूँ,hindi
+मुझे चाय पसंद है ,hindi
+हम परीक्षा की तैयारी कर रहे हैं,hindi
+वह किताब पढ़ रही है,hindi
+मुझे हिंदी बोलना आता है,hindi
+कृपया दरवाजा बंद करें ,hindi
+मैं आज व्यस्त हूँ,hindi
+क्या आप अंग्रेजी समझते हैं ,hindi
+यह बहुत महत्वपूर्ण है ,hindi
+मुझे यह ऐप पसंद है ,hindi
+कंप्यूटर बहुत उपयोगी है ,hindi
+मैं घर जा रहा हूँ ,hindi
+हम दोस्त हैं,hindi
+ਸਤ ਸ੍ਰੀ ਅਕਾਲ ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ ,punjabi
+ਮੇਰਾ ਨਾਮ ਅਮਨ ਹੈ ,punjabi
+ਮੈਨੂੰ ਪਾਣੀ ਚਾਹੀਦਾ ਹੈ ,punjabi
+ਮੈਂ ਕਾਲਜ ਜਾ ਰਿਹਾ ਹਾਂ,punjabi
+ਅੱਜ ਮੌਸਮ ਬਹੁਤ ਵਧੀਆ ਹੈ ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਮੇਰੀ ਮਦਦ ਕਰੋ ,punjabi
+ਇਹ ਮੇਰਾ ਪ੍ਰੋਜੈਕਟ ਹੈ ,punjabi
+ਮੈਂ ਮਸ਼ੀਨ ਲਰਨਿੰਗ ਸਿੱਖ ਰਿਹਾ ਹਾਂ ,punjabi
+ਮੈਨੂੰ ਚਾਹ ਪਸੰਦ ਹੈ,punjabi
+ਅਸੀਂ ਇਮਤਿਹਾਨ ਦੀ ਤਿਆਰੀ ਕਰ ਰਹੇ ਹਾਂ,punjabi
+ਉਹ ਕਿਤਾਬ ਪੜ੍ਹ ਰਹੀ ਹੈ ,punjabi
+ਮੈਨੂੰ ਪੰਜਾਬੀ ਬੋਲਣੀ ਆਉਂਦੀ ਹੈ ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਦਰਵਾਜਾ ਬੰਦ ਕਰੋ,punjabi
+ਮੈਂ ਅੱਜ ਵਿਅਸਤ ਹਾਂ ,punjabi
+ਕੀ ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਸਮਝਦੇ ਹੋ,punjabi
+ਇਹ ਬਹੁਤ ਮਹੱਤਵਪੂਰਨ ਹੈ,punjabi
+ਮੈਨੂੰ ਇਹ ਐਪ ਪਸੰਦ ਹੈ,punjabi
+ਕੰਪਿਊਟਰ ਬਹੁਤ ਲਾਭਦਾਇਕ ਹੈ,punjabi
+ਮੈਂ ਘਰ ਜਾ ਰਿਹਾ ਹਾਂ,punjabi
+ਅਸੀਂ ਦੋਸਤ ਹਾਂ,punjabi
+Hello how are you,english
+What is your name ,english
+I am learning machine learning ,english
+This is my college project ,english
+Please help me with this task ,english
+Today weather is very nice,english
+I am going to the market,english
+She is reading a book,english
+He plays cricket every day,english
+WE ARE PREPARING FOR EXAMS,english
+This application detects languages ,english
+I like programming very much,english
+Artificial intelligence is interesting ,english
+Data science is my favorite subject ,english
+I will submit my assignment today,english
+GOOD MORNING HAVE A NICE DAY,english
+I am hungry let's eat ,english
+My laptop is not working ,english
+Can you translate this sentence,english
+I need internet connection,english
+मुझे पानी चाहिए,hindi
+आप कैसे हैं,hindi
+मेरा नाम राहुल है ,hindi
+मैं कॉलेज जा रहा हूँ,hindi
+आज मौसम बहुत अच्छा है ,hindi
+कृपया मेरी मदद करें,hindi
+यह मेरा प्रोजेक्ट है,hindi
+मैं मशीन लर्निंग सीख रहा हूँ,hindi
+मुझे चाय पसंद है ,hindi
+हम परीक्षा की तैयारी कर रहे हैं ,hindi
+वह किताब पढ़ रही है,hindi
+मुझे हिंदी बोलना आता है ,hindi
+कृपया दरवाजा बंद करें,hindi
+मैं आज व्यस्त हूँ ,hindi
+क्या आप अंग्रेजी समझते हैं,hindi
+यह बहुत महत्वपूर्ण है ,hindi
+मुझे यह ऐप पसंद है ,hindi
+कंप्यूटर बहुत उपयोगी है ,hindi
+मैं घर जा रहा हूँ,hindi
+हम दोस्त हैं,hindi
+ਸਤ ਸ੍ਰੀ ਅਕਾਲ ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ ,punjabi
+ਮੇਰਾ ਨਾਮ ਅਮਨ ਹੈ,punjabi
+ਮੈਨੂੰ ਪਾਣੀ ਚਾਹੀਦਾ ਹੈ,punjabi
+ਮੈਂ ਕਾਲਜ ਜਾ ਰਿਹਾ ਹਾਂ,punjabi
+ਅੱਜ ਮੌਸਮ ਬਹੁਤ ਵਧੀਆ ਹੈ ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਮੇਰੀ ਮਦਦ ਕਰੋ,punjabi
+ਇਹ ਮੇਰਾ ਪ੍ਰੋਜੈਕਟ ਹੈ,punjabi
+ਮੈਂ ਮਸ਼ੀਨ ਲਰਨਿੰਗ ਸਿੱਖ ਰਿਹਾ ਹਾਂ ,punjabi
+ਮੈਨੂੰ ਚਾਹ ਪਸੰਦ ਹੈ,punjabi
+ਅਸੀਂ ਇਮਤਿਹਾਨ ਦੀ ਤਿਆਰੀ ਕਰ ਰਹੇ ਹਾਂ,punjabi
+ਉਹ ਕਿਤਾਬ ਪੜ੍ਹ ਰਹੀ ਹੈ ,punjabi
+ਮੈਨੂੰ ਪੰਜਾਬੀ ਬੋਲਣੀ ਆਉਂਦੀ ਹੈ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਦਰਵਾਜਾ ਬੰਦ ਕਰੋ,punjabi
+ਮੈਂ ਅੱਜ ਵਿਅਸਤ ਹਾਂ ,punjabi
+ਕੀ ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਸਮਝਦੇ ਹੋ,punjabi
+ਇਹ ਬਹੁਤ ਮਹੱਤਵਪੂਰਨ ਹੈ ,punjabi
+ਮੈਨੂੰ ਇਹ ਐਪ ਪਸੰਦ ਹੈ ,punjabi
+ਕੰਪਿਊਟਰ ਬਹੁਤ ਲਾਭਦਾਇਕ ਹੈ,punjabi
+ਮੈਂ ਘਰ ਜਾ ਰਿਹਾ ਹਾਂ ,punjabi
+ਅਸੀਂ ਦੋਸਤ ਹਾਂ,punjabi
+Hello how are you,english
+WHAT IS YOUR NAME,english
+I am learning machine learning,english
+This is my college project ,english
+Please help me with this task,english
+Today weather is very nice ,english
+I am going to the market,english
+She is reading a book ,english
+HE PLAYS CRICKET EVERY DAY ,english
+We are preparing for exams,english
+THIS APPLICATION DETECTS LANGUAGES ,english
+I LIKE PROGRAMMING VERY MUCH ,english
+Artificial intelligence is interesting,english
+DATA SCIENCE IS MY FAVORITE SUBJECT,english
+I will submit my assignment today ,english
+Good morning have a nice day,english
+I AM HUNGRY LET'S EAT ,english
+My laptop is not working ,english
+CAN YOU TRANSLATE THIS SENTENCE,english
+I need internet connection ,english
+मुझे पानी चाहिए ,hindi
+आप कैसे हैं,hindi
+मेरा नाम राहुल है,hindi
+मैं कॉलेज जा रहा हूँ ,hindi
+आज मौसम बहुत अच्छा है ,hindi
+कृपया मेरी मदद करें ,hindi
+यह मेरा प्रोजेक्ट है ,hindi
+मैं मशीन लर्निंग सीख रहा हूँ ,hindi
+मुझे चाय पसंद है,hindi
+हम परीक्षा की तैयारी कर रहे हैं ,hindi
+वह किताब पढ़ रही है ,hindi
+मुझे हिंदी बोलना आता है ,hindi
+कृपया दरवाजा बंद करें,hindi
+मैं आज व्यस्त हूँ ,hindi
+क्या आप अंग्रेजी समझते हैं ,hindi
+यह बहुत महत्वपूर्ण है,hindi
+मुझे यह ऐप पसंद है ,hindi
+कंप्यूटर बहुत उपयोगी है,hindi
+मैं घर जा रहा हूँ ,hindi
+हम दोस्त हैं ,hindi
+ਸਤ ਸ੍ਰੀ ਅਕਾਲ ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ,punjabi
+ਮੇਰਾ ਨਾਮ ਅਮਨ ਹੈ,punjabi
+ਮੈਨੂੰ ਪਾਣੀ ਚਾਹੀਦਾ ਹੈ,punjabi
+ਮੈਂ ਕਾਲਜ ਜਾ ਰਿਹਾ ਹਾਂ ,punjabi
+ਅੱਜ ਮੌਸਮ ਬਹੁਤ ਵਧੀਆ ਹੈ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਮੇਰੀ ਮਦਦ ਕਰੋ,punjabi
+ਇਹ ਮੇਰਾ ਪ੍ਰੋਜੈਕਟ ਹੈ,punjabi
+ਮੈਂ ਮਸ਼ੀਨ ਲਰਨਿੰਗ ਸਿੱਖ ਰਿਹਾ ਹਾਂ,punjabi
+ਮੈਨੂੰ ਚਾਹ ਪਸੰਦ ਹੈ,punjabi
+ਅਸੀਂ ਇਮਤਿਹਾਨ ਦੀ ਤਿਆਰੀ ਕਰ ਰਹੇ ਹਾਂ ,punjabi
+ਉਹ ਕਿਤਾਬ ਪੜ੍ਹ ਰਹੀ ਹੈ,punjabi
+ਮੈਨੂੰ ਪੰਜਾਬੀ ਬੋਲਣੀ ਆਉਂਦੀ ਹੈ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਦਰਵਾਜਾ ਬੰਦ ਕਰੋ,punjabi
+ਮੈਂ ਅੱਜ ਵਿਅਸਤ ਹਾਂ,punjabi
+ਕੀ ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਸਮਝਦੇ ਹੋ,punjabi
+ਇਹ ਬਹੁਤ ਮਹੱਤਵਪੂਰਨ ਹੈ ,punjabi
+ਮੈਨੂੰ ਇਹ ਐਪ ਪਸੰਦ ਹੈ ,punjabi
+ਕੰਪਿਊਟਰ ਬਹੁਤ ਲਾਭਦਾਇਕ ਹੈ ,punjabi
+ਮੈਂ ਘਰ ਜਾ ਰਿਹਾ ਹਾਂ ,punjabi
+ਅਸੀਂ ਦੋਸਤ ਹਾਂ ,punjabi
+Hello how are you,english
+What is your name,english
+I am learning machine learning ,english
+This is my college project ,english
+PLEASE HELP ME WITH THIS TASK,english
+Today weather is very nice,english
+I am going to the market ,english
+SHE IS READING A BOOK,english
+He plays cricket every day,english
+We are preparing for exams ,english
+THIS APPLICATION DETECTS LANGUAGES ,english
+I LIKE PROGRAMMING VERY MUCH,english
+Artificial intelligence is interesting,english
+Data science is my favorite subject ,english
+I will submit my assignment today,english
+Good morning have a nice day ,english
+I am hungry let's eat,english
+MY LAPTOP IS NOT WORKING,english
+CAN YOU TRANSLATE THIS SENTENCE ,english
+I NEED INTERNET CONNECTION ,english
+मुझे पानी चाहिए,hindi
+आप कैसे हैं,hindi
+मेरा नाम राहुल है ,hindi
+मैं कॉलेज जा रहा हूँ ,hindi
+आज मौसम बहुत अच्छा है ,hindi
+कृपया मेरी मदद करें,hindi
+यह मेरा प्रोजेक्ट है,hindi
+मैं मशीन लर्निंग सीख रहा हूँ ,hindi
+मुझे चाय पसंद है ,hindi
+हम परीक्षा की तैयारी कर रहे हैं,hindi
+वह किताब पढ़ रही है ,hindi
+मुझे हिंदी बोलना आता है,hindi
+कृपया दरवाजा बंद करें,hindi
+मैं आज व्यस्त हूँ ,hindi
+क्या आप अंग्रेजी समझते हैं ,hindi
+यह बहुत महत्वपूर्ण है,hindi
+मुझे यह ऐप पसंद है ,hindi
+कंप्यूटर बहुत उपयोगी है ,hindi
+मैं घर जा रहा हूँ ,hindi
+हम दोस्त हैं ,hindi
+ਸਤ ਸ੍ਰੀ ਅਕਾਲ ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ ,punjabi
+ਮੇਰਾ ਨਾਮ ਅਮਨ ਹੈ ,punjabi
+ਮੈਨੂੰ ਪਾਣੀ ਚਾਹੀਦਾ ਹੈ,punjabi
+ਮੈਂ ਕਾਲਜ ਜਾ ਰਿਹਾ ਹਾਂ,punjabi
+ਅੱਜ ਮੌਸਮ ਬਹੁਤ ਵਧੀਆ ਹੈ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਮੇਰੀ ਮਦਦ ਕਰੋ ,punjabi
+ਇਹ ਮੇਰਾ ਪ੍ਰੋਜੈਕਟ ਹੈ ,punjabi
+ਮੈਂ ਮਸ਼ੀਨ ਲਰਨਿੰਗ ਸਿੱਖ ਰਿਹਾ ਹਾਂ,punjabi
+ਮੈਨੂੰ ਚਾਹ ਪਸੰਦ ਹੈ,punjabi
+ਅਸੀਂ ਇਮਤਿਹਾਨ ਦੀ ਤਿਆਰੀ ਕਰ ਰਹੇ ਹਾਂ,punjabi
+ਉਹ ਕਿਤਾਬ ਪੜ੍ਹ ਰਹੀ ਹੈ,punjabi
+ਮੈਨੂੰ ਪੰਜਾਬੀ ਬੋਲਣੀ ਆਉਂਦੀ ਹੈ ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਦਰਵਾਜਾ ਬੰਦ ਕਰੋ,punjabi
+ਮੈਂ ਅੱਜ ਵਿਅਸਤ ਹਾਂ,punjabi
+ਕੀ ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਸਮਝਦੇ ਹੋ ,punjabi
+ਇਹ ਬਹੁਤ ਮਹੱਤਵਪੂਰਨ ਹੈ ,punjabi
+ਮੈਨੂੰ ਇਹ ਐਪ ਪਸੰਦ ਹੈ ,punjabi
+ਕੰਪਿਊਟਰ ਬਹੁਤ ਲਾਭਦਾਇਕ ਹੈ ,punjabi
+ਮੈਂ ਘਰ ਜਾ ਰਿਹਾ ਹਾਂ,punjabi
+ਅਸੀਂ ਦੋਸਤ ਹਾਂ,punjabi
+Hello how are you,english
+What is your name,english
+I am learning machine learning ,english
+THIS IS MY COLLEGE PROJECT,english
+Please help me with this task,english
+Today weather is very nice,english
+I am going to the market,english
+SHE IS READING A BOOK,english
+HE PLAYS CRICKET EVERY DAY,english
+WE ARE PREPARING FOR EXAMS,english
+This application detects languages,english
+I like programming very much ,english
+Artificial intelligence is interesting ,english
+Data science is my favorite subject ,english
+I WILL SUBMIT MY ASSIGNMENT TODAY,english
+Good morning have a nice day ,english
+I am hungry let's eat,english
+My laptop is not working,english
+CAN YOU TRANSLATE THIS SENTENCE ,english
+I need internet connection ,english
+मुझे पानी चाहिए ,hindi
+आप कैसे हैं ,hindi
+मेरा नाम राहुल है ,hindi
+मैं कॉलेज जा रहा हूँ ,hindi
+आज मौसम बहुत अच्छा है,hindi
+कृपया मेरी मदद करें,hindi
+यह मेरा प्रोजेक्ट है,hindi
+मैं मशीन लर्निंग सीख रहा हूँ,hindi
+मुझे चाय पसंद है ,hindi
+हम परीक्षा की तैयारी कर रहे हैं,hindi
+वह किताब पढ़ रही है,hindi
+मुझे हिंदी बोलना आता है ,hindi
+कृपया दरवाजा बंद करें ,hindi
+मैं आज व्यस्त हूँ ,hindi
+क्या आप अंग्रेजी समझते हैं ,hindi
+यह बहुत महत्वपूर्ण है ,hindi
+मुझे यह ऐप पसंद है,hindi
+कंप्यूटर बहुत उपयोगी है ,hindi
+मैं घर जा रहा हूँ,hindi
+हम दोस्त हैं,hindi
+ਸਤ ਸ੍ਰੀ ਅਕਾਲ ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ,punjabi
+ਮੇਰਾ ਨਾਮ ਅਮਨ ਹੈ,punjabi
+ਮੈਨੂੰ ਪਾਣੀ ਚਾਹੀਦਾ ਹੈ ,punjabi
+ਮੈਂ ਕਾਲਜ ਜਾ ਰਿਹਾ ਹਾਂ ,punjabi
+ਅੱਜ ਮੌਸਮ ਬਹੁਤ ਵਧੀਆ ਹੈ ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਮੇਰੀ ਮਦਦ ਕਰੋ,punjabi
+ਇਹ ਮੇਰਾ ਪ੍ਰੋਜੈਕਟ ਹੈ,punjabi
+ਮੈਂ ਮਸ਼ੀਨ ਲਰਨਿੰਗ ਸਿੱਖ ਰਿਹਾ ਹਾਂ ,punjabi
+ਮੈਨੂੰ ਚਾਹ ਪਸੰਦ ਹੈ ,punjabi
+ਅਸੀਂ ਇਮਤਿਹਾਨ ਦੀ ਤਿਆਰੀ ਕਰ ਰਹੇ ਹਾਂ ,punjabi
+ਉਹ ਕਿਤਾਬ ਪੜ੍ਹ ਰਹੀ ਹੈ ,punjabi
+ਮੈਨੂੰ ਪੰਜਾਬੀ ਬੋਲਣੀ ਆਉਂਦੀ ਹੈ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਦਰਵਾਜਾ ਬੰਦ ਕਰੋ,punjabi
+ਮੈਂ ਅੱਜ ਵਿਅਸਤ ਹਾਂ,punjabi
+ਕੀ ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਸਮਝਦੇ ਹੋ ,punjabi
+ਇਹ ਬਹੁਤ ਮਹੱਤਵਪੂਰਨ ਹੈ ,punjabi
+ਮੈਨੂੰ ਇਹ ਐਪ ਪਸੰਦ ਹੈ,punjabi
+ਕੰਪਿਊਟਰ ਬਹੁਤ ਲਾਭਦਾਇਕ ਹੈ ,punjabi
+ਮੈਂ ਘਰ ਜਾ ਰਿਹਾ ਹਾਂ ,punjabi
+ਅਸੀਂ ਦੋਸਤ ਹਾਂ,punjabi
+HELLO HOW ARE YOU ,english
+What is your name ,english
+I AM LEARNING MACHINE LEARNING,english
+THIS IS MY COLLEGE PROJECT,english
+Please help me with this task ,english
+Today weather is very nice,english
+I am going to the market ,english
+She is reading a book ,english
+HE PLAYS CRICKET EVERY DAY,english
+We are preparing for exams,english
+This application detects languages,english
+I like programming very much ,english
+Artificial intelligence is interesting,english
+Data science is my favorite subject,english
+I will submit my assignment today,english
+Good morning have a nice day,english
+I AM HUNGRY LET'S EAT ,english
+MY LAPTOP IS NOT WORKING ,english
+Can you translate this sentence ,english
+I need internet connection,english
+मुझे पानी चाहिए,hindi
+आप कैसे हैं,hindi
+मेरा नाम राहुल है ,hindi
+मैं कॉलेज जा रहा हूँ ,hindi
+आज मौसम बहुत अच्छा है ,hindi
+कृपया मेरी मदद करें ,hindi
+यह मेरा प्रोजेक्ट है ,hindi
+मैं मशीन लर्निंग सीख रहा हूँ,hindi
+मुझे चाय पसंद है,hindi
+हम परीक्षा की तैयारी कर रहे हैं,hindi
+वह किताब पढ़ रही है,hindi
+मुझे हिंदी बोलना आता है ,hindi
+कृपया दरवाजा बंद करें ,hindi
+मैं आज व्यस्त हूँ ,hindi
+क्या आप अंग्रेजी समझते हैं ,hindi
+यह बहुत महत्वपूर्ण है ,hindi
+मुझे यह ऐप पसंद है,hindi
+कंप्यूटर बहुत उपयोगी है,hindi
+मैं घर जा रहा हूँ ,hindi
+हम दोस्त हैं,hindi
+ਸਤ ਸ੍ਰੀ ਅਕਾਲ ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ,punjabi
+ਮੇਰਾ ਨਾਮ ਅਮਨ ਹੈ,punjabi
+ਮੈਨੂੰ ਪਾਣੀ ਚਾਹੀਦਾ ਹੈ,punjabi
+ਮੈਂ ਕਾਲਜ ਜਾ ਰਿਹਾ ਹਾਂ ,punjabi
+ਅੱਜ ਮੌਸਮ ਬਹੁਤ ਵਧੀਆ ਹੈ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਮੇਰੀ ਮਦਦ ਕਰੋ,punjabi
+ਇਹ ਮੇਰਾ ਪ੍ਰੋਜੈਕਟ ਹੈ,punjabi
+ਮੈਂ ਮਸ਼ੀਨ ਲਰਨਿੰਗ ਸਿੱਖ ਰਿਹਾ ਹਾਂ,punjabi
+ਮੈਨੂੰ ਚਾਹ ਪਸੰਦ ਹੈ,punjabi
+ਅਸੀਂ ਇਮਤਿਹਾਨ ਦੀ ਤਿਆਰੀ ਕਰ ਰਹੇ ਹਾਂ ,punjabi
+ਉਹ ਕਿਤਾਬ ਪੜ੍ਹ ਰਹੀ ਹੈ,punjabi
+ਮੈਨੂੰ ਪੰਜਾਬੀ ਬੋਲਣੀ ਆਉਂਦੀ ਹੈ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਦਰਵਾਜਾ ਬੰਦ ਕਰੋ ,punjabi
+ਮੈਂ ਅੱਜ ਵਿਅਸਤ ਹਾਂ,punjabi
+ਕੀ ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਸਮਝਦੇ ਹੋ,punjabi
+ਇਹ ਬਹੁਤ ਮਹੱਤਵਪੂਰਨ ਹੈ,punjabi
+ਮੈਨੂੰ ਇਹ ਐਪ ਪਸੰਦ ਹੈ ,punjabi
+ਕੰਪਿਊਟਰ ਬਹੁਤ ਲਾਭਦਾਇਕ ਹੈ,punjabi
+ਮੈਂ ਘਰ ਜਾ ਰਿਹਾ ਹਾਂ ,punjabi
+ਅਸੀਂ ਦੋਸਤ ਹਾਂ,punjabi
+HELLO HOW ARE YOU ,english
+WHAT IS YOUR NAME,english
+I am learning machine learning ,english
+This is my college project,english
+Please help me with this task ,english
+TODAY WEATHER IS VERY NICE,english
+I am going to the market,english
+She is reading a book ,english
+He plays cricket every day,english
+We are preparing for exams,english
+This application detects languages ,english
+I like programming very much ,english
+Artificial intelligence is interesting,english
+Data science is my favorite subject,english
+I WILL SUBMIT MY ASSIGNMENT TODAY,english
+Good morning have a nice day ,english
+I AM HUNGRY LET'S EAT ,english
+My laptop is not working ,english
+Can you translate this sentence,english
+I need internet connection,english
+मुझे पानी चाहिए ,hindi
+आप कैसे हैं ,hindi
+मेरा नाम राहुल है,hindi
+मैं कॉलेज जा रहा हूँ,hindi
+आज मौसम बहुत अच्छा है,hindi
+कृपया मेरी मदद करें,hindi
+यह मेरा प्रोजेक्ट है ,hindi
+मैं मशीन लर्निंग सीख रहा हूँ,hindi
+मुझे चाय पसंद है ,hindi
+हम परीक्षा की तैयारी कर रहे हैं,hindi
+वह किताब पढ़ रही है ,hindi
+मुझे हिंदी बोलना आता है,hindi
+कृपया दरवाजा बंद करें,hindi
+मैं आज व्यस्त हूँ ,hindi
+क्या आप अंग्रेजी समझते हैं ,hindi
+यह बहुत महत्वपूर्ण है,hindi
+मुझे यह ऐप पसंद है ,hindi
+कंप्यूटर बहुत उपयोगी है,hindi
+मैं घर जा रहा हूँ ,hindi
+हम दोस्त हैं,hindi
+ਸਤ ਸ੍ਰੀ ਅਕਾਲ ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ,punjabi
+ਮੇਰਾ ਨਾਮ ਅਮਨ ਹੈ,punjabi
+ਮੈਨੂੰ ਪਾਣੀ ਚਾਹੀਦਾ ਹੈ ,punjabi
+ਮੈਂ ਕਾਲਜ ਜਾ ਰਿਹਾ ਹਾਂ,punjabi
+ਅੱਜ ਮੌਸਮ ਬਹੁਤ ਵਧੀਆ ਹੈ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਮੇਰੀ ਮਦਦ ਕਰੋ,punjabi
+ਇਹ ਮੇਰਾ ਪ੍ਰੋਜੈਕਟ ਹੈ ,punjabi
+ਮੈਂ ਮਸ਼ੀਨ ਲਰਨਿੰਗ ਸਿੱਖ ਰਿਹਾ ਹਾਂ,punjabi
+ਮੈਨੂੰ ਚਾਹ ਪਸੰਦ ਹੈ ,punjabi
+ਅਸੀਂ ਇਮਤਿਹਾਨ ਦੀ ਤਿਆਰੀ ਕਰ ਰਹੇ ਹਾਂ ,punjabi
+ਉਹ ਕਿਤਾਬ ਪੜ੍ਹ ਰਹੀ ਹੈ,punjabi
+ਮੈਨੂੰ ਪੰਜਾਬੀ ਬੋਲਣੀ ਆਉਂਦੀ ਹੈ ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਦਰਵਾਜਾ ਬੰਦ ਕਰੋ,punjabi
+ਮੈਂ ਅੱਜ ਵਿਅਸਤ ਹਾਂ,punjabi
+ਕੀ ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਸਮਝਦੇ ਹੋ ,punjabi
+ਇਹ ਬਹੁਤ ਮਹੱਤਵਪੂਰਨ ਹੈ ,punjabi
+ਮੈਨੂੰ ਇਹ ਐਪ ਪਸੰਦ ਹੈ,punjabi
+ਕੰਪਿਊਟਰ ਬਹੁਤ ਲਾਭਦਾਇਕ ਹੈ ,punjabi
+ਮੈਂ ਘਰ ਜਾ ਰਿਹਾ ਹਾਂ ,punjabi
+ਅਸੀਂ ਦੋਸਤ ਹਾਂ ,punjabi
+Hello how are you ,english
+WHAT IS YOUR NAME,english
+I am learning machine learning,english
+THIS IS MY COLLEGE PROJECT,english
+PLEASE HELP ME WITH THIS TASK ,english
+Today weather is very nice,english
+I am going to the market ,english
+She is reading a book ,english
+He plays cricket every day ,english
+We are preparing for exams ,english
+This application detects languages ,english
+I like programming very much ,english
+Artificial intelligence is interesting ,english
+Data science is my favorite subject,english
+I WILL SUBMIT MY ASSIGNMENT TODAY,english
+Good morning have a nice day ,english
+I AM HUNGRY LET'S EAT ,english
+My laptop is not working,english
+CAN YOU TRANSLATE THIS SENTENCE ,english
+I NEED INTERNET CONNECTION,english
+मुझे पानी चाहिए,hindi
+आप कैसे हैं ,hindi
+मेरा नाम राहुल है ,hindi
+मैं कॉलेज जा रहा हूँ,hindi
+आज मौसम बहुत अच्छा है ,hindi
+कृपया मेरी मदद करें,hindi
+यह मेरा प्रोजेक्ट है,hindi
+मैं मशीन लर्निंग सीख रहा हूँ ,hindi
+मुझे चाय पसंद है ,hindi
+हम परीक्षा की तैयारी कर रहे हैं ,hindi
+वह किताब पढ़ रही है,hindi
+मुझे हिंदी बोलना आता है ,hindi
+कृपया दरवाजा बंद करें ,hindi
+मैं आज व्यस्त हूँ,hindi
+क्या आप अंग्रेजी समझते हैं,hindi
+यह बहुत महत्वपूर्ण है ,hindi
+मुझे यह ऐप पसंद है,hindi
+कंप्यूटर बहुत उपयोगी है,hindi
+मैं घर जा रहा हूँ,hindi
+हम दोस्त हैं ,hindi
+ਸਤ ਸ੍ਰੀ ਅਕਾਲ ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ,punjabi
+ਮੇਰਾ ਨਾਮ ਅਮਨ ਹੈ,punjabi
+ਮੈਨੂੰ ਪਾਣੀ ਚਾਹੀਦਾ ਹੈ ,punjabi
+ਮੈਂ ਕਾਲਜ ਜਾ ਰਿਹਾ ਹਾਂ,punjabi
+ਅੱਜ ਮੌਸਮ ਬਹੁਤ ਵਧੀਆ ਹੈ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਮੇਰੀ ਮਦਦ ਕਰੋ ,punjabi
+ਇਹ ਮੇਰਾ ਪ੍ਰੋਜੈਕਟ ਹੈ,punjabi
+ਮੈਂ ਮਸ਼ੀਨ ਲਰਨਿੰਗ ਸਿੱਖ ਰਿਹਾ ਹਾਂ ,punjabi
+ਮੈਨੂੰ ਚਾਹ ਪਸੰਦ ਹੈ ,punjabi
+ਅਸੀਂ ਇਮਤਿਹਾਨ ਦੀ ਤਿਆਰੀ ਕਰ ਰਹੇ ਹਾਂ,punjabi
+ਉਹ ਕਿਤਾਬ ਪੜ੍ਹ ਰਹੀ ਹੈ,punjabi
+ਮੈਨੂੰ ਪੰਜਾਬੀ ਬੋਲਣੀ ਆਉਂਦੀ ਹੈ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਦਰਵਾਜਾ ਬੰਦ ਕਰੋ,punjabi
+ਮੈਂ ਅੱਜ ਵਿਅਸਤ ਹਾਂ ,punjabi
+ਕੀ ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਸਮਝਦੇ ਹੋ,punjabi
+ਇਹ ਬਹੁਤ ਮਹੱਤਵਪੂਰਨ ਹੈ ,punjabi
+ਮੈਨੂੰ ਇਹ ਐਪ ਪਸੰਦ ਹੈ ,punjabi
+ਕੰਪਿਊਟਰ ਬਹੁਤ ਲਾਭਦਾਇਕ ਹੈ ,punjabi
+ਮੈਂ ਘਰ ਜਾ ਰਿਹਾ ਹਾਂ,punjabi
+ਅਸੀਂ ਦੋਸਤ ਹਾਂ ,punjabi
+Hello how are you,english
+WHAT IS YOUR NAME ,english
+I am learning machine learning,english
+This is my college project ,english
+PLEASE HELP ME WITH THIS TASK,english
+Today weather is very nice,english
+I am going to the market,english
+She is reading a book ,english
+HE PLAYS CRICKET EVERY DAY,english
+We are preparing for exams,english
+THIS APPLICATION DETECTS LANGUAGES ,english
+I like programming very much,english
+Artificial intelligence is interesting,english
+DATA SCIENCE IS MY FAVORITE SUBJECT ,english
+I will submit my assignment today,english
+GOOD MORNING HAVE A NICE DAY ,english
+I am hungry let's eat ,english
+My laptop is not working ,english
+CAN YOU TRANSLATE THIS SENTENCE ,english
+I need internet connection,english
+मुझे पानी चाहिए ,hindi
+आप कैसे हैं,hindi
+मेरा नाम राहुल है ,hindi
+मैं कॉलेज जा रहा हूँ,hindi
+आज मौसम बहुत अच्छा है,hindi
+कृपया मेरी मदद करें,hindi
+यह मेरा प्रोजेक्ट है,hindi
+मैं मशीन लर्निंग सीख रहा हूँ,hindi
+मुझे चाय पसंद है ,hindi
+हम परीक्षा की तैयारी कर रहे हैं,hindi
+वह किताब पढ़ रही है ,hindi
+मुझे हिंदी बोलना आता है ,hindi
+कृपया दरवाजा बंद करें,hindi
+मैं आज व्यस्त हूँ,hindi
+क्या आप अंग्रेजी समझते हैं,hindi
+यह बहुत महत्वपूर्ण है,hindi
+मुझे यह ऐप पसंद है,hindi
+कंप्यूटर बहुत उपयोगी है ,hindi
+मैं घर जा रहा हूँ ,hindi
+हम दोस्त हैं ,hindi
+ਸਤ ਸ੍ਰੀ ਅਕਾਲ ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ,punjabi
+ਮੇਰਾ ਨਾਮ ਅਮਨ ਹੈ,punjabi
+ਮੈਨੂੰ ਪਾਣੀ ਚਾਹੀਦਾ ਹੈ ,punjabi
+ਮੈਂ ਕਾਲਜ ਜਾ ਰਿਹਾ ਹਾਂ ,punjabi
+ਅੱਜ ਮੌਸਮ ਬਹੁਤ ਵਧੀਆ ਹੈ ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਮੇਰੀ ਮਦਦ ਕਰੋ ,punjabi
+ਇਹ ਮੇਰਾ ਪ੍ਰੋਜੈਕਟ ਹੈ,punjabi
+ਮੈਂ ਮਸ਼ੀਨ ਲਰਨਿੰਗ ਸਿੱਖ ਰਿਹਾ ਹਾਂ ,punjabi
+ਮੈਨੂੰ ਚਾਹ ਪਸੰਦ ਹੈ ,punjabi
+ਅਸੀਂ ਇਮਤਿਹਾਨ ਦੀ ਤਿਆਰੀ ਕਰ ਰਹੇ ਹਾਂ,punjabi
+ਉਹ ਕਿਤਾਬ ਪੜ੍ਹ ਰਹੀ ਹੈ ,punjabi
+ਮੈਨੂੰ ਪੰਜਾਬੀ ਬੋਲਣੀ ਆਉਂਦੀ ਹੈ ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਦਰਵਾਜਾ ਬੰਦ ਕਰੋ ,punjabi
+ਮੈਂ ਅੱਜ ਵਿਅਸਤ ਹਾਂ ,punjabi
+ਕੀ ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਸਮਝਦੇ ਹੋ,punjabi
+ਇਹ ਬਹੁਤ ਮਹੱਤਵਪੂਰਨ ਹੈ ,punjabi
+ਮੈਨੂੰ ਇਹ ਐਪ ਪਸੰਦ ਹੈ ,punjabi
+ਕੰਪਿਊਟਰ ਬਹੁਤ ਲਾਭਦਾਇਕ ਹੈ,punjabi
+ਮੈਂ ਘਰ ਜਾ ਰਿਹਾ ਹਾਂ ,punjabi
+ਅਸੀਂ ਦੋਸਤ ਹਾਂ,punjabi
+HELLO HOW ARE YOU,english
+What is your name ,english
+I AM LEARNING MACHINE LEARNING ,english
+THIS IS MY COLLEGE PROJECT,english
+Please help me with this task,english
+Today weather is very nice,english
+I am going to the market,english
+She is reading a book ,english
+He plays cricket every day ,english
+We are preparing for exams ,english
+THIS APPLICATION DETECTS LANGUAGES,english
+I like programming very much,english
+Artificial intelligence is interesting ,english
+Data science is my favorite subject ,english
+I will submit my assignment today,english
+Good morning have a nice day ,english
+I am hungry let's eat ,english
+My laptop is not working,english
+Can you translate this sentence ,english
+I need internet connection ,english
+मुझे पानी चाहिए,hindi
+आप कैसे हैं ,hindi
+मेरा नाम राहुल है ,hindi
+मैं कॉलेज जा रहा हूँ ,hindi
+आज मौसम बहुत अच्छा है,hindi
+कृपया मेरी मदद करें,hindi
+यह मेरा प्रोजेक्ट है ,hindi
+मैं मशीन लर्निंग सीख रहा हूँ,hindi
+मुझे चाय पसंद है,hindi
+हम परीक्षा की तैयारी कर रहे हैं,hindi
+वह किताब पढ़ रही है ,hindi
+मुझे हिंदी बोलना आता है ,hindi
+कृपया दरवाजा बंद करें,hindi
+मैं आज व्यस्त हूँ ,hindi
+क्या आप अंग्रेजी समझते हैं ,hindi
+यह बहुत महत्वपूर्ण है ,hindi
+मुझे यह ऐप पसंद है,hindi
+कंप्यूटर बहुत उपयोगी है,hindi
+मैं घर जा रहा हूँ,hindi
+हम दोस्त हैं ,hindi
+ਸਤ ਸ੍ਰੀ ਅਕਾਲ ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ,punjabi
+ਮੇਰਾ ਨਾਮ ਅਮਨ ਹੈ ,punjabi
+ਮੈਨੂੰ ਪਾਣੀ ਚਾਹੀਦਾ ਹੈ,punjabi
+ਮੈਂ ਕਾਲਜ ਜਾ ਰਿਹਾ ਹਾਂ ,punjabi
+ਅੱਜ ਮੌਸਮ ਬਹੁਤ ਵਧੀਆ ਹੈ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਮੇਰੀ ਮਦਦ ਕਰੋ,punjabi
+ਇਹ ਮੇਰਾ ਪ੍ਰੋਜੈਕਟ ਹੈ,punjabi
+ਮੈਂ ਮਸ਼ੀਨ ਲਰਨਿੰਗ ਸਿੱਖ ਰਿਹਾ ਹਾਂ,punjabi
+ਮੈਨੂੰ ਚਾਹ ਪਸੰਦ ਹੈ ,punjabi
+ਅਸੀਂ ਇਮਤਿਹਾਨ ਦੀ ਤਿਆਰੀ ਕਰ ਰਹੇ ਹਾਂ,punjabi
+ਉਹ ਕਿਤਾਬ ਪੜ੍ਹ ਰਹੀ ਹੈ ,punjabi
+ਮੈਨੂੰ ਪੰਜਾਬੀ ਬੋਲਣੀ ਆਉਂਦੀ ਹੈ ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਦਰਵਾਜਾ ਬੰਦ ਕਰੋ ,punjabi
+ਮੈਂ ਅੱਜ ਵਿਅਸਤ ਹਾਂ,punjabi
+ਕੀ ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਸਮਝਦੇ ਹੋ,punjabi
+ਇਹ ਬਹੁਤ ਮਹੱਤਵਪੂਰਨ ਹੈ,punjabi
+ਮੈਨੂੰ ਇਹ ਐਪ ਪਸੰਦ ਹੈ ,punjabi
+ਕੰਪਿਊਟਰ ਬਹੁਤ ਲਾਭਦਾਇਕ ਹੈ ,punjabi
+ਮੈਂ ਘਰ ਜਾ ਰਿਹਾ ਹਾਂ,punjabi
+ਅਸੀਂ ਦੋਸਤ ਹਾਂ ,punjabi
+HELLO HOW ARE YOU,english
+WHAT IS YOUR NAME,english
+I AM LEARNING MACHINE LEARNING ,english
+THIS IS MY COLLEGE PROJECT,english
+PLEASE HELP ME WITH THIS TASK ,english
+TODAY WEATHER IS VERY NICE,english
+I am going to the market,english
+She is reading a book ,english
+HE PLAYS CRICKET EVERY DAY ,english
+We are preparing for exams,english
+This application detects languages,english
+I LIKE PROGRAMMING VERY MUCH ,english
+ARTIFICIAL INTELLIGENCE IS INTERESTING,english
+Data science is my favorite subject,english
+I will submit my assignment today,english
+Good morning have a nice day,english
+I am hungry let's eat ,english
+MY LAPTOP IS NOT WORKING,english
+Can you translate this sentence ,english
+I NEED INTERNET CONNECTION ,english
+मुझे पानी चाहिए ,hindi
+आप कैसे हैं,hindi
+मेरा नाम राहुल है,hindi
+मैं कॉलेज जा रहा हूँ,hindi
+आज मौसम बहुत अच्छा है,hindi
+कृपया मेरी मदद करें,hindi
+यह मेरा प्रोजेक्ट है,hindi
+मैं मशीन लर्निंग सीख रहा हूँ,hindi
+मुझे चाय पसंद है ,hindi
+हम परीक्षा की तैयारी कर रहे हैं ,hindi
+वह किताब पढ़ रही है,hindi
+मुझे हिंदी बोलना आता है,hindi
+कृपया दरवाजा बंद करें ,hindi
+मैं आज व्यस्त हूँ,hindi
+क्या आप अंग्रेजी समझते हैं ,hindi
+यह बहुत महत्वपूर्ण है ,hindi
+मुझे यह ऐप पसंद है,hindi
+कंप्यूटर बहुत उपयोगी है,hindi
+मैं घर जा रहा हूँ ,hindi
+हम दोस्त हैं,hindi
+ਸਤ ਸ੍ਰੀ ਅਕਾਲ ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ ,punjabi
+ਮੇਰਾ ਨਾਮ ਅਮਨ ਹੈ ,punjabi
+ਮੈਨੂੰ ਪਾਣੀ ਚਾਹੀਦਾ ਹੈ ,punjabi
+ਮੈਂ ਕਾਲਜ ਜਾ ਰਿਹਾ ਹਾਂ,punjabi
+ਅੱਜ ਮੌਸਮ ਬਹੁਤ ਵਧੀਆ ਹੈ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਮੇਰੀ ਮਦਦ ਕਰੋ ,punjabi
+ਇਹ ਮੇਰਾ ਪ੍ਰੋਜੈਕਟ ਹੈ ,punjabi
+ਮੈਂ ਮਸ਼ੀਨ ਲਰਨਿੰਗ ਸਿੱਖ ਰਿਹਾ ਹਾਂ ,punjabi
+ਮੈਨੂੰ ਚਾਹ ਪਸੰਦ ਹੈ,punjabi
+ਅਸੀਂ ਇਮਤਿਹਾਨ ਦੀ ਤਿਆਰੀ ਕਰ ਰਹੇ ਹਾਂ ,punjabi
+ਉਹ ਕਿਤਾਬ ਪੜ੍ਹ ਰਹੀ ਹੈ ,punjabi
+ਮੈਨੂੰ ਪੰਜਾਬੀ ਬੋਲਣੀ ਆਉਂਦੀ ਹੈ ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਦਰਵਾਜਾ ਬੰਦ ਕਰੋ,punjabi
+ਮੈਂ ਅੱਜ ਵਿਅਸਤ ਹਾਂ ,punjabi
+ਕੀ ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਸਮਝਦੇ ਹੋ,punjabi
+ਇਹ ਬਹੁਤ ਮਹੱਤਵਪੂਰਨ ਹੈ ,punjabi
+ਮੈਨੂੰ ਇਹ ਐਪ ਪਸੰਦ ਹੈ ,punjabi
+ਕੰਪਿਊਟਰ ਬਹੁਤ ਲਾਭਦਾਇਕ ਹੈ ,punjabi
+ਮੈਂ ਘਰ ਜਾ ਰਿਹਾ ਹਾਂ ,punjabi
+ਅਸੀਂ ਦੋਸਤ ਹਾਂ,punjabi
+Hello how are you,english
+What is your name,english
+I AM LEARNING MACHINE LEARNING,english
+This is my college project ,english
+PLEASE HELP ME WITH THIS TASK ,english
+Today weather is very nice,english
+I AM GOING TO THE MARKET,english
+She is reading a book,english
+He plays cricket every day,english
+We are preparing for exams ,english
+This application detects languages,english
+I like programming very much ,english
+ARTIFICIAL INTELLIGENCE IS INTERESTING,english
+DATA SCIENCE IS MY FAVORITE SUBJECT,english
+I WILL SUBMIT MY ASSIGNMENT TODAY ,english
+Good morning have a nice day ,english
+I AM HUNGRY LET'S EAT ,english
+My laptop is not working ,english
+Can you translate this sentence,english
+I NEED INTERNET CONNECTION,english
+मुझे पानी चाहिए,hindi
+आप कैसे हैं ,hindi
+मेरा नाम राहुल है ,hindi
+मैं कॉलेज जा रहा हूँ,hindi
+आज मौसम बहुत अच्छा है ,hindi
+कृपया मेरी मदद करें ,hindi
+यह मेरा प्रोजेक्ट है ,hindi
+मैं मशीन लर्निंग सीख रहा हूँ ,hindi
+मुझे चाय पसंद है,hindi
+हम परीक्षा की तैयारी कर रहे हैं ,hindi
+वह किताब पढ़ रही है,hindi
+मुझे हिंदी बोलना आता है,hindi
+कृपया दरवाजा बंद करें,hindi
+मैं आज व्यस्त हूँ,hindi
+क्या आप अंग्रेजी समझते हैं ,hindi
+यह बहुत महत्वपूर्ण है,hindi
+मुझे यह ऐप पसंद है,hindi
+कंप्यूटर बहुत उपयोगी है,hindi
+मैं घर जा रहा हूँ ,hindi
+हम दोस्त हैं,hindi
+ਸਤ ਸ੍ਰੀ ਅਕਾਲ ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ,punjabi
+ਮੇਰਾ ਨਾਮ ਅਮਨ ਹੈ,punjabi
+ਮੈਨੂੰ ਪਾਣੀ ਚਾਹੀਦਾ ਹੈ,punjabi
+ਮੈਂ ਕਾਲਜ ਜਾ ਰਿਹਾ ਹਾਂ ,punjabi
+ਅੱਜ ਮੌਸਮ ਬਹੁਤ ਵਧੀਆ ਹੈ ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਮੇਰੀ ਮਦਦ ਕਰੋ ,punjabi
+ਇਹ ਮੇਰਾ ਪ੍ਰੋਜੈਕਟ ਹੈ,punjabi
+ਮੈਂ ਮਸ਼ੀਨ ਲਰਨਿੰਗ ਸਿੱਖ ਰਿਹਾ ਹਾਂ,punjabi
+ਮੈਨੂੰ ਚਾਹ ਪਸੰਦ ਹੈ ,punjabi
+ਅਸੀਂ ਇਮਤਿਹਾਨ ਦੀ ਤਿਆਰੀ ਕਰ ਰਹੇ ਹਾਂ ,punjabi
+ਉਹ ਕਿਤਾਬ ਪੜ੍ਹ ਰਹੀ ਹੈ ,punjabi
+ਮੈਨੂੰ ਪੰਜਾਬੀ ਬੋਲਣੀ ਆਉਂਦੀ ਹੈ ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਦਰਵਾਜਾ ਬੰਦ ਕਰੋ,punjabi
+ਮੈਂ ਅੱਜ ਵਿਅਸਤ ਹਾਂ,punjabi
+ਕੀ ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਸਮਝਦੇ ਹੋ,punjabi
+ਇਹ ਬਹੁਤ ਮਹੱਤਵਪੂਰਨ ਹੈ ,punjabi
+ਮੈਨੂੰ ਇਹ ਐਪ ਪਸੰਦ ਹੈ,punjabi
+ਕੰਪਿਊਟਰ ਬਹੁਤ ਲਾਭਦਾਇਕ ਹੈ,punjabi
+ਮੈਂ ਘਰ ਜਾ ਰਿਹਾ ਹਾਂ,punjabi
+ਅਸੀਂ ਦੋਸਤ ਹਾਂ ,punjabi
+HELLO HOW ARE YOU ,english
+What is your name ,english
+I AM LEARNING MACHINE LEARNING ,english
+This is my college project,english
+PLEASE HELP ME WITH THIS TASK,english
+Today weather is very nice,english
+I AM GOING TO THE MARKET,english
+SHE IS READING A BOOK,english
+He plays cricket every day,english
+We are preparing for exams ,english
+THIS APPLICATION DETECTS LANGUAGES ,english
+I like programming very much ,english
+ARTIFICIAL INTELLIGENCE IS INTERESTING ,english
+Data science is my favorite subject,english
+I will submit my assignment today ,english
+Good morning have a nice day,english
+I AM HUNGRY LET'S EAT,english
+My laptop is not working,english
+CAN YOU TRANSLATE THIS SENTENCE ,english
+I need internet connection ,english
+मुझे पानी चाहिए ,hindi
+आप कैसे हैं ,hindi
+मेरा नाम राहुल है,hindi
+मैं कॉलेज जा रहा हूँ ,hindi
+आज मौसम बहुत अच्छा है ,hindi
+कृपया मेरी मदद करें ,hindi
+यह मेरा प्रोजेक्ट है,hindi
+मैं मशीन लर्निंग सीख रहा हूँ ,hindi
+मुझे चाय पसंद है,hindi
+हम परीक्षा की तैयारी कर रहे हैं,hindi
+वह किताब पढ़ रही है ,hindi
+मुझे हिंदी बोलना आता है,hindi
+कृपया दरवाजा बंद करें,hindi
+मैं आज व्यस्त हूँ,hindi
+क्या आप अंग्रेजी समझते हैं,hindi
+यह बहुत महत्वपूर्ण है,hindi
+मुझे यह ऐप पसंद है ,hindi
+कंप्यूटर बहुत उपयोगी है,hindi
+मैं घर जा रहा हूँ ,hindi
+हम दोस्त हैं,hindi
+ਸਤ ਸ੍ਰੀ ਅਕਾਲ ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ ,punjabi
+ਮੇਰਾ ਨਾਮ ਅਮਨ ਹੈ ,punjabi
+ਮੈਨੂੰ ਪਾਣੀ ਚਾਹੀਦਾ ਹੈ,punjabi
+ਮੈਂ ਕਾਲਜ ਜਾ ਰਿਹਾ ਹਾਂ ,punjabi
+ਅੱਜ ਮੌਸਮ ਬਹੁਤ ਵਧੀਆ ਹੈ ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਮੇਰੀ ਮਦਦ ਕਰੋ ,punjabi
+ਇਹ ਮੇਰਾ ਪ੍ਰੋਜੈਕਟ ਹੈ ,punjabi
+ਮੈਂ ਮਸ਼ੀਨ ਲਰਨਿੰਗ ਸਿੱਖ ਰਿਹਾ ਹਾਂ ,punjabi
+ਮੈਨੂੰ ਚਾਹ ਪਸੰਦ ਹੈ ,punjabi
+ਅਸੀਂ ਇਮਤਿਹਾਨ ਦੀ ਤਿਆਰੀ ਕਰ ਰਹੇ ਹਾਂ,punjabi
+ਉਹ ਕਿਤਾਬ ਪੜ੍ਹ ਰਹੀ ਹੈ,punjabi
+ਮੈਨੂੰ ਪੰਜਾਬੀ ਬੋਲਣੀ ਆਉਂਦੀ ਹੈ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਦਰਵਾਜਾ ਬੰਦ ਕਰੋ,punjabi
+ਮੈਂ ਅੱਜ ਵਿਅਸਤ ਹਾਂ,punjabi
+ਕੀ ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਸਮਝਦੇ ਹੋ ,punjabi
+ਇਹ ਬਹੁਤ ਮਹੱਤਵਪੂਰਨ ਹੈ ,punjabi
+ਮੈਨੂੰ ਇਹ ਐਪ ਪਸੰਦ ਹੈ,punjabi
+ਕੰਪਿਊਟਰ ਬਹੁਤ ਲਾਭਦਾਇਕ ਹੈ,punjabi
+ਮੈਂ ਘਰ ਜਾ ਰਿਹਾ ਹਾਂ,punjabi
+ਅਸੀਂ ਦੋਸਤ ਹਾਂ,punjabi
+Hello how are you,english
+WHAT IS YOUR NAME ,english
+I am learning machine learning ,english
+THIS IS MY COLLEGE PROJECT,english
+Please help me with this task ,english
+Today weather is very nice,english
+I am going to the market,english
+She is reading a book,english
+HE PLAYS CRICKET EVERY DAY ,english
+We are preparing for exams ,english
+THIS APPLICATION DETECTS LANGUAGES ,english
+I like programming very much ,english
+Artificial intelligence is interesting,english
+Data science is my favorite subject,english
+I WILL SUBMIT MY ASSIGNMENT TODAY,english
+Good morning have a nice day,english
+I AM HUNGRY LET'S EAT,english
+My laptop is not working,english
+Can you translate this sentence ,english
+I need internet connection ,english
+मुझे पानी चाहिए ,hindi
+आप कैसे हैं,hindi
+मेरा नाम राहुल है ,hindi
+मैं कॉलेज जा रहा हूँ,hindi
+आज मौसम बहुत अच्छा है,hindi
+कृपया मेरी मदद करें ,hindi
+यह मेरा प्रोजेक्ट है ,hindi
+मैं मशीन लर्निंग सीख रहा हूँ ,hindi
+मुझे चाय पसंद है ,hindi
+हम परीक्षा की तैयारी कर रहे हैं ,hindi
+वह किताब पढ़ रही है,hindi
+मुझे हिंदी बोलना आता है ,hindi
+कृपया दरवाजा बंद करें,hindi
+मैं आज व्यस्त हूँ,hindi
+क्या आप अंग्रेजी समझते हैं,hindi
+यह बहुत महत्वपूर्ण है ,hindi
+मुझे यह ऐप पसंद है,hindi
+कंप्यूटर बहुत उपयोगी है ,hindi
+मैं घर जा रहा हूँ,hindi
+हम दोस्त हैं ,hindi
+ਸਤ ਸ੍ਰੀ ਅਕਾਲ ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ,punjabi
+ਮੇਰਾ ਨਾਮ ਅਮਨ ਹੈ ,punjabi
+ਮੈਨੂੰ ਪਾਣੀ ਚਾਹੀਦਾ ਹੈ ,punjabi
+ਮੈਂ ਕਾਲਜ ਜਾ ਰਿਹਾ ਹਾਂ ,punjabi
+ਅੱਜ ਮੌਸਮ ਬਹੁਤ ਵਧੀਆ ਹੈ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਮੇਰੀ ਮਦਦ ਕਰੋ,punjabi
+ਇਹ ਮੇਰਾ ਪ੍ਰੋਜੈਕਟ ਹੈ ,punjabi
+ਮੈਂ ਮਸ਼ੀਨ ਲਰਨਿੰਗ ਸਿੱਖ ਰਿਹਾ ਹਾਂ ,punjabi
+ਮੈਨੂੰ ਚਾਹ ਪਸੰਦ ਹੈ ,punjabi
+ਅਸੀਂ ਇਮਤਿਹਾਨ ਦੀ ਤਿਆਰੀ ਕਰ ਰਹੇ ਹਾਂ,punjabi
+ਉਹ ਕਿਤਾਬ ਪੜ੍ਹ ਰਹੀ ਹੈ,punjabi
+ਮੈਨੂੰ ਪੰਜਾਬੀ ਬੋਲਣੀ ਆਉਂਦੀ ਹੈ ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਦਰਵਾਜਾ ਬੰਦ ਕਰੋ ,punjabi
+ਮੈਂ ਅੱਜ ਵਿਅਸਤ ਹਾਂ,punjabi
+ਕੀ ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਸਮਝਦੇ ਹੋ,punjabi
+ਇਹ ਬਹੁਤ ਮਹੱਤਵਪੂਰਨ ਹੈ ,punjabi
+ਮੈਨੂੰ ਇਹ ਐਪ ਪਸੰਦ ਹੈ ,punjabi
+ਕੰਪਿਊਟਰ ਬਹੁਤ ਲਾਭਦਾਇਕ ਹੈ ,punjabi
+ਮੈਂ ਘਰ ਜਾ ਰਿਹਾ ਹਾਂ,punjabi
+ਅਸੀਂ ਦੋਸਤ ਹਾਂ ,punjabi
+Hello how are you,english
+What is your name,english
+I am learning machine learning,english
+This is my college project ,english
+Please help me with this task ,english
+TODAY WEATHER IS VERY NICE ,english
+I am going to the market ,english
+She is reading a book,english
+He plays cricket every day ,english
+We are preparing for exams,english
+This application detects languages,english
+I LIKE PROGRAMMING VERY MUCH ,english
+Artificial intelligence is interesting,english
+Data science is my favorite subject,english
+I will submit my assignment today,english
+Good morning have a nice day,english
+I am hungry let's eat,english
+My laptop is not working,english
+Can you translate this sentence ,english
+I NEED INTERNET CONNECTION,english
+मुझे पानी चाहिए ,hindi
+आप कैसे हैं ,hindi
+मेरा नाम राहुल है,hindi
+मैं कॉलेज जा रहा हूँ,hindi
+आज मौसम बहुत अच्छा है ,hindi
+कृपया मेरी मदद करें ,hindi
+यह मेरा प्रोजेक्ट है,hindi
+मैं मशीन लर्निंग सीख रहा हूँ ,hindi
+मुझे चाय पसंद है ,hindi
+हम परीक्षा की तैयारी कर रहे हैं,hindi
+वह किताब पढ़ रही है,hindi
+मुझे हिंदी बोलना आता है ,hindi
+कृपया दरवाजा बंद करें,hindi
+मैं आज व्यस्त हूँ ,hindi
+क्या आप अंग्रेजी समझते हैं ,hindi
+यह बहुत महत्वपूर्ण है,hindi
+मुझे यह ऐप पसंद है ,hindi
+कंप्यूटर बहुत उपयोगी है,hindi
+मैं घर जा रहा हूँ,hindi
+हम दोस्त हैं,hindi
+ਸਤ ਸ੍ਰੀ ਅਕਾਲ ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ,punjabi
+ਮੇਰਾ ਨਾਮ ਅਮਨ ਹੈ,punjabi
+ਮੈਨੂੰ ਪਾਣੀ ਚਾਹੀਦਾ ਹੈ ,punjabi
+ਮੈਂ ਕਾਲਜ ਜਾ ਰਿਹਾ ਹਾਂ ,punjabi
+ਅੱਜ ਮੌਸਮ ਬਹੁਤ ਵਧੀਆ ਹੈ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਮੇਰੀ ਮਦਦ ਕਰੋ,punjabi
+ਇਹ ਮੇਰਾ ਪ੍ਰੋਜੈਕਟ ਹੈ,punjabi
+ਮੈਂ ਮਸ਼ੀਨ ਲਰਨਿੰਗ ਸਿੱਖ ਰਿਹਾ ਹਾਂ ,punjabi
+ਮੈਨੂੰ ਚਾਹ ਪਸੰਦ ਹੈ,punjabi
+ਅਸੀਂ ਇਮਤਿਹਾਨ ਦੀ ਤਿਆਰੀ ਕਰ ਰਹੇ ਹਾਂ,punjabi
+ਉਹ ਕਿਤਾਬ ਪੜ੍ਹ ਰਹੀ ਹੈ,punjabi
+ਮੈਨੂੰ ਪੰਜਾਬੀ ਬੋਲਣੀ ਆਉਂਦੀ ਹੈ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਦਰਵਾਜਾ ਬੰਦ ਕਰੋ ,punjabi
+ਮੈਂ ਅੱਜ ਵਿਅਸਤ ਹਾਂ,punjabi
+ਕੀ ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਸਮਝਦੇ ਹੋ ,punjabi
+ਇਹ ਬਹੁਤ ਮਹੱਤਵਪੂਰਨ ਹੈ,punjabi
+ਮੈਨੂੰ ਇਹ ਐਪ ਪਸੰਦ ਹੈ,punjabi
+ਕੰਪਿਊਟਰ ਬਹੁਤ ਲਾਭਦਾਇਕ ਹੈ,punjabi
+ਮੈਂ ਘਰ ਜਾ ਰਿਹਾ ਹਾਂ,punjabi
+ਅਸੀਂ ਦੋਸਤ ਹਾਂ ,punjabi
+Hello how are you,english
+What is your name,english
+I am learning machine learning ,english
+This is my college project,english
+Please help me with this task ,english
+Today weather is very nice,english
+I AM GOING TO THE MARKET ,english
+She is reading a book,english
+HE PLAYS CRICKET EVERY DAY,english
+We are preparing for exams,english
+This application detects languages,english
+I like programming very much ,english
+ARTIFICIAL INTELLIGENCE IS INTERESTING ,english
+Data science is my favorite subject,english
+I will submit my assignment today,english
+Good morning have a nice day ,english
+I am hungry let's eat ,english
+My laptop is not working,english
+CAN YOU TRANSLATE THIS SENTENCE ,english
+I NEED INTERNET CONNECTION ,english
+मुझे पानी चाहिए ,hindi
+आप कैसे हैं ,hindi
+मेरा नाम राहुल है ,hindi
+मैं कॉलेज जा रहा हूँ,hindi
+आज मौसम बहुत अच्छा है ,hindi
+कृपया मेरी मदद करें ,hindi
+यह मेरा प्रोजेक्ट है,hindi
+मैं मशीन लर्निंग सीख रहा हूँ,hindi
+मुझे चाय पसंद है,hindi
+हम परीक्षा की तैयारी कर रहे हैं ,hindi
+वह किताब पढ़ रही है ,hindi
+मुझे हिंदी बोलना आता है ,hindi
+कृपया दरवाजा बंद करें,hindi
+मैं आज व्यस्त हूँ,hindi
+क्या आप अंग्रेजी समझते हैं,hindi
+यह बहुत महत्वपूर्ण है ,hindi
+मुझे यह ऐप पसंद है ,hindi
+कंप्यूटर बहुत उपयोगी है,hindi
+मैं घर जा रहा हूँ,hindi
+हम दोस्त हैं,hindi
+ਸਤ ਸ੍ਰੀ ਅਕਾਲ ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ ,punjabi
+ਮੇਰਾ ਨਾਮ ਅਮਨ ਹੈ,punjabi
+ਮੈਨੂੰ ਪਾਣੀ ਚਾਹੀਦਾ ਹੈ,punjabi
+ਮੈਂ ਕਾਲਜ ਜਾ ਰਿਹਾ ਹਾਂ,punjabi
+ਅੱਜ ਮੌਸਮ ਬਹੁਤ ਵਧੀਆ ਹੈ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਮੇਰੀ ਮਦਦ ਕਰੋ ,punjabi
+ਇਹ ਮੇਰਾ ਪ੍ਰੋਜੈਕਟ ਹੈ,punjabi
+ਮੈਂ ਮਸ਼ੀਨ ਲਰਨਿੰਗ ਸਿੱਖ ਰਿਹਾ ਹਾਂ ,punjabi
+ਮੈਨੂੰ ਚਾਹ ਪਸੰਦ ਹੈ,punjabi
+ਅਸੀਂ ਇਮਤਿਹਾਨ ਦੀ ਤਿਆਰੀ ਕਰ ਰਹੇ ਹਾਂ,punjabi
+ਉਹ ਕਿਤਾਬ ਪੜ੍ਹ ਰਹੀ ਹੈ,punjabi
+ਮੈਨੂੰ ਪੰਜਾਬੀ ਬੋਲਣੀ ਆਉਂਦੀ ਹੈ ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਦਰਵਾਜਾ ਬੰਦ ਕਰੋ,punjabi
+ਮੈਂ ਅੱਜ ਵਿਅਸਤ ਹਾਂ,punjabi
+ਕੀ ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਸਮਝਦੇ ਹੋ,punjabi
+ਇਹ ਬਹੁਤ ਮਹੱਤਵਪੂਰਨ ਹੈ,punjabi
+ਮੈਨੂੰ ਇਹ ਐਪ ਪਸੰਦ ਹੈ ,punjabi
+ਕੰਪਿਊਟਰ ਬਹੁਤ ਲਾਭਦਾਇਕ ਹੈ,punjabi
+ਮੈਂ ਘਰ ਜਾ ਰਿਹਾ ਹਾਂ ,punjabi
+ਅਸੀਂ ਦੋਸਤ ਹਾਂ ,punjabi
+Hello how are you ,english
+What is your name,english
+I AM LEARNING MACHINE LEARNING ,english
+This is my college project,english
+Please help me with this task,english
+TODAY WEATHER IS VERY NICE,english
+I AM GOING TO THE MARKET,english
+She is reading a book,english
+HE PLAYS CRICKET EVERY DAY ,english
+We are preparing for exams ,english
+THIS APPLICATION DETECTS LANGUAGES,english
+I LIKE PROGRAMMING VERY MUCH ,english
+Artificial intelligence is interesting,english
+DATA SCIENCE IS MY FAVORITE SUBJECT,english
+I will submit my assignment today ,english
+GOOD MORNING HAVE A NICE DAY,english
+I am hungry let's eat,english
+My laptop is not working,english
+Can you translate this sentence,english
+I need internet connection,english
+मुझे पानी चाहिए ,hindi
+आप कैसे हैं,hindi
+मेरा नाम राहुल है ,hindi
+मैं कॉलेज जा रहा हूँ ,hindi
+आज मौसम बहुत अच्छा है,hindi
+कृपया मेरी मदद करें,hindi
+यह मेरा प्रोजेक्ट है ,hindi
+मैं मशीन लर्निंग सीख रहा हूँ,hindi
+मुझे चाय पसंद है ,hindi
+हम परीक्षा की तैयारी कर रहे हैं ,hindi
+वह किताब पढ़ रही है,hindi
+मुझे हिंदी बोलना आता है ,hindi
+कृपया दरवाजा बंद करें ,hindi
+मैं आज व्यस्त हूँ ,hindi
+क्या आप अंग्रेजी समझते हैं ,hindi
+यह बहुत महत्वपूर्ण है ,hindi
+मुझे यह ऐप पसंद है,hindi
+कंप्यूटर बहुत उपयोगी है,hindi
+मैं घर जा रहा हूँ ,hindi
+हम दोस्त हैं,hindi
+ਸਤ ਸ੍ਰੀ ਅਕਾਲ ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ ,punjabi
+ਮੇਰਾ ਨਾਮ ਅਮਨ ਹੈ ,punjabi
+ਮੈਨੂੰ ਪਾਣੀ ਚਾਹੀਦਾ ਹੈ ,punjabi
+ਮੈਂ ਕਾਲਜ ਜਾ ਰਿਹਾ ਹਾਂ ,punjabi
+ਅੱਜ ਮੌਸਮ ਬਹੁਤ ਵਧੀਆ ਹੈ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਮੇਰੀ ਮਦਦ ਕਰੋ ,punjabi
+ਇਹ ਮੇਰਾ ਪ੍ਰੋਜੈਕਟ ਹੈ ,punjabi
+ਮੈਂ ਮਸ਼ੀਨ ਲਰਨਿੰਗ ਸਿੱਖ ਰਿਹਾ ਹਾਂ,punjabi
+ਮੈਨੂੰ ਚਾਹ ਪਸੰਦ ਹੈ,punjabi
+ਅਸੀਂ ਇਮਤਿਹਾਨ ਦੀ ਤਿਆਰੀ ਕਰ ਰਹੇ ਹਾਂ ,punjabi
+ਉਹ ਕਿਤਾਬ ਪੜ੍ਹ ਰਹੀ ਹੈ,punjabi
+ਮੈਨੂੰ ਪੰਜਾਬੀ ਬੋਲਣੀ ਆਉਂਦੀ ਹੈ ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਦਰਵਾਜਾ ਬੰਦ ਕਰੋ ,punjabi
+ਮੈਂ ਅੱਜ ਵਿਅਸਤ ਹਾਂ ,punjabi
+ਕੀ ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਸਮਝਦੇ ਹੋ,punjabi
+ਇਹ ਬਹੁਤ ਮਹੱਤਵਪੂਰਨ ਹੈ,punjabi
+ਮੈਨੂੰ ਇਹ ਐਪ ਪਸੰਦ ਹੈ ,punjabi
+ਕੰਪਿਊਟਰ ਬਹੁਤ ਲਾਭਦਾਇਕ ਹੈ ,punjabi
+ਮੈਂ ਘਰ ਜਾ ਰਿਹਾ ਹਾਂ,punjabi
+ਅਸੀਂ ਦੋਸਤ ਹਾਂ ,punjabi
+Hello how are you ,english
+What is your name,english
+I am learning machine learning ,english
+This is my college project,english
+Please help me with this task,english
+Today weather is very nice,english
+I am going to the market,english
+SHE IS READING A BOOK,english
+HE PLAYS CRICKET EVERY DAY,english
+WE ARE PREPARING FOR EXAMS,english
+THIS APPLICATION DETECTS LANGUAGES,english
+I like programming very much,english
+Artificial intelligence is interesting,english
+Data science is my favorite subject ,english
+I will submit my assignment today ,english
+GOOD MORNING HAVE A NICE DAY ,english
+I AM HUNGRY LET'S EAT,english
+MY LAPTOP IS NOT WORKING ,english
+CAN YOU TRANSLATE THIS SENTENCE,english
+I need internet connection,english
+मुझे पानी चाहिए ,hindi
+आप कैसे हैं,hindi
+मेरा नाम राहुल है,hindi
+मैं कॉलेज जा रहा हूँ,hindi
+आज मौसम बहुत अच्छा है,hindi
+कृपया मेरी मदद करें,hindi
+यह मेरा प्रोजेक्ट है,hindi
+मैं मशीन लर्निंग सीख रहा हूँ ,hindi
+मुझे चाय पसंद है,hindi
+हम परीक्षा की तैयारी कर रहे हैं,hindi
+वह किताब पढ़ रही है ,hindi
+मुझे हिंदी बोलना आता है,hindi
+कृपया दरवाजा बंद करें ,hindi
+मैं आज व्यस्त हूँ ,hindi
+क्या आप अंग्रेजी समझते हैं ,hindi
+यह बहुत महत्वपूर्ण है ,hindi
+मुझे यह ऐप पसंद है,hindi
+कंप्यूटर बहुत उपयोगी है ,hindi
+मैं घर जा रहा हूँ,hindi
+हम दोस्त हैं,hindi
+ਸਤ ਸ੍ਰੀ ਅਕਾਲ ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ ,punjabi
+ਮੇਰਾ ਨਾਮ ਅਮਨ ਹੈ ,punjabi
+ਮੈਨੂੰ ਪਾਣੀ ਚਾਹੀਦਾ ਹੈ,punjabi
+ਮੈਂ ਕਾਲਜ ਜਾ ਰਿਹਾ ਹਾਂ ,punjabi
+ਅੱਜ ਮੌਸਮ ਬਹੁਤ ਵਧੀਆ ਹੈ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਮੇਰੀ ਮਦਦ ਕਰੋ,punjabi
+ਇਹ ਮੇਰਾ ਪ੍ਰੋਜੈਕਟ ਹੈ ,punjabi
+ਮੈਂ ਮਸ਼ੀਨ ਲਰਨਿੰਗ ਸਿੱਖ ਰਿਹਾ ਹਾਂ ,punjabi
+ਮੈਨੂੰ ਚਾਹ ਪਸੰਦ ਹੈ,punjabi
+ਅਸੀਂ ਇਮਤਿਹਾਨ ਦੀ ਤਿਆਰੀ ਕਰ ਰਹੇ ਹਾਂ ,punjabi
+ਉਹ ਕਿਤਾਬ ਪੜ੍ਹ ਰਹੀ ਹੈ,punjabi
+ਮੈਨੂੰ ਪੰਜਾਬੀ ਬੋਲਣੀ ਆਉਂਦੀ ਹੈ ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਦਰਵਾਜਾ ਬੰਦ ਕਰੋ,punjabi
+ਮੈਂ ਅੱਜ ਵਿਅਸਤ ਹਾਂ ,punjabi
+ਕੀ ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਸਮਝਦੇ ਹੋ,punjabi
+ਇਹ ਬਹੁਤ ਮਹੱਤਵਪੂਰਨ ਹੈ,punjabi
+ਮੈਨੂੰ ਇਹ ਐਪ ਪਸੰਦ ਹੈ,punjabi
+ਕੰਪਿਊਟਰ ਬਹੁਤ ਲਾਭਦਾਇਕ ਹੈ ,punjabi
+ਮੈਂ ਘਰ ਜਾ ਰਿਹਾ ਹਾਂ,punjabi
+ਅਸੀਂ ਦੋਸਤ ਹਾਂ ,punjabi
+Hello how are you ,english
+WHAT IS YOUR NAME,english
+I AM LEARNING MACHINE LEARNING,english
+This is my college project ,english
+Please help me with this task ,english
+Today weather is very nice,english
+I AM GOING TO THE MARKET,english
+She is reading a book,english
+HE PLAYS CRICKET EVERY DAY,english
+We are preparing for exams,english
+THIS APPLICATION DETECTS LANGUAGES,english
+I LIKE PROGRAMMING VERY MUCH,english
+Artificial intelligence is interesting ,english
+Data science is my favorite subject,english
+I will submit my assignment today,english
+Good morning have a nice day ,english
+I am hungry let's eat ,english
+MY LAPTOP IS NOT WORKING ,english
+Can you translate this sentence,english
+I need internet connection ,english
+मुझे पानी चाहिए,hindi
+आप कैसे हैं,hindi
+मेरा नाम राहुल है ,hindi
+मैं कॉलेज जा रहा हूँ ,hindi
+आज मौसम बहुत अच्छा है,hindi
+कृपया मेरी मदद करें ,hindi
+यह मेरा प्रोजेक्ट है ,hindi
+मैं मशीन लर्निंग सीख रहा हूँ,hindi
+मुझे चाय पसंद है ,hindi
+हम परीक्षा की तैयारी कर रहे हैं,hindi
+वह किताब पढ़ रही है ,hindi
+मुझे हिंदी बोलना आता है ,hindi
+कृपया दरवाजा बंद करें ,hindi
+मैं आज व्यस्त हूँ ,hindi
+क्या आप अंग्रेजी समझते हैं ,hindi
+यह बहुत महत्वपूर्ण है ,hindi
+मुझे यह ऐप पसंद है,hindi
+कंप्यूटर बहुत उपयोगी है ,hindi
+मैं घर जा रहा हूँ,hindi
+हम दोस्त हैं,hindi
+ਸਤ ਸ੍ਰੀ ਅਕਾਲ ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ,punjabi
+ਮੇਰਾ ਨਾਮ ਅਮਨ ਹੈ ,punjabi
+ਮੈਨੂੰ ਪਾਣੀ ਚਾਹੀਦਾ ਹੈ,punjabi
+ਮੈਂ ਕਾਲਜ ਜਾ ਰਿਹਾ ਹਾਂ,punjabi
+ਅੱਜ ਮੌਸਮ ਬਹੁਤ ਵਧੀਆ ਹੈ ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਮੇਰੀ ਮਦਦ ਕਰੋ ,punjabi
+ਇਹ ਮੇਰਾ ਪ੍ਰੋਜੈਕਟ ਹੈ,punjabi
+ਮੈਂ ਮਸ਼ੀਨ ਲਰਨਿੰਗ ਸਿੱਖ ਰਿਹਾ ਹਾਂ,punjabi
+ਮੈਨੂੰ ਚਾਹ ਪਸੰਦ ਹੈ,punjabi
+ਅਸੀਂ ਇਮਤਿਹਾਨ ਦੀ ਤਿਆਰੀ ਕਰ ਰਹੇ ਹਾਂ,punjabi
+ਉਹ ਕਿਤਾਬ ਪੜ੍ਹ ਰਹੀ ਹੈ ,punjabi
+ਮੈਨੂੰ ਪੰਜਾਬੀ ਬੋਲਣੀ ਆਉਂਦੀ ਹੈ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਦਰਵਾਜਾ ਬੰਦ ਕਰੋ,punjabi
+ਮੈਂ ਅੱਜ ਵਿਅਸਤ ਹਾਂ ,punjabi
+ਕੀ ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਸਮਝਦੇ ਹੋ ,punjabi
+ਇਹ ਬਹੁਤ ਮਹੱਤਵਪੂਰਨ ਹੈ ,punjabi
+ਮੈਨੂੰ ਇਹ ਐਪ ਪਸੰਦ ਹੈ,punjabi
+ਕੰਪਿਊਟਰ ਬਹੁਤ ਲਾਭਦਾਇਕ ਹੈ,punjabi
+ਮੈਂ ਘਰ ਜਾ ਰਿਹਾ ਹਾਂ ,punjabi
+ਅਸੀਂ ਦੋਸਤ ਹਾਂ,punjabi
+Hello how are you ,english
+What is your name,english
+I am learning machine learning,english
+This is my college project,english
+Please help me with this task,english
+Today weather is very nice ,english
+I AM GOING TO THE MARKET,english
+She is reading a book ,english
+He plays cricket every day,english
+We are preparing for exams,english
+This application detects languages ,english
+I like programming very much ,english
+ARTIFICIAL INTELLIGENCE IS INTERESTING,english
+Data science is my favorite subject ,english
+I will submit my assignment today,english
+Good morning have a nice day ,english
+I AM HUNGRY LET'S EAT,english
+MY LAPTOP IS NOT WORKING,english
+Can you translate this sentence,english
+I need internet connection,english
+मुझे पानी चाहिए ,hindi
+आप कैसे हैं ,hindi
+मेरा नाम राहुल है ,hindi
+मैं कॉलेज जा रहा हूँ ,hindi
+आज मौसम बहुत अच्छा है,hindi
+कृपया मेरी मदद करें ,hindi
+यह मेरा प्रोजेक्ट है ,hindi
+मैं मशीन लर्निंग सीख रहा हूँ,hindi
+मुझे चाय पसंद है,hindi
+हम परीक्षा की तैयारी कर रहे हैं ,hindi
+वह किताब पढ़ रही है,hindi
+मुझे हिंदी बोलना आता है ,hindi
+कृपया दरवाजा बंद करें ,hindi
+मैं आज व्यस्त हूँ,hindi
+क्या आप अंग्रेजी समझते हैं,hindi
+यह बहुत महत्वपूर्ण है ,hindi
+मुझे यह ऐप पसंद है,hindi
+कंप्यूटर बहुत उपयोगी है,hindi
+मैं घर जा रहा हूँ ,hindi
+हम दोस्त हैं ,hindi
+ਸਤ ਸ੍ਰੀ ਅਕਾਲ ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ,punjabi
+ਮੇਰਾ ਨਾਮ ਅਮਨ ਹੈ,punjabi
+ਮੈਨੂੰ ਪਾਣੀ ਚਾਹੀਦਾ ਹੈ ,punjabi
+ਮੈਂ ਕਾਲਜ ਜਾ ਰਿਹਾ ਹਾਂ ,punjabi
+ਅੱਜ ਮੌਸਮ ਬਹੁਤ ਵਧੀਆ ਹੈ ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਮੇਰੀ ਮਦਦ ਕਰੋ,punjabi
+ਇਹ ਮੇਰਾ ਪ੍ਰੋਜੈਕਟ ਹੈ ,punjabi
+ਮੈਂ ਮਸ਼ੀਨ ਲਰਨਿੰਗ ਸਿੱਖ ਰਿਹਾ ਹਾਂ ,punjabi
+ਮੈਨੂੰ ਚਾਹ ਪਸੰਦ ਹੈ,punjabi
+ਅਸੀਂ ਇਮਤਿਹਾਨ ਦੀ ਤਿਆਰੀ ਕਰ ਰਹੇ ਹਾਂ,punjabi
+ਉਹ ਕਿਤਾਬ ਪੜ੍ਹ ਰਹੀ ਹੈ,punjabi
+ਮੈਨੂੰ ਪੰਜਾਬੀ ਬੋਲਣੀ ਆਉਂਦੀ ਹੈ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਦਰਵਾਜਾ ਬੰਦ ਕਰੋ ,punjabi
+ਮੈਂ ਅੱਜ ਵਿਅਸਤ ਹਾਂ,punjabi
+ਕੀ ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਸਮਝਦੇ ਹੋ,punjabi
+ਇਹ ਬਹੁਤ ਮਹੱਤਵਪੂਰਨ ਹੈ ,punjabi
+ਮੈਨੂੰ ਇਹ ਐਪ ਪਸੰਦ ਹੈ,punjabi
+ਕੰਪਿਊਟਰ ਬਹੁਤ ਲਾਭਦਾਇਕ ਹੈ,punjabi
+ਮੈਂ ਘਰ ਜਾ ਰਿਹਾ ਹਾਂ ,punjabi
+ਅਸੀਂ ਦੋਸਤ ਹਾਂ ,punjabi
+Hello how are you ,english
+WHAT IS YOUR NAME ,english
+I AM LEARNING MACHINE LEARNING,english
+This is my college project,english
+PLEASE HELP ME WITH THIS TASK,english
+Today weather is very nice,english
+I am going to the market ,english
+She is reading a book ,english
+HE PLAYS CRICKET EVERY DAY ,english
+We are preparing for exams,english
+THIS APPLICATION DETECTS LANGUAGES,english
+I like programming very much,english
+Artificial intelligence is interesting ,english
+Data science is my favorite subject,english
+I will submit my assignment today,english
+Good morning have a nice day ,english
+I am hungry let's eat,english
+MY LAPTOP IS NOT WORKING ,english
+CAN YOU TRANSLATE THIS SENTENCE ,english
+I need internet connection ,english
+मुझे पानी चाहिए ,hindi
+आप कैसे हैं ,hindi
+मेरा नाम राहुल है ,hindi
+मैं कॉलेज जा रहा हूँ,hindi
+आज मौसम बहुत अच्छा है ,hindi
+कृपया मेरी मदद करें,hindi
+यह मेरा प्रोजेक्ट है,hindi
+मैं मशीन लर्निंग सीख रहा हूँ ,hindi
+मुझे चाय पसंद है ,hindi
+हम परीक्षा की तैयारी कर रहे हैं,hindi
+वह किताब पढ़ रही है ,hindi
+मुझे हिंदी बोलना आता है ,hindi
+कृपया दरवाजा बंद करें ,hindi
+मैं आज व्यस्त हूँ,hindi
+क्या आप अंग्रेजी समझते हैं ,hindi
+यह बहुत महत्वपूर्ण है,hindi
+मुझे यह ऐप पसंद है ,hindi
+कंप्यूटर बहुत उपयोगी है,hindi
+मैं घर जा रहा हूँ ,hindi
+हम दोस्त हैं,hindi
+ਸਤ ਸ੍ਰੀ ਅਕਾਲ ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ ,punjabi
+ਮੇਰਾ ਨਾਮ ਅਮਨ ਹੈ,punjabi
+ਮੈਨੂੰ ਪਾਣੀ ਚਾਹੀਦਾ ਹੈ,punjabi
+ਮੈਂ ਕਾਲਜ ਜਾ ਰਿਹਾ ਹਾਂ,punjabi
+ਅੱਜ ਮੌਸਮ ਬਹੁਤ ਵਧੀਆ ਹੈ ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਮੇਰੀ ਮਦਦ ਕਰੋ ,punjabi
+ਇਹ ਮੇਰਾ ਪ੍ਰੋਜੈਕਟ ਹੈ ,punjabi
+ਮੈਂ ਮਸ਼ੀਨ ਲਰਨਿੰਗ ਸਿੱਖ ਰਿਹਾ ਹਾਂ ,punjabi
+ਮੈਨੂੰ ਚਾਹ ਪਸੰਦ ਹੈ ,punjabi
+ਅਸੀਂ ਇਮਤਿਹਾਨ ਦੀ ਤਿਆਰੀ ਕਰ ਰਹੇ ਹਾਂ ,punjabi
+ਉਹ ਕਿਤਾਬ ਪੜ੍ਹ ਰਹੀ ਹੈ,punjabi
+ਮੈਨੂੰ ਪੰਜਾਬੀ ਬੋਲਣੀ ਆਉਂਦੀ ਹੈ ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਦਰਵਾਜਾ ਬੰਦ ਕਰੋ ,punjabi
+ਮੈਂ ਅੱਜ ਵਿਅਸਤ ਹਾਂ ,punjabi
+ਕੀ ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਸਮਝਦੇ ਹੋ ,punjabi
+ਇਹ ਬਹੁਤ ਮਹੱਤਵਪੂਰਨ ਹੈ,punjabi
+ਮੈਨੂੰ ਇਹ ਐਪ ਪਸੰਦ ਹੈ ,punjabi
+ਕੰਪਿਊਟਰ ਬਹੁਤ ਲਾਭਦਾਇਕ ਹੈ ,punjabi
+ਮੈਂ ਘਰ ਜਾ ਰਿਹਾ ਹਾਂ ,punjabi
+ਅਸੀਂ ਦੋਸਤ ਹਾਂ ,punjabi
+HELLO HOW ARE YOU ,english
+What is your name ,english
+I am learning machine learning ,english
+This is my college project,english
+PLEASE HELP ME WITH THIS TASK ,english
+Today weather is very nice ,english
+I am going to the market ,english
+She is reading a book,english
+HE PLAYS CRICKET EVERY DAY,english
+WE ARE PREPARING FOR EXAMS ,english
+THIS APPLICATION DETECTS LANGUAGES,english
+I LIKE PROGRAMMING VERY MUCH,english
+Artificial intelligence is interesting ,english
+Data science is my favorite subject ,english
+I will submit my assignment today ,english
+GOOD MORNING HAVE A NICE DAY,english
+I am hungry let's eat,english
+My laptop is not working ,english
+Can you translate this sentence,english
+I NEED INTERNET CONNECTION ,english
+मुझे पानी चाहिए ,hindi
+आप कैसे हैं,hindi
+मेरा नाम राहुल है,hindi
+मैं कॉलेज जा रहा हूँ ,hindi
+आज मौसम बहुत अच्छा है ,hindi
+कृपया मेरी मदद करें,hindi
+यह मेरा प्रोजेक्ट है ,hindi
+मैं मशीन लर्निंग सीख रहा हूँ,hindi
+मुझे चाय पसंद है ,hindi
+हम परीक्षा की तैयारी कर रहे हैं,hindi
+वह किताब पढ़ रही है,hindi
+मुझे हिंदी बोलना आता है,hindi
+कृपया दरवाजा बंद करें ,hindi
+मैं आज व्यस्त हूँ ,hindi
+क्या आप अंग्रेजी समझते हैं,hindi
+यह बहुत महत्वपूर्ण है ,hindi
+मुझे यह ऐप पसंद है ,hindi
+कंप्यूटर बहुत उपयोगी है,hindi
+मैं घर जा रहा हूँ,hindi
+हम दोस्त हैं,hindi
+ਸਤ ਸ੍ਰੀ ਅਕਾਲ ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ,punjabi
+ਮੇਰਾ ਨਾਮ ਅਮਨ ਹੈ ,punjabi
+ਮੈਨੂੰ ਪਾਣੀ ਚਾਹੀਦਾ ਹੈ,punjabi
+ਮੈਂ ਕਾਲਜ ਜਾ ਰਿਹਾ ਹਾਂ,punjabi
+ਅੱਜ ਮੌਸਮ ਬਹੁਤ ਵਧੀਆ ਹੈ ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਮੇਰੀ ਮਦਦ ਕਰੋ ,punjabi
+ਇਹ ਮੇਰਾ ਪ੍ਰੋਜੈਕਟ ਹੈ ,punjabi
+ਮੈਂ ਮਸ਼ੀਨ ਲਰਨਿੰਗ ਸਿੱਖ ਰਿਹਾ ਹਾਂ ,punjabi
+ਮੈਨੂੰ ਚਾਹ ਪਸੰਦ ਹੈ,punjabi
+ਅਸੀਂ ਇਮਤਿਹਾਨ ਦੀ ਤਿਆਰੀ ਕਰ ਰਹੇ ਹਾਂ ,punjabi
+ਉਹ ਕਿਤਾਬ ਪੜ੍ਹ ਰਹੀ ਹੈ,punjabi
+ਮੈਨੂੰ ਪੰਜਾਬੀ ਬੋਲਣੀ ਆਉਂਦੀ ਹੈ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਦਰਵਾਜਾ ਬੰਦ ਕਰੋ ,punjabi
+ਮੈਂ ਅੱਜ ਵਿਅਸਤ ਹਾਂ ,punjabi
+ਕੀ ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਸਮਝਦੇ ਹੋ,punjabi
+ਇਹ ਬਹੁਤ ਮਹੱਤਵਪੂਰਨ ਹੈ ,punjabi
+ਮੈਨੂੰ ਇਹ ਐਪ ਪਸੰਦ ਹੈ,punjabi
+ਕੰਪਿਊਟਰ ਬਹੁਤ ਲਾਭਦਾਇਕ ਹੈ ,punjabi
+ਮੈਂ ਘਰ ਜਾ ਰਿਹਾ ਹਾਂ,punjabi
+ਅਸੀਂ ਦੋਸਤ ਹਾਂ ,punjabi
+Hello how are you,english
+What is your name ,english
+I am learning machine learning ,english
+This is my college project ,english
+Please help me with this task ,english
+Today weather is very nice,english
+I AM GOING TO THE MARKET ,english
+SHE IS READING A BOOK ,english
+He plays cricket every day,english
+We are preparing for exams,english
+This application detects languages,english
+I like programming very much ,english
+ARTIFICIAL INTELLIGENCE IS INTERESTING,english
+Data science is my favorite subject ,english
+I will submit my assignment today,english
+GOOD MORNING HAVE A NICE DAY,english
+I am hungry let's eat,english
+My laptop is not working,english
+Can you translate this sentence ,english
+I need internet connection,english
+मुझे पानी चाहिए ,hindi
+आप कैसे हैं,hindi
+मेरा नाम राहुल है ,hindi
+मैं कॉलेज जा रहा हूँ ,hindi
+आज मौसम बहुत अच्छा है,hindi
+कृपया मेरी मदद करें ,hindi
+यह मेरा प्रोजेक्ट है ,hindi
+मैं मशीन लर्निंग सीख रहा हूँ,hindi
+मुझे चाय पसंद है ,hindi
+हम परीक्षा की तैयारी कर रहे हैं,hindi
+वह किताब पढ़ रही है ,hindi
+मुझे हिंदी बोलना आता है ,hindi
+कृपया दरवाजा बंद करें,hindi
+मैं आज व्यस्त हूँ,hindi
+क्या आप अंग्रेजी समझते हैं ,hindi
+यह बहुत महत्वपूर्ण है ,hindi
+मुझे यह ऐप पसंद है,hindi
+कंप्यूटर बहुत उपयोगी है ,hindi
+मैं घर जा रहा हूँ,hindi
+हम दोस्त हैं ,hindi
+ਸਤ ਸ੍ਰੀ ਅਕਾਲ ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ ,punjabi
+ਮੇਰਾ ਨਾਮ ਅਮਨ ਹੈ,punjabi
+ਮੈਨੂੰ ਪਾਣੀ ਚਾਹੀਦਾ ਹੈ,punjabi
+ਮੈਂ ਕਾਲਜ ਜਾ ਰਿਹਾ ਹਾਂ ,punjabi
+ਅੱਜ ਮੌਸਮ ਬਹੁਤ ਵਧੀਆ ਹੈ ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਮੇਰੀ ਮਦਦ ਕਰੋ ,punjabi
+ਇਹ ਮੇਰਾ ਪ੍ਰੋਜੈਕਟ ਹੈ ,punjabi
+ਮੈਂ ਮਸ਼ੀਨ ਲਰਨਿੰਗ ਸਿੱਖ ਰਿਹਾ ਹਾਂ ,punjabi
+ਮੈਨੂੰ ਚਾਹ ਪਸੰਦ ਹੈ,punjabi
+ਅਸੀਂ ਇਮਤਿਹਾਨ ਦੀ ਤਿਆਰੀ ਕਰ ਰਹੇ ਹਾਂ,punjabi
+ਉਹ ਕਿਤਾਬ ਪੜ੍ਹ ਰਹੀ ਹੈ,punjabi
+ਮੈਨੂੰ ਪੰਜਾਬੀ ਬੋਲਣੀ ਆਉਂਦੀ ਹੈ ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਦਰਵਾਜਾ ਬੰਦ ਕਰੋ,punjabi
+ਮੈਂ ਅੱਜ ਵਿਅਸਤ ਹਾਂ,punjabi
+ਕੀ ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਸਮਝਦੇ ਹੋ ,punjabi
+ਇਹ ਬਹੁਤ ਮਹੱਤਵਪੂਰਨ ਹੈ,punjabi
+ਮੈਨੂੰ ਇਹ ਐਪ ਪਸੰਦ ਹੈ ,punjabi
+ਕੰਪਿਊਟਰ ਬਹੁਤ ਲਾਭਦਾਇਕ ਹੈ,punjabi
+ਮੈਂ ਘਰ ਜਾ ਰਿਹਾ ਹਾਂ ,punjabi
+ਅਸੀਂ ਦੋਸਤ ਹਾਂ,punjabi
+Hello how are you,english
+What is your name,english
+I AM LEARNING MACHINE LEARNING,english
+This is my college project ,english
+Please help me with this task ,english
+Today weather is very nice ,english
+I am going to the market ,english
+She is reading a book ,english
+He plays cricket every day ,english
+We are preparing for exams,english
+This application detects languages,english
+I like programming very much,english
+Artificial intelligence is interesting ,english
+Data science is my favorite subject,english
+I will submit my assignment today,english
+GOOD MORNING HAVE A NICE DAY ,english
+I am hungry let's eat,english
+My laptop is not working ,english
+CAN YOU TRANSLATE THIS SENTENCE ,english
+I need internet connection,english
+मुझे पानी चाहिए ,hindi
+आप कैसे हैं ,hindi
+मेरा नाम राहुल है ,hindi
+मैं कॉलेज जा रहा हूँ,hindi
+आज मौसम बहुत अच्छा है ,hindi
+कृपया मेरी मदद करें,hindi
+यह मेरा प्रोजेक्ट है ,hindi
+मैं मशीन लर्निंग सीख रहा हूँ,hindi
+मुझे चाय पसंद है,hindi
+हम परीक्षा की तैयारी कर रहे हैं ,hindi
+वह किताब पढ़ रही है ,hindi
+मुझे हिंदी बोलना आता है ,hindi
+कृपया दरवाजा बंद करें ,hindi
+मैं आज व्यस्त हूँ ,hindi
+क्या आप अंग्रेजी समझते हैं,hindi
+यह बहुत महत्वपूर्ण है,hindi
+मुझे यह ऐप पसंद है,hindi
+कंप्यूटर बहुत उपयोगी है ,hindi
+मैं घर जा रहा हूँ ,hindi
+हम दोस्त हैं ,hindi
+ਸਤ ਸ੍ਰੀ ਅਕਾਲ ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ,punjabi
+ਮੇਰਾ ਨਾਮ ਅਮਨ ਹੈ ,punjabi
+ਮੈਨੂੰ ਪਾਣੀ ਚਾਹੀਦਾ ਹੈ,punjabi
+ਮੈਂ ਕਾਲਜ ਜਾ ਰਿਹਾ ਹਾਂ,punjabi
+ਅੱਜ ਮੌਸਮ ਬਹੁਤ ਵਧੀਆ ਹੈ ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਮੇਰੀ ਮਦਦ ਕਰੋ ,punjabi
+ਇਹ ਮੇਰਾ ਪ੍ਰੋਜੈਕਟ ਹੈ,punjabi
+ਮੈਂ ਮਸ਼ੀਨ ਲਰਨਿੰਗ ਸਿੱਖ ਰਿਹਾ ਹਾਂ,punjabi
+ਮੈਨੂੰ ਚਾਹ ਪਸੰਦ ਹੈ ,punjabi
+ਅਸੀਂ ਇਮਤਿਹਾਨ ਦੀ ਤਿਆਰੀ ਕਰ ਰਹੇ ਹਾਂ,punjabi
+ਉਹ ਕਿਤਾਬ ਪੜ੍ਹ ਰਹੀ ਹੈ,punjabi
+ਮੈਨੂੰ ਪੰਜਾਬੀ ਬੋਲਣੀ ਆਉਂਦੀ ਹੈ ,punjabi
+ਕਿਰਪਾ ਕਰਕੇ ਦਰਵਾਜਾ ਬੰਦ ਕਰੋ ,punjabi
+ਮੈਂ ਅੱਜ ਵਿਅਸਤ ਹਾਂ,punjabi
+ਕੀ ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਸਮਝਦੇ ਹੋ ,punjabi
+ਇਹ ਬਹੁਤ ਮਹੱਤਵਪੂਰਨ ਹੈ,punjabi
+ਮੈਨੂੰ ਇਹ ਐਪ ਪਸੰਦ ਹੈ ,punjabi
+ਕੰਪਿਊਟਰ ਬਹੁਤ ਲਾਭਦਾਇਕ ਹੈ,punjabi
+ਮੈਂ ਘਰ ਜਾ ਰਿਹਾ ਹਾਂ ,punjabi
+ਅਸੀਂ ਦੋਸਤ ਹਾਂ ,punjabi
