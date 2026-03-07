@@ -1,0 +1,9 @@
+User Browser
+      ↓
+Streamlit Web App
+      ↓
+Python Backend
+      ↓
+TensorFlow LSTM Model (.h5)
+      ↓
+Translation Output
